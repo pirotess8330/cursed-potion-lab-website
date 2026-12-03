@@ -1,0 +1,15 @@
+---
+import Pip from './Pip.astro';
+import Media from './Media.astro';
+import {showMedia} from '../data/media';
+import {url} from '../data/site';
+interface Props { standalone?:boolean; }
+const {standalone=false}=Astro.props;
+const creatures=Array.from({length:7},(_,i)=>showMedia(`COMPANION-MYSTERY-${String(i+1).padStart(2,'0')}`)).filter(Boolean);
+---
+<section class="bestiary chapter" aria-labelledby="bestiary-title">
+ <div class="wrap"><header class="bestiary-heading"><p class="eyebrow">The laboratory’s little side effects</p>{standalone?<h1 id="bestiary-title">Some potions have <em>side effects.</em></h1>:<h2 id="bestiary-title">Some potions have <em>side effects.</em></h2>}<p class="bestiary-subtitle">Occasionally, they’re adorable.</p></header>
+ <div class="bestiary-spread"><div class="pip-portrait"><Pip/><button type="button" class="pip-remark" data-pip-remark><span data-pip-says aria-live="polite">Definitely not responsible for the smoke.</span><small>Ask Pip</small></button><p class="pip-label">Pip <span>Resident mischief-maker</span></p></div><div class="mystery-collection" aria-label="A few mysterious companions">{creatures.map((m,i)=>m&&<button class="mystery-creature" data-creature aria-pressed="false" aria-label={`Who’s in there? Mystery companion ${i+1}`}><span class="mystery-portrait"><Media id={m.id}/>{showMedia(`${m.id}-POSES`) && <span class="mystery-poses" data-mystery-poses data-strip={url(showMedia(`${m.id}-POSES`)!.path)} aria-hidden="true"></span>}{showMedia(`${m.id}-RIM`) && <span class="mystery-rim" aria-hidden="true"><Media id={`${m.id}-RIM`}/></span>}</span><span class="mystery-label">Who’s in there?</span><span class="creature-tease" aria-hidden="true">Not telling. Yet.</span></button>)}{!creatures.length&&<div class="bestiary-awaiting"><p>A little rustling in the pages…</p><p>More mysterious visitors are on their way.</p></div>}</div></div>
+ <p class="bestiary-note">A few little mysteries. The rest are yours to discover.</p>{!standalone&&<a class="enamel-action" href={url('companions/')}><Media id="UI-ENAMEL-PLUM"/><span>Meet the little side effects</span></a>}
+ </div>
+</section>

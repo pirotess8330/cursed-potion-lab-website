@@ -1,0 +1,31 @@
+---
+import { showMedia } from "../data/media";
+import { url } from "../data/site";
+interface Props {
+  id: string;
+  priority?: boolean;
+  sizes?: string;
+  class?: string;
+}
+const { id, priority = false, class: cls = "", sizes = "(max-width: 760px) 90vw, 520px" } = Astro.props;
+const m = showMedia(id);
+---
+
+{m && m.type === "image" && (
+  <img
+    class={cls}
+    src={url(m.path)}
+    srcset={
+      "variants" in m && m.variants
+        ? m.variants.map((v) => `${url(v.path)} ${v.width}w`).join(", ")
+        : undefined
+    }
+    sizes={sizes}
+    width={m.width}
+    height={m.height}
+    alt={m.alt}
+    loading={priority ? "eager" : "lazy"}
+    fetchpriority={priority ? "high" : "auto"}
+    decoding="async"
+  />
+)}

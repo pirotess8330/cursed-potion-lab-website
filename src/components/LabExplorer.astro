@@ -1,0 +1,64 @@
+---
+import { labs, url } from "../data/site";
+import { showMedia } from "../data/media";
+import Media from "./Media.astro";
+const first = labs[0];
+---
+
+<section
+  class="wrap section lab-explorer"
+  aria-labelledby="labs-title"
+  data-lab-explorer
+>
+  <div class="lab-display">
+    <Media id="LAB-apothecary-GAMEPLAY" />
+    <div class="room-ambience" aria-hidden="true"><Media id="LAB-apothecary-ENV"/></div>
+    <p class="capture-note">Actual current development gameplay</p>
+  </div>
+  <div>
+    <p class="eyebrow">Find your atmosphere</p>
+    <h2 id="labs-title">
+      Three rooms.
+      <em>Three kinds of trouble.</em>
+    </h2>
+    <p>Moonlit warmth. Velvet secrets. A mischievous mechanical streak.</p>
+    <div class="lab-choices" aria-label="Preview a laboratory">
+      {labs.map((lab, i) => {
+        const m = showMedia(`LAB-${lab.id}-GAMEPLAY`);
+        const env = showMedia(`LAB-${lab.id}-ENV`);
+        return (
+          <div>
+            <button
+              data-lab={lab.id}
+              data-env-src={env ? url(env.path) : undefined}
+              data-src={m ? url(m.path) : undefined}
+              data-srcset={
+                m && "variants" in m && m.variants
+                  ? m.variants
+                      .map((v) => `${url(v.path)} ${v.width}w`)
+                      .join(", ")
+                  : undefined
+              }
+              data-alt={m?.alt}
+              aria-pressed={i === 0 ? "true" : "false"}
+            >
+              <span
+                class="lab-dot"
+                style={`background:${lab.accent}`}
+                aria-hidden="true"
+              ></span>
+              {lab.name}
+            </button>
+            <p>{lab.description}</p>
+            <a class="text-link" href={url(`laboratories/${lab.slug}/`)}>
+              Explore {lab.name}
+            </a>
+          </div>
+        );
+      })}
+    </div>
+    <p class="sr-only" role="status" data-lab-status>
+      {first.name} preview shown.
+    </p>
+  </div>
+</section>

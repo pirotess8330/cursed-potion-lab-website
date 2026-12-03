@@ -1,0 +1,62 @@
+---
+import { release, url } from "../data/site";
+import { showMedia } from "../data/media";
+const clip = showMedia("VIDEO-02") || showMedia("VIDEO-01");
+const poster = showMedia("VIDEO-02-POSTER") || showMedia("PROMO-01");
+---
+
+<section id="teaser" class="wrap section teaser" aria-labelledby="teaser-title">
+  <div class="section-title">
+    <p class="eyebrow">A little magic in motion</p>
+    <h2 id="teaser-title">Pour. Stir. Discover.</h2>
+    <p>Actual gameplay, luminous ingredients and a little company.</p>
+  </div>
+  {release.youtubeId ? (
+    <div class="youtube-shell" data-youtube={release.youtubeId}>
+      <div class="youtube-cover">
+        {poster && (
+          <img
+            src={url(poster.path)}
+            alt="Cursed Potion Lab gameplay teaser poster"
+            width={poster.width}
+            height={poster.height}
+            loading="lazy"
+          />
+        )}
+        <button class="button" data-load-youtube>
+          Play the official YouTube teaser
+        </button>
+        <p>
+          Loading the player connects to YouTube. Its privacy policy applies.
+        </p>
+        <a href={`https://www.youtube.com/watch?v=${release.youtubeId}`}>
+          Watch on YouTube instead
+        </a>
+      </div>
+    </div>
+  ) : clip ? (
+    <figure>
+      <video
+        controls
+        playsinline
+        preload="none"
+        width={clip.width}
+        height={clip.height}
+        poster={poster ? url(poster.path) : undefined}
+      >
+        <source src={url(clip.path)} type="video/mp4" />
+      </video>
+      <figcaption>
+        A little potion-making mischief · 18 seconds · Silent.
+      </figcaption>
+      <details>
+        <summary>Read the visual description</summary>
+        <p>
+          A pour, a sprinkle of glitter and circular stirring lead to an early potion discovery. Pip greets the player, then the view shows an item being placed on the laboratory shelf. 
+        </p>
+      </details>
+    </figure>
+  ) : (
+    <p>The official gameplay teaser will appear here when it is available.</p>
+  )}
+</section>

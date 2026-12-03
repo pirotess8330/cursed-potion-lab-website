@@ -1,0 +1,62 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import { url, contact } from "../data/site";
+---
+
+<Layout
+  title="Player support"
+  description="Contact Velvet & Pixel for Cursed Potion Lab support, local progress questions, optional access help and privacy requests."
+>
+  <Intro
+    eyebrow="A little guidance"
+    title="Lost your way in the laboratory?"
+    description="We're here to help with the workbench, local progress and access questions."
+  />
+  <div class="wrap prose section">
+    <a
+      class="button"
+      href={`mailto:${contact}?subject=Cursed%20Potion%20Lab%20support`}
+    >
+      Email the studio
+    </a>
+    <p>
+      Include your device model, Android version, game version and what
+      happened. Please don't send passwords, payment-card details or secret
+      account credentials.
+    </p>
+    <details>
+      <summary>How do I stir?</summary>
+      <p>Circle a finger through the mixture, or use the Stir button.</p>
+    </details>
+    <details>
+      <summary>Where are my discoveries stored?</summary>
+      <p>
+        Game progress and preferences are stored on the device. Do not assume
+        cloud saves or cross-device transfer. Clearing app storage or
+        uninstalling can remove local progress.
+      </p>
+    </details>
+    <details>
+      <summary>Does the game need a connection?</summary>
+      <p>
+        Core play is local. Google Play purchases and optional
+        complimentary-account checks need their respective online services.
+        Final release behavior is being verified.
+      </p>
+    </details>
+    <details>
+      <summary>How do I check an earlier purchase?</summary>
+      <p>
+        Use the purchasing Google account and the game's purchase-check action.
+        Final release wording and recovery steps will be confirmed with the
+        release build; contact support if you need help.
+      </p>
+    </details>
+    <p>
+      <a href={url("account-help/")}>Optional account help</a> ·{" "}
+      <a href={url("account-deletion/")}>Account deletion requests</a> ·{" "}
+      <a href={url("privacy/")}>Privacy information</a>
+    </p>
+  </div>
+</Layout>

@@ -1,0 +1,1 @@
+Self-hosted Latin subsets of Cinzel, Cormorant Garamond and Henny Penny retain their original copyright and SIL OFL notices. Renamed derivative families preserve original glyphs. DM Sans uses its bundled OFL notice. No external font requests.

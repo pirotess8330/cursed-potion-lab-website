@@ -1,0 +1,22 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import { url } from "../data/site";
+---
+
+<Layout
+  title="Page not found"
+  description="This Cursed Potion Lab page could not be found. Return to the laboratory homepage."
+  noindex
+>
+  <Intro
+    eyebrow="An unexpected mixture"
+    title="This page wandered off."
+    description="Let's return to the workbench."
+  />
+  <p class="wrap">
+    <a class="button" href={url()}>
+      Back to the laboratory
+    </a>
+  </p>
+</Layout>

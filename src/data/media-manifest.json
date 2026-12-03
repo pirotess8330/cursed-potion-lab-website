@@ -1,0 +1,786 @@
+[
+  {
+    "id": "PROMO-01",
+    "type": "image",
+    "path": "assets/media/banner.webp",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Cursed Potion Lab official promotional banner; artwork contains baked-in game title.",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "LAB-apothecary-ENV",
+    "type": "image",
+    "path": "assets/media/lab-apothecary-environment.webp",
+    "width": 1024,
+    "height": 1536,
+    "alt": "Moonlit Apothecary laboratory without game interface",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/lab-apothecary-environment-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/lab-apothecary-environment-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/lab-apothecary-environment.webp",
+        "width": 1024
+      }
+    ]
+  },
+  {
+    "id": "LAB-sparkworks-ENV",
+    "type": "image",
+    "path": "assets/media/lab-sparkworks-environment.webp",
+    "width": 1024,
+    "height": 1536,
+    "alt": "The Sparkworks laboratory without game interface",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/lab-sparkworks-environment-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/lab-sparkworks-environment-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/lab-sparkworks-environment.webp",
+        "width": 1024
+      }
+    ]
+  },
+  {
+    "id": "LAB-nocturne-ENV",
+    "type": "image",
+    "path": "assets/media/lab-nocturne-environment.webp",
+    "width": 1024,
+    "height": 1536,
+    "alt": "Velvet Nocturne laboratory without game interface",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/lab-nocturne-environment-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/lab-nocturne-environment-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/lab-nocturne-environment.webp",
+        "width": 1024
+      }
+    ]
+  },
+  {
+    "id": "INGREDIENT-moonwater",
+    "type": "image",
+    "path": "assets/media/ingredient-moonwater.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Moonwater ingredient bottle",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/ingredient-moonwater-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/media/ingredient-moonwater-280.webp",
+        "width": 280
+      },
+      {
+        "path": "assets/media/ingredient-moonwater.webp",
+        "width": 384
+      }
+    ]
+  },
+  {
+    "id": "INGREDIENT-star_sand",
+    "type": "image",
+    "path": "assets/media/ingredient-star_sand.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Star sand ingredient bottle",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/ingredient-star_sand-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/media/ingredient-star_sand-280.webp",
+        "width": 280
+      },
+      {
+        "path": "assets/media/ingredient-star_sand.webp",
+        "width": 384
+      }
+    ]
+  },
+  {
+    "id": "INGREDIENT-opal_chips",
+    "type": "image",
+    "path": "assets/media/ingredient-opal_chips.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Opal Chips ingredient bottle",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/ingredient-opal_chips-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/media/ingredient-opal_chips-280.webp",
+        "width": 280
+      },
+      {
+        "path": "assets/media/ingredient-opal_chips.webp",
+        "width": 384
+      }
+    ]
+  },
+  {
+    "id": "INGREDIENT-pearl_essence",
+    "type": "image",
+    "path": "assets/media/ingredient-pearl_essence.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Pearl Essence ingredient bottle",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/ingredient-pearl_essence-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/media/ingredient-pearl_essence-280.webp",
+        "width": 280
+      },
+      {
+        "path": "assets/media/ingredient-pearl_essence.webp",
+        "width": 384
+      }
+    ]
+  },
+  {
+    "id": "INGREDIENT-sunspun_syrup",
+    "type": "image",
+    "path": "assets/media/ingredient-sunspun_syrup.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Sunspun Syrup ingredient bottle",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/ingredient-sunspun_syrup-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/media/ingredient-sunspun_syrup-280.webp",
+        "width": 280
+      },
+      {
+        "path": "assets/media/ingredient-sunspun_syrup.webp",
+        "width": 384
+      }
+    ]
+  },
+  {
+    "id": "INGREDIENT-eclipse_essence",
+    "type": "image",
+    "path": "assets/media/ingredient-eclipse_essence.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Eclipse Essence ingredient bottle",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/ingredient-eclipse_essence-180.webp",
+        "width": 180
+      },
+      {
+        "path": "assets/media/ingredient-eclipse_essence-280.webp",
+        "width": 280
+      },
+      {
+        "path": "assets/media/ingredient-eclipse_essence.webp",
+        "width": 384
+      }
+    ]
+  },
+  {
+    "id": "COMPANION-pip-STILL",
+    "type": "image",
+    "path": "assets/media/companion-pip-still.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Pip,the crimson soot-sneeze companion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-pip-LOOP",
+    "type": "image",
+    "path": "assets/media/companion-pip-poses.webp",
+    "width": 1536,
+    "height": 512,
+    "alt": "Pip resting,greeting and celebrating in three illustrated poses",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "CUSTOM-curio",
+    "type": "image",
+    "path": "assets/media/curio-apothecary-curio.webp",
+    "width": 448,
+    "height": 448,
+    "alt": "Illustrated apothecary shelf curio",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "KEEPSAKES-01",
+    "type": "image",
+    "path": "assets/media/keepsake-moonlit-keepsake.webp",
+    "width": 448,
+    "height": 448,
+    "alt": "Illustrated moonlit keepsake emblem",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GRIMOIRE-FRAME",
+    "type": "image",
+    "path": "assets/media/grimoire-frame.webp",
+    "width": 698,
+    "height": 1300,
+    "alt": "An open illustrated notebook with parchment pages and an ornate gold border.",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "UI-ENAMEL-PLUM",
+    "type": "image",
+    "path": "assets/media/enamel-plum.webp",
+    "width": 512,
+    "height": 116,
+    "alt": "Jewel-toned plum enamel button frame",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "UI-ENAMEL-TEAL",
+    "type": "image",
+    "path": "assets/media/enamel-teal.webp",
+    "width": 512,
+    "height": 114,
+    "alt": "Jewel-toned teal enamel button frame",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "BRAND-03",
+    "type": "image",
+    "path": "assets/media/icon-512.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Cursed Potion Lab turquoise and violet potion icon",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "LAB-apothecary-GAMEPLAY",
+    "type": "image",
+    "path": "assets/media/lab-apothecary-gameplay.webp",
+    "width": 960,
+    "height": 1800,
+    "alt": "Moonlit Apothecary gameplay with a luminous turquoise mixture, ingredient shelf and Pip beside the flask.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/lab-apothecary-gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/lab-apothecary-gameplay-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/lab-apothecary-gameplay.webp",
+        "width": 960
+      }
+    ]
+  },
+  {
+    "id": "LAB-nocturne-GAMEPLAY",
+    "type": "image",
+    "path": "assets/media/lab-nocturne-gameplay.webp",
+    "width": 960,
+    "height": 1800,
+    "alt": "Velvet Nocturne gameplay with violet curtains, ornate glass and the potion workbench.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/lab-nocturne-gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/lab-nocturne-gameplay-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/lab-nocturne-gameplay.webp",
+        "width": 960
+      }
+    ]
+  },
+  {
+    "id": "LAB-sparkworks-GAMEPLAY",
+    "type": "image",
+    "path": "assets/media/lab-sparkworks-gameplay.webp",
+    "width": 960,
+    "height": 1800,
+    "alt": "The Sparkworks gameplay with a green mixture, mechanical bubbler and ingredient controls.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/lab-sparkworks-gameplay-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/lab-sparkworks-gameplay-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/lab-sparkworks-gameplay.webp",
+        "width": 960
+      }
+    ]
+  },
+  {
+    "id": "GRIMOIRE-01",
+    "type": "image",
+    "path": "assets/media/grimoire-current.webp",
+    "width": 960,
+    "height": 1800,
+    "alt": "The illustrated grimoire open to early discovered potions in the actual game.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/grimoire-current-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/grimoire-current-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/grimoire-current.webp",
+        "width": 960
+      }
+    ]
+  },
+  {
+    "id": "GLASS-filled",
+    "type": "image",
+    "path": "assets/media/flask-filled.webp",
+    "width": 640,
+    "height": 740,
+    "alt": "GLASS filled — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "HERO-01",
+    "type": "image",
+    "path": "assets/media/hero-desktop.webp",
+    "width": 1920,
+    "height": 1080,
+    "alt": "Promotional composite of Velvet Nocturne, a turquoise potion and Pip.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/hero-desktop-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/hero-desktop-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/hero-desktop.webp",
+        "width": 1920
+      }
+    ]
+  },
+  {
+    "id": "HERO-02",
+    "type": "image",
+    "path": "assets/media/hero-portrait.webp",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Portrait promotional composite of an ornate laboratory, turquoise potion glass and Pip.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/hero-portrait-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/hero-portrait-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/hero-portrait.webp",
+        "width": 1080
+      }
+    ]
+  },
+  {
+    "id": "SOCIAL-01",
+    "type": "image",
+    "path": "assets/media/social-1200x630.webp",
+    "width": 1200,
+    "height": 630,
+    "alt": "Cursed Potion Lab promotional artwork: an illustrated laboratory, luminous potion and Pip.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/social-1200x630.webp",
+        "width": 1200
+      }
+    ]
+  },
+  {
+    "id": "GAME-pour",
+    "type": "video",
+    "path": "assets/media/game-pour.mp4",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME pour — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GAME-pour-POSTER",
+    "type": "image",
+    "path": "assets/media/game-pour-poster.webp",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME pour POSTER — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GAME-stir",
+    "type": "video",
+    "path": "assets/media/game-stir.mp4",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME stir — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GAME-stir-POSTER",
+    "type": "image",
+    "path": "assets/media/game-stir-poster.webp",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME stir POSTER — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GAME-discovery",
+    "type": "video",
+    "path": "assets/media/game-discovery.mp4",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME discovery — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GAME-discovery-POSTER",
+    "type": "image",
+    "path": "assets/media/game-discovery-poster.webp",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME discovery POSTER — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GAME-aurora",
+    "type": "video",
+    "path": "assets/media/game-aurora.mp4",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME aurora — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GAME-aurora-POSTER",
+    "type": "image",
+    "path": "assets/media/game-aurora-poster.webp",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME aurora POSTER — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GAME-lightning",
+    "type": "video",
+    "path": "assets/media/game-lightning.mp4",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME lightning — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "GAME-lightning-POSTER",
+    "type": "image",
+    "path": "assets/media/game-lightning-poster.webp",
+    "width": 560,
+    "height": 760,
+    "alt": "GAME lightning POSTER — Cursed Potion Lab",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "VIDEO-02",
+    "type": "video",
+    "path": "assets/media/cursed-potion-lab-vertical-teaser-v146.mp4",
+    "width": 720,
+    "height": 1280,
+    "alt": "Cursed Potion Lab,pouring,glitter,stirring,discovery,Pip and shelf placement",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "VIDEO-02-POSTER",
+    "type": "image",
+    "path": "assets/media/vertical-teaser-poster.webp",
+    "width": 720,
+    "height": 1280,
+    "alt": "Current potion stirring teaser still",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/vertical-teaser-poster.webp",
+        "width": 720
+      }
+    ]
+  },
+  {
+    "id": "GAME-COLOR-01",
+    "type": "image",
+    "path": "assets/media/current-color-and-glitter.webp",
+    "width": 720,
+    "height": 1350,
+    "alt": "Actual gameplay showing layered color and glitter mixing inside the glass flask.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/current-color-and-glitter-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/current-color-and-glitter-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/current-color-and-glitter.webp",
+        "width": 720
+      }
+    ]
+  },
+  {
+    "id": "COMPANION-pip-GAMEPLAY",
+    "type": "image",
+    "path": "assets/media/current-pip-animation.webp",
+    "width": 720,
+    "height": 1350,
+    "alt": "Pip reacting beside a luminous mixture in the actual laboratory.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/current-pip-animation-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/current-pip-animation-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/current-pip-animation.webp",
+        "width": 720
+      }
+    ]
+  },
+  {
+    "id": "CUSTOM-02",
+    "type": "image",
+    "path": "assets/media/current-shelf-personalization.webp",
+    "width": 720,
+    "height": 1350,
+    "alt": "The real shelf placement interface with a decorated bottle being arranged in the laboratory.",
+    "approval": "public-approved",
+    "variants": [
+      {
+        "path": "assets/media/current-shelf-personalization-360.webp",
+        "width": 360
+      },
+      {
+        "path": "assets/media/current-shelf-personalization-600.webp",
+        "width": 600
+      },
+      {
+        "path": "assets/media/current-shelf-personalization.webp",
+        "width": 720
+      }
+    ]
+  },
+  {
+    "id": "COMPANION-MYSTERY-01",
+    "type": "image",
+    "path": "assets/media/bestiary-01-silhouette.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 01",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-02",
+    "type": "image",
+    "path": "assets/media/bestiary-02-silhouette.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 02",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-02-POSES",
+    "type": "image",
+    "path": "assets/media/bestiary-02-poses.webp",
+    "width": 1536,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 02",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-03",
+    "type": "image",
+    "path": "assets/media/bestiary-03-silhouette.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 03",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-03-POSES",
+    "type": "image",
+    "path": "assets/media/bestiary-03-poses.webp",
+    "width": 1536,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 03",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-03-RIM",
+    "type": "image",
+    "path": "assets/media/bestiary-03-rim.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 03",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-04",
+    "type": "image",
+    "path": "assets/media/bestiary-04-silhouette.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 04",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-04-POSES",
+    "type": "image",
+    "path": "assets/media/bestiary-04-poses.webp",
+    "width": 1536,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 04",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-04-RIM",
+    "type": "image",
+    "path": "assets/media/bestiary-04-rim.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 04",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-05",
+    "type": "image",
+    "path": "assets/media/bestiary-05-silhouette.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 05",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-06",
+    "type": "image",
+    "path": "assets/media/bestiary-06-silhouette.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 06",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-06-POSES",
+    "type": "image",
+    "path": "assets/media/bestiary-06-poses.webp",
+    "width": 1536,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 06",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "COMPANION-MYSTERY-07",
+    "type": "image",
+    "path": "assets/media/bestiary-07-silhouette.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Unrevealed companion silhouette 07",
+    "approval": "public-approved",
+    "variants": []
+  }
+]

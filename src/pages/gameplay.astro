@@ -1,0 +1,12 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Clip from '../components/Clip.astro';
+import Ingredients from '../components/Ingredients.astro';
+import Teaser from '../components/Teaser.astro';
+---
+<Layout title="Pour, stir and discover" description="Pour luminous ingredients, stir by touch and discover curious potions in Cursed Potion Lab. A hands-on magical mixing game for Android.">
+<section class="chapter mixing-chapter"><div class="wrap"><p class="eyebrow">Welcome to the workbench</p><h1>Pour. Stir. <em>Surprise yourself.</em></h1><p>Tap, hold or drag to pour. Circle a finger—or use the Stir button—to mix. Finish your brew and see what happens.</p><div class="living-strip"><Clip id="GAME-pour" title="A little pour…" description="Try something luminous."/><Clip id="GAME-stir" title="A suspicious swirl…" description="Let the colors mingle."/><Clip id="GAME-discovery" title="Oh, hello." description="Meet your latest discovery."/></div></div></section>
+<Ingredients/>
+<section class="chapter sparkle-chapter"><div class="wrap"><p class="eyebrow">Optional expansion materials</p><h2>For the particularly <em>sparkle-inclined.</em></h2><p>Eclipse’s aurora. A crackle of lightning. Optional materials bring their own kind of mischief.</p><div class="living-strip effects-grid"><Clip id="GAME-aurora" title="Aurora" description="A little otherworldly shimmer."/><Clip id="GAME-lightning" title="Lightning" description="A spark of something unexpected."/></div></div></section>
+<Teaser/>
+</Layout>

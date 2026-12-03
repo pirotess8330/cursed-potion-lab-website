@@ -1,0 +1,11 @@
+---
+import {showMedia} from '../data/media';
+import {url} from '../data/site';
+interface Props {id:string;title:string;description:string;}
+const {id,title,description}=Astro.props;
+const clip=showMedia(id),poster=showMedia(`${id}-POSTER`);
+---
+{clip&&<figure class="game-clip living-illustration" data-living-clip>
+ <div class="living-frame"><video controls muted playsinline preload="none" width={clip.width} height={clip.height} poster={poster?url(poster.path):undefined} aria-label={title}><source src={url(clip.path)} type="video/mp4"/></video><button class="clip-toggle" type="button" data-clip-toggle hidden aria-label={`Play animation: ${title}`}><span>Play animation</span></button></div>
+ <figcaption><strong>{title}</strong> {description}</figcaption>
+</figure>}

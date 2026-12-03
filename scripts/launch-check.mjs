@@ -1,0 +1,10 @@
+import fs from 'node:fs';import path from 'node:path';import assert from 'node:assert/strict';import crypto from 'node:crypto';
+const a=JSON.parse(fs.readFileSync('launch-approval.json'));
+for(const k of ['approved','repositoryConfirmed','productionURLConfirmed','mediaApproved','gameFactsVerified','policyVerified'])assert.equal(a[k],true,'Launch blocked: '+k);
+const bytes=fs.readFileSync('publication-inventory.json'),inventory=JSON.parse(bytes);
+assert.equal(a.publicInventorySha256,crypto.createHash('sha256').update(bytes).digest('hex'),'Exact inventory requires approval');
+const skip=new Set(['.git','node_modules','dist','.astro']);const walk=(p='.')=>fs.readdirSync(p,{withFileTypes:true}).flatMap(e=>skip.has(e.name)?[]:e.isDirectory()?walk(path.join(p,e.name)):[path.join(p,e.name)]);
+assert.deepEqual(walk().sort(),[...inventory.files.map(f=>f.path),'publication-inventory.json','launch-approval.json'].sort(),'Unlisted repository contents');
+for(const f of inventory.files)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(f.path)).digest('hex'),f.sha256,'Changed file: '+f.path);
+for(const route of ['privacy','account-help','account-deletion'])assert(!fs.readFileSync('src/pages/'+route+'.astro','utf8').includes('POLICY_PENDING'),'Approved policy text required');
+assert.equal(process.env.SITE_URL,'https://pirotess8330.github.io');assert.equal(process.env.BASE_PATH,'/cursed-potion-lab-website/');console.log('Exact owner-approved publication gates pass');

@@ -1,0 +1,41 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import Media from "../components/Media.astro";
+import { url } from "../data/site";
+---
+
+<Layout
+  title="The illustrated grimoire"
+  description="Keep potion discoveries, explore mystery clues and find inspiration for your next experiment in Cursed Potion Lab's illustrated grimoire."
+>
+  <Intro
+    eyebrow="Every discovery has a story"
+    title="A book full of little surprises."
+    description="Discovered potions, curious clues and a reason to return to the workbench."
+  />
+  <section class="wrap section split">
+    <figure class="book-frame">
+      <Media id="GRIMOIRE-01" />
+      <figcaption>
+        Your illustrated grimoire.
+      </figcaption>
+    </figure>
+    <div>
+      <h2>
+        Make a note
+        <em>of the unexpected.</em>
+      </h2>
+      <p>
+        The illustrated grimoire collects your potion discoveries and mystery
+        clues. Revisit what you've found and consider what to try next.
+      </p>
+      <p>
+        Keep a favorite brew close. Follow a clue. Try one more thing.
+      </p>
+      <a class="text-link" href={url("companions/")}>
+        Meet some unusual company
+      </a>
+    </div>
+  </section>
+</Layout>

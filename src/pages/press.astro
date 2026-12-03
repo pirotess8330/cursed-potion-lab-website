@@ -1,0 +1,53 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import Media from "../components/Media.astro";
+import { review, contact, url, release } from "../data/site";
+import { showMedia } from "../data/media";
+const poster = showMedia("PROMO-01");
+---
+
+<Layout
+  title="Press and media resources"
+  description="Cursed Potion Lab facts, approved media review material and contact details for press and creators. Android game currently in release preparation."
+>
+  <Intro
+    eyebrow="For curious storytellers"
+    title="From the laboratory, with mischief."
+    description="Factual game information and a selection of authentic media for review."
+  />
+  <div class="wrap prose section">
+    <p class="status">Android · Release preparation · No public release date</p>
+    <h2>Short description</h2>
+    <p>
+      Cursed Potion Lab is a tactile magical potion-mixing and discovery game.
+      Pour luminous liquids, stir sparkling ingredients, discover curious brews
+      and make an illustrated little laboratory your own—with some unusual
+      company.
+    </p>
+    <h2>A game by Velvet &amp; Pixel</h2>
+    <p>
+      Explore Moonlit Apothecary, Velvet Nocturne and The Sparkworks, meet
+      discovered companions and keep track in an illustrated grimoire. No final
+      prices, download counts or release claims are included in this press
+      draft.
+    </p>
+    <a href={`mailto:${contact}?subject=Cursed%20Potion%20Lab%20press`}>
+      Media enquiries: {contact}
+    </a>
+  </div>
+  <figure class="wrap press-banner">
+    <Media id="PROMO-01" />
+    {review && (
+      <figcaption>
+        Existing owner-review promotional composition; public redistribution
+        selection is still pending.
+      </figcaption>
+    )}
+    {release.pressDownloadsApproved && poster?.approval === "public-approved" && (
+      <a class="button" href={url(poster.path)} download>
+        Download approved promotional artwork
+      </a>
+    )}
+  </figure>
+</Layout>

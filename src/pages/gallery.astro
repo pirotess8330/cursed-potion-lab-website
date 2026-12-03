@@ -1,0 +1,54 @@
+---
+import Layout from "../layouts/Layout.astro";
+import Intro from "../components/Intro.astro";
+import Media from "../components/Media.astro";
+import { showMedia } from "../data/media";
+import { url } from "../data/site";
+const ids = [
+  "LAB-apothecary-GAMEPLAY",
+  "LAB-nocturne-GAMEPLAY",
+  "LAB-sparkworks-GAMEPLAY",
+  "GRIMOIRE-01",
+  "GAME-COLOR-01",
+  "COMPANION-pip-GAMEPLAY",
+  "CUSTOM-02",
+];
+---
+
+<Layout
+  title="Authentic gameplay gallery"
+  description="See real Cursed Potion Lab development gameplay: three laboratories, luminous mixtures, Pip and the illustrated grimoire."
+>
+  <Intro
+    eyebrow="From inside the laboratory"
+    title="A closer look at the magic."
+    description="A few glimpses of a very curious little world."
+  />
+  <section class="wrap section" data-gallery>
+    <div class="gallery-grid">
+      {ids.map((id) => {
+        const m = showMedia(id);
+        return (
+          m && (
+            <figure>
+              <a href={url(m.path)} data-lightbox data-caption={m.alt}>
+                <Media id={id} />
+                <span>View full image</span>
+              </a>
+              <figcaption>{m.alt}</figcaption>
+            </figure>
+          )
+        );
+      })}
+    </div>
+    <dialog aria-label="Full-size gameplay image">
+      <button type="button" data-close>
+        Close image
+      </button>
+      <figure>
+        <img alt="" />
+        <figcaption></figcaption>
+      </figure>
+    </dialog>
+  </section>
+</Layout>

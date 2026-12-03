@@ -1,0 +1,177 @@
+---
+import bodyFont from "../../public/fonts/body.woff2?url";
+import "../styles/global.css";
+import "../styles/enchanted.css";
+import "../styles/personality.css";
+import { url, review, studio, contact } from "../data/site";
+import { showMedia } from "../data/media";
+interface Props {
+  title: string;
+  description: string;
+  noindex?: boolean;
+}
+const { title, description, noindex = false } = Astro.props;
+const poster = showMedia("SOCIAL-01") || showMedia("PROMO-01");
+const icon = showMedia("BRAND-03");
+const canonical = new URL(
+  Astro.url.pathname.endsWith("/404/") ? url("404.html") : Astro.url.pathname,
+  Astro.site,
+);
+const nav = [
+  ["gameplay/", "The workbench"],
+  ["laboratories/", "Laboratories"],
+  ["grimoire/", "The grimoire"],
+  ["companions/", "Little creatures"],
+  ["gallery/", "Gallery"],
+];
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>{title} | Cursed Potion Lab</title>
+    <meta name="description" content={description} />
+    <meta
+      name="robots"
+      content={review || noindex ? "noindex, nofollow" : "index, follow"}
+    />
+    <link rel="canonical" href={canonical} />
+    <meta name="theme-color" content="#18111e" />
+    <meta property="og:title" content={`${title} | Cursed Potion Lab`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:site_name" content="Cursed Potion Lab" />
+    <meta name="twitter:title" content={`${title} | Cursed Potion Lab`} />
+    <meta name="twitter:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonical} />
+    <meta
+      name="twitter:card"
+      content={poster ? "summary_large_image" : "summary"}
+    />
+    {poster && (
+      <>
+        <meta
+          property="og:image"
+          content={new URL(url(poster.path), Astro.site)}
+        />
+        <meta name="twitter:image" content={new URL(url(poster.path), Astro.site)} />
+        <meta property="og:image:width" content={String(poster.width)} />
+        <meta property="og:image:height" content={String(poster.height)} />
+        <meta
+          property="og:image:alt"
+          content="Cursed Potion Lab promotional composite: luminous potion glass, Pip and an illustrated laboratory"
+        />
+      </>
+    )}
+    {icon && <link rel="icon" href={url(icon.path)} />}
+    <link
+      rel="preload"
+      as="font"
+      type="font/woff2"
+      crossorigin
+      href={bodyFont}
+    />
+    <slot name="head" />
+    <script
+      type="application/ld+json"
+      set:html={JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "VideoGame",
+        name: "Cursed Potion Lab",
+        description,
+        operatingSystem: "Android",
+        applicationCategory: "GameApplication",
+        url: new URL(url(), Astro.site).href,
+        author: {
+          "@type": "Organization",
+          name: "Velvet & Pixel",
+          url: studio,
+        },
+      }).replace(/</g, "\\u003c")}
+    />
+  </head>
+  <body data-motion="on">
+    <a class="skip" href="#main">
+      Skip to content
+    </a>
+    {review && (
+      <div class="review-banner" role="region" aria-label="Review status">
+        Private design review · Game in release preparation · Not publicly
+        available
+      </div>
+    )}
+    <header class="site-header wrap">
+      <a class="brand" href={url()} aria-label="Cursed Potion Lab home">
+        {icon && <img src={url(icon.path)} width="48" height="48" alt="" />}
+        <span>
+          Cursed <em>Potion Lab</em>
+        </span>
+      </a>
+      <nav class="desktop-nav" aria-label="Primary">
+        {nav.map(([p, t]) => (
+          <a href={url(p)}>{t}</a>
+        ))}
+      </nav>
+      <details class="mobile-nav">
+        <summary>Explore the laboratory</summary>
+        <nav aria-label="Mobile">
+          {nav.map(([p, t]) => (
+            <a href={url(p)}>{t}</a>
+          ))}
+        </nav>
+      </details>
+    </header>
+    <main id="main" tabindex="-1">
+      <slot />
+    </main>
+    <footer class="wrap">
+      <div>
+        <a class="brand" href={url()}>
+          Cursed <em>Potion Lab</em>
+        </a>
+        <p>Mix a little mischief.</p>
+        <p>
+          A game by <a href={studio}>Velvet &amp; Pixel</a>
+        </p>
+      </div>
+      <nav aria-label="Footer">
+        {[
+          ["customization/", "Make it yours"],
+          ["support/", "Support"],
+          ["account-help/", "Account help"],
+          ["account-deletion/", "Account deletion"],
+          ["privacy/", "Privacy"],
+          ["press/", "Press resources"],
+        ].map(([p, t]) => (
+          <a href={url(p)}>{t}</a>
+        ))}
+        <a href={`mailto:${contact}`}>Contact the studio</a>
+      </nav>
+      <div class="footer-bottom">
+        <p>
+          © {new Date().getUTCFullYear()} Velvet &amp; Pixel · Android release
+          preparation
+        </p>
+        <button
+          class="motion-toggle"
+          type="button"
+          aria-pressed="false"
+          data-motion-toggle
+        >
+          Pause decorative motion
+        </button>
+      </div>
+    </footer>
+    <button class="return-top" type="button" aria-label="Return to top" hidden>
+      ↑
+    </button>
+    <script>
+      import "../scripts/interactions";
+    </script>
+  </body>
+</html>

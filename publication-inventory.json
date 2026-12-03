@@ -1,0 +1,827 @@
+{
+  "mutableApprovalRecord": "launch-approval.json",
+  "selectedMedia": [
+    "assets/media/banner.webp",
+    "assets/media/bestiary-01-silhouette.webp",
+    "assets/media/bestiary-02-poses.webp",
+    "assets/media/bestiary-02-silhouette.webp",
+    "assets/media/bestiary-03-poses.webp",
+    "assets/media/bestiary-03-rim.webp",
+    "assets/media/bestiary-03-silhouette.webp",
+    "assets/media/bestiary-04-poses.webp",
+    "assets/media/bestiary-04-rim.webp",
+    "assets/media/bestiary-04-silhouette.webp",
+    "assets/media/bestiary-05-silhouette.webp",
+    "assets/media/bestiary-06-poses.webp",
+    "assets/media/bestiary-06-silhouette.webp",
+    "assets/media/bestiary-07-silhouette.webp",
+    "assets/media/companion-pip-poses.webp",
+    "assets/media/companion-pip-still.webp",
+    "assets/media/curio-apothecary-curio.webp",
+    "assets/media/current-color-and-glitter-360.webp",
+    "assets/media/current-color-and-glitter-600.webp",
+    "assets/media/current-color-and-glitter.webp",
+    "assets/media/current-pip-animation-360.webp",
+    "assets/media/current-pip-animation-600.webp",
+    "assets/media/current-pip-animation.webp",
+    "assets/media/current-shelf-personalization-360.webp",
+    "assets/media/current-shelf-personalization-600.webp",
+    "assets/media/current-shelf-personalization.webp",
+    "assets/media/cursed-potion-lab-vertical-teaser-v146.mp4",
+    "assets/media/enamel-plum.webp",
+    "assets/media/enamel-teal.webp",
+    "assets/media/flask-filled.webp",
+    "assets/media/game-aurora-poster.webp",
+    "assets/media/game-aurora.mp4",
+    "assets/media/game-discovery-poster.webp",
+    "assets/media/game-discovery.mp4",
+    "assets/media/game-lightning-poster.webp",
+    "assets/media/game-lightning.mp4",
+    "assets/media/game-pour-poster.webp",
+    "assets/media/game-pour.mp4",
+    "assets/media/game-stir-poster.webp",
+    "assets/media/game-stir.mp4",
+    "assets/media/grimoire-current-360.webp",
+    "assets/media/grimoire-current-600.webp",
+    "assets/media/grimoire-current.webp",
+    "assets/media/grimoire-frame.webp",
+    "assets/media/hero-desktop-360.webp",
+    "assets/media/hero-desktop-600.webp",
+    "assets/media/hero-desktop.webp",
+    "assets/media/hero-portrait-360.webp",
+    "assets/media/hero-portrait-600.webp",
+    "assets/media/hero-portrait.webp",
+    "assets/media/icon-512.webp",
+    "assets/media/ingredient-eclipse_essence-180.webp",
+    "assets/media/ingredient-eclipse_essence-280.webp",
+    "assets/media/ingredient-eclipse_essence.webp",
+    "assets/media/ingredient-moonwater-180.webp",
+    "assets/media/ingredient-moonwater-280.webp",
+    "assets/media/ingredient-moonwater.webp",
+    "assets/media/ingredient-opal_chips-180.webp",
+    "assets/media/ingredient-opal_chips-280.webp",
+    "assets/media/ingredient-opal_chips.webp",
+    "assets/media/ingredient-pearl_essence-180.webp",
+    "assets/media/ingredient-pearl_essence-280.webp",
+    "assets/media/ingredient-pearl_essence.webp",
+    "assets/media/ingredient-star_sand-180.webp",
+    "assets/media/ingredient-star_sand-280.webp",
+    "assets/media/ingredient-star_sand.webp",
+    "assets/media/ingredient-sunspun_syrup-180.webp",
+    "assets/media/ingredient-sunspun_syrup-280.webp",
+    "assets/media/ingredient-sunspun_syrup.webp",
+    "assets/media/keepsake-moonlit-keepsake.webp",
+    "assets/media/lab-apothecary-environment-360.webp",
+    "assets/media/lab-apothecary-environment-600.webp",
+    "assets/media/lab-apothecary-environment.webp",
+    "assets/media/lab-apothecary-gameplay-360.webp",
+    "assets/media/lab-apothecary-gameplay-600.webp",
+    "assets/media/lab-apothecary-gameplay.webp",
+    "assets/media/lab-nocturne-environment-360.webp",
+    "assets/media/lab-nocturne-environment-600.webp",
+    "assets/media/lab-nocturne-environment.webp",
+    "assets/media/lab-nocturne-gameplay-360.webp",
+    "assets/media/lab-nocturne-gameplay-600.webp",
+    "assets/media/lab-nocturne-gameplay.webp",
+    "assets/media/lab-sparkworks-environment-360.webp",
+    "assets/media/lab-sparkworks-environment-600.webp",
+    "assets/media/lab-sparkworks-environment.webp",
+    "assets/media/lab-sparkworks-gameplay-360.webp",
+    "assets/media/lab-sparkworks-gameplay-600.webp",
+    "assets/media/lab-sparkworks-gameplay.webp",
+    "assets/media/social-1200x630.webp",
+    "assets/media/vertical-teaser-poster.webp"
+  ],
+  "files": [
+    {
+      "path": ".github/workflows/check.yml",
+      "bytes": 531,
+      "sha256": "cf44b976189ddfe9d53407252c9315cd78a01c18be14c991c9e06e8766c0ea63"
+    },
+    {
+      "path": ".github/workflows/deploy.yml",
+      "bytes": 1060,
+      "sha256": "6e2c4ac6179f7304be105359250c1ff5ecff016585a22df2bfc754d5660c5f11"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 44,
+      "sha256": "2895cf7a4ca40ca7ee2ac7aa2fd8076e8da0756af2d3e83c1a90304e8fb5b7b0"
+    },
+    {
+      "path": "astro.config.mjs",
+      "bytes": 256,
+      "sha256": "062ab2839c03ce8986c4c15615b16af2128e75c3688bf693ae568eeb42c0e69e"
+    },
+    {
+      "path": "NOTICE.md",
+      "bytes": 194,
+      "sha256": "58627809e55d0a075e902618390ab3c1f7c6f039b48901b362ffd4b6b3537159"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 172185,
+      "sha256": "441f39bc9c3052c62693da58e862e4d009d65a19be612cd6afac95be30bb2628"
+    },
+    {
+      "path": "package.json",
+      "bytes": 625,
+      "sha256": "3ffd1c35ddc593ec518b5d005b71e7648c360bfac5a7356499b91d0c30152734"
+    },
+    {
+      "path": "public/assets/media/banner.webp",
+      "bytes": 201672,
+      "sha256": "32ef4b70225f86a3f64263dba8c1fca5f923aa431fe8ebb292ab1eb6b73b043e"
+    },
+    {
+      "path": "public/assets/media/bestiary-01-silhouette.webp",
+      "bytes": 4634,
+      "sha256": "b8f9225f211a2be44c9dbd80ec55435d39dc31542d4f68c6e40506d0c21653fe"
+    },
+    {
+      "path": "public/assets/media/bestiary-02-poses.webp",
+      "bytes": 15198,
+      "sha256": "49489e7bae3484baaa807ade6ac362052378df1dd0a35b035018cf343374250f"
+    },
+    {
+      "path": "public/assets/media/bestiary-02-silhouette.webp",
+      "bytes": 3696,
+      "sha256": "b4bc074414933f509b276beb4310e18a675aa78762dce7dd41c927e240bcb56a"
+    },
+    {
+      "path": "public/assets/media/bestiary-03-poses.webp",
+      "bytes": 12932,
+      "sha256": "44968100ef52afe7d19d1d8fd515f2d646cbb99a715e9553a16f5defe813fbf1"
+    },
+    {
+      "path": "public/assets/media/bestiary-03-rim.webp",
+      "bytes": 15630,
+      "sha256": "38d3e091a83699397f071140550801c4f7e74bf0d10c77cb20b4f51cb11b1092"
+    },
+    {
+      "path": "public/assets/media/bestiary-03-silhouette.webp",
+      "bytes": 3190,
+      "sha256": "8c08d718111044497c9d2ad8e38dae88e4391df3575c95d7abce01f1fa356aba"
+    },
+    {
+      "path": "public/assets/media/bestiary-04-poses.webp",
+      "bytes": 16188,
+      "sha256": "118249eae9388f7c60eff822e920b06b8324f1c39a366a3a665750236cdbea8c"
+    },
+    {
+      "path": "public/assets/media/bestiary-04-rim.webp",
+      "bytes": 18700,
+      "sha256": "1f9f0d4c465ed7b7bd3a8c92694a639fc68760412c546359d6eb3f2c8d732ec5"
+    },
+    {
+      "path": "public/assets/media/bestiary-04-silhouette.webp",
+      "bytes": 3486,
+      "sha256": "ea5bc32b49fd4aaed58b2e983ac17305695be76a216da5d321866888ec97ba67"
+    },
+    {
+      "path": "public/assets/media/bestiary-05-silhouette.webp",
+      "bytes": 2884,
+      "sha256": "8b1cb8247012bc447d0945c707607fe77ea9babedab0e1165bd197b284439c99"
+    },
+    {
+      "path": "public/assets/media/bestiary-06-poses.webp",
+      "bytes": 22878,
+      "sha256": "e4fa3d9e55208663ddcb462276f4d4f9680900f926c654c95d17413397551999"
+    },
+    {
+      "path": "public/assets/media/bestiary-06-silhouette.webp",
+      "bytes": 5326,
+      "sha256": "0e33fa85d89f6cfd9f5004b5b035dc4d72ccdd9961a58c481a4d0cebcc40a652"
+    },
+    {
+      "path": "public/assets/media/bestiary-07-silhouette.webp",
+      "bytes": 3764,
+      "sha256": "39260a13ec5bafa83290487547994e16cae78ab714f50e65069df35c6bc312a9"
+    },
+    {
+      "path": "public/assets/media/companion-pip-poses.webp",
+      "bytes": 220576,
+      "sha256": "5f2807bcf9705bca003bcddbb4900f8433b8fdc0178848bcaf5dfa600eacf217"
+    },
+    {
+      "path": "public/assets/media/companion-pip-still.webp",
+      "bytes": 66082,
+      "sha256": "cbf469e1536706f0df2e2fdeb3c4ae062c7f208cc6e1355febf5afb19e817051"
+    },
+    {
+      "path": "public/assets/media/curio-apothecary-curio.webp",
+      "bytes": 43908,
+      "sha256": "efc0c94c115ec4e84c49ea4a3d070a0fc4af46ebdca1d031233a692107b3fba0"
+    },
+    {
+      "path": "public/assets/media/current-color-and-glitter-360.webp",
+      "bytes": 72410,
+      "sha256": "93557e4c219b6af3840d7765f65e2d63990bbd84f3d66bab3cd878cb91016362"
+    },
+    {
+      "path": "public/assets/media/current-color-and-glitter-600.webp",
+      "bytes": 159304,
+      "sha256": "e56fdd17bc7620253d5e649443bad9a48c9df4ec99c712f33542c132d5bfc771"
+    },
+    {
+      "path": "public/assets/media/current-color-and-glitter.webp",
+      "bytes": 217112,
+      "sha256": "bb3e6bc5e0cc3866a1356e34c9af934a5f16d1cfc92b727478c1f61e144f7556"
+    },
+    {
+      "path": "public/assets/media/current-pip-animation-360.webp",
+      "bytes": 71168,
+      "sha256": "381aa9b9ed8a2854b5415d5d2a45ef1f64b27765589de73167e42a9a260ccb4a"
+    },
+    {
+      "path": "public/assets/media/current-pip-animation-600.webp",
+      "bytes": 157258,
+      "sha256": "a1c55391ab5ac71fb021b6dc0c07cd740af1e7bb1a46a9490d6889dbd86204a3"
+    },
+    {
+      "path": "public/assets/media/current-pip-animation.webp",
+      "bytes": 214826,
+      "sha256": "849abb1d703100415965db1d452de524111bf99fef3340e09abb3a0a3461a400"
+    },
+    {
+      "path": "public/assets/media/current-shelf-personalization-360.webp",
+      "bytes": 70666,
+      "sha256": "f0f807a8cc125014cac47eaa86232cc1afee5352e19e53d651f59486b507540d"
+    },
+    {
+      "path": "public/assets/media/current-shelf-personalization-600.webp",
+      "bytes": 155640,
+      "sha256": "c585de9399ddd07330bf053be6e7d618a31a5922b27dfd674d792a0d1ef60c89"
+    },
+    {
+      "path": "public/assets/media/current-shelf-personalization.webp",
+      "bytes": 213644,
+      "sha256": "0a07c5e08b7614f0241e0961e6b71fa243378884756e9a58c09f7b3181a68ab3"
+    },
+    {
+      "path": "public/assets/media/cursed-potion-lab-vertical-teaser-v146.mp4",
+      "bytes": 2575863,
+      "sha256": "d985c5b980b54a441f4d60fd3fe9895f5fb48c114de597bcb2612ffc60bc6681"
+    },
+    {
+      "path": "public/assets/media/enamel-plum.webp",
+      "bytes": 7510,
+      "sha256": "16ad590cd34c624a99d589b501d1b3bf3efc1df66d2b173fd465dd4f199ce005"
+    },
+    {
+      "path": "public/assets/media/enamel-teal.webp",
+      "bytes": 8424,
+      "sha256": "e676ba96b031152bc186be14967506ccf8e81812badb8bc37493612049066591"
+    },
+    {
+      "path": "public/assets/media/flask-filled.webp",
+      "bytes": 81004,
+      "sha256": "2fdac0235ab7012c1504c89e8b43b1061676e74214576d7c7058ad79b8a1a113"
+    },
+    {
+      "path": "public/assets/media/game-aurora-poster.webp",
+      "bytes": 54936,
+      "sha256": "f592b91ed5563d68cba90be8d744b7f7b58d4b678b66e95361bd75b1118a7745"
+    },
+    {
+      "path": "public/assets/media/game-aurora.mp4",
+      "bytes": 303952,
+      "sha256": "ea024baa681057eeb867dfc7f8bc97579f85ac859e3fbf465028f8aff15b9725"
+    },
+    {
+      "path": "public/assets/media/game-discovery-poster.webp",
+      "bytes": 61448,
+      "sha256": "2c2c1cf739b383b0207f2f3fa3351f99b88ad586b43d3b48eb1990295631424f"
+    },
+    {
+      "path": "public/assets/media/game-discovery.mp4",
+      "bytes": 493768,
+      "sha256": "591aca3b5e369dd323a24f68ed624aadef816836fc0efa53b08f70781d441ef5"
+    },
+    {
+      "path": "public/assets/media/game-lightning-poster.webp",
+      "bytes": 63032,
+      "sha256": "9c70736175efd22a5c109753a24fe9fed29c5e504fa91df40fb0c9052725e771"
+    },
+    {
+      "path": "public/assets/media/game-lightning.mp4",
+      "bytes": 604819,
+      "sha256": "a7f04bc32700515f443adb7dfcee6551208e28f3f8bc88c6c93b4c8318a85109"
+    },
+    {
+      "path": "public/assets/media/game-pour-poster.webp",
+      "bytes": 60836,
+      "sha256": "3ea051ce6b2ad9fc61cfb7453f5555aa0607ca4bbc2998e41442106a30cd54d5"
+    },
+    {
+      "path": "public/assets/media/game-pour.mp4",
+      "bytes": 364914,
+      "sha256": "cab0f0f5e41aca150db662bbe6a16ca7dc34000f30ebf8b4e7324daa70f43c66"
+    },
+    {
+      "path": "public/assets/media/game-stir-poster.webp",
+      "bytes": 66346,
+      "sha256": "5e46f00e743a48df4cc11fbefccd4833d2db8e8fe39c364d9fc6bba44c5da837"
+    },
+    {
+      "path": "public/assets/media/game-stir.mp4",
+      "bytes": 580034,
+      "sha256": "7597e2ef01b3751f9d19cd8498d00460c047bba70d9079ca785acdff1009fa0a"
+    },
+    {
+      "path": "public/assets/media/grimoire-current-360.webp",
+      "bytes": 41528,
+      "sha256": "ae2b943dd196a4e155c09bcc0d6fcd350596765305ce9e67b15e7bf2bbdfb6eb"
+    },
+    {
+      "path": "public/assets/media/grimoire-current-600.webp",
+      "bytes": 99640,
+      "sha256": "0ddaa4dabf55a4c203ef8ea531534b55c1ce1972382728da5fb005847ecdfdfb"
+    },
+    {
+      "path": "public/assets/media/grimoire-current.webp",
+      "bytes": 204046,
+      "sha256": "566ef52a81cddcfca3763c41386afda04fe2c6024620a6c0090cd97511342782"
+    },
+    {
+      "path": "public/assets/media/grimoire-frame.webp",
+      "bytes": 71252,
+      "sha256": "139ec76ce743009dce55d718193fb3dd8f9fcb5fc949c0d621195a9bf5f31e77"
+    },
+    {
+      "path": "public/assets/media/hero-desktop-360.webp",
+      "bytes": 16668,
+      "sha256": "d51722868c97d1d72f23c78acb24913ee142370dbb19a2b1e6ceadab4127b344"
+    },
+    {
+      "path": "public/assets/media/hero-desktop-600.webp",
+      "bytes": 37068,
+      "sha256": "c591ec01d388c795889bcc3fe99619d41819f5b2647b97818480aef00a46d78b"
+    },
+    {
+      "path": "public/assets/media/hero-desktop.webp",
+      "bytes": 169488,
+      "sha256": "9cc02f62d4a458308f0fcc6a6a8200492b97b8ff0d7d39446950b834670865c8"
+    },
+    {
+      "path": "public/assets/media/hero-portrait-360.webp",
+      "bytes": 48324,
+      "sha256": "0f87c676b236c992b471a30efcc7754a131dc76960b70787f9149a91ab5a03fb"
+    },
+    {
+      "path": "public/assets/media/hero-portrait-600.webp",
+      "bytes": 102682,
+      "sha256": "2523396c45e3031f456e5770043af4db683de3865415729727a0770b720234fd"
+    },
+    {
+      "path": "public/assets/media/hero-portrait.webp",
+      "bytes": 219802,
+      "sha256": "242759af827247cd45fa2c21fecbcf19ff99655f4865d8e459662ec0f46c81a0"
+    },
+    {
+      "path": "public/assets/media/icon-512.webp",
+      "bytes": 15070,
+      "sha256": "adee70c26ce995413ce47ec1c5ba85020aceef0a47c232185c12b43fe6f84bb6"
+    },
+    {
+      "path": "public/assets/media/ingredient-eclipse_essence-180.webp",
+      "bytes": 12392,
+      "sha256": "43472f61a87ae39d11fa582ea30e18ae3869c57ec75d944257f6123dc035fabf"
+    },
+    {
+      "path": "public/assets/media/ingredient-eclipse_essence-280.webp",
+      "bytes": 25826,
+      "sha256": "9b67d2359cfd2cbe2b1e29a0556af8850d07af9cc69b39e0af427c8780858ed4"
+    },
+    {
+      "path": "public/assets/media/ingredient-eclipse_essence.webp",
+      "bytes": 38310,
+      "sha256": "05965da67d5a5a2cfcaa9abc75142a0fd219523c94227323d2c151486bb9ce79"
+    },
+    {
+      "path": "public/assets/media/ingredient-moonwater-180.webp",
+      "bytes": 16078,
+      "sha256": "e06e35b2c26abd67a4935c38d5c29363190b7864ed45e1a5cfa589c285dc6860"
+    },
+    {
+      "path": "public/assets/media/ingredient-moonwater-280.webp",
+      "bytes": 34690,
+      "sha256": "497af1c4194891bdc1afec781e472773b0dd85f9b6b96f0970048c8b40c4bcb1"
+    },
+    {
+      "path": "public/assets/media/ingredient-moonwater.webp",
+      "bytes": 51676,
+      "sha256": "a386b7ff2cfe281d2bac7cb5509506e185d3aca0c3d055ed9a008cb8c8aa3f4e"
+    },
+    {
+      "path": "public/assets/media/ingredient-opal_chips-180.webp",
+      "bytes": 21584,
+      "sha256": "6356b66a9e65f8c2302b13f5ea93554158ed80094e4c1f39a9d02190d480bd2a"
+    },
+    {
+      "path": "public/assets/media/ingredient-opal_chips-280.webp",
+      "bytes": 47024,
+      "sha256": "e676ea374cb1c4882c116042b7156fe72f94ba8c17b79df1f118b766c899cbf5"
+    },
+    {
+      "path": "public/assets/media/ingredient-opal_chips.webp",
+      "bytes": 71674,
+      "sha256": "3de7fabc6ea6bc2848b8105bb27bbf6656615ce1095d2a0cf1f6d634df855b70"
+    },
+    {
+      "path": "public/assets/media/ingredient-pearl_essence-180.webp",
+      "bytes": 14712,
+      "sha256": "b9479c451f2fe6bb218f76e81c4c17d569b3939536c92c703fdab7da32b8cded"
+    },
+    {
+      "path": "public/assets/media/ingredient-pearl_essence-280.webp",
+      "bytes": 28484,
+      "sha256": "0bf7c3531dba032d536393407e0237d52026ee2eef79ecd77b36a451d54399c2"
+    },
+    {
+      "path": "public/assets/media/ingredient-pearl_essence.webp",
+      "bytes": 41348,
+      "sha256": "2058d45004d6d602f19de04d0f9a4bb4264a6ab148188e9b7089a6f0fd53df1a"
+    },
+    {
+      "path": "public/assets/media/ingredient-star_sand-180.webp",
+      "bytes": 12784,
+      "sha256": "43d8736fc2fa3ab7f2c1cf172f69f36b8285af1e456e278b81afb2891ef6e735"
+    },
+    {
+      "path": "public/assets/media/ingredient-star_sand-280.webp",
+      "bytes": 28010,
+      "sha256": "cf51bf7ad0c21c07115cfefcc076adf1473a19dd2e2f848d65ce698d0e1786d3"
+    },
+    {
+      "path": "public/assets/media/ingredient-star_sand.webp",
+      "bytes": 41232,
+      "sha256": "9485ba095f6a1db4670d04256346da19f280e2944d104dd9e5cfe9c8ba31c623"
+    },
+    {
+      "path": "public/assets/media/ingredient-sunspun_syrup-180.webp",
+      "bytes": 16958,
+      "sha256": "0ed5ec8200ed44782e58d25f541cdbbdaa4851fb30d8e998b2e05aeb42334345"
+    },
+    {
+      "path": "public/assets/media/ingredient-sunspun_syrup-280.webp",
+      "bytes": 32860,
+      "sha256": "2fe7035db1705db7d8264124de6bede1e83ed25f5356a5b42ab1dcf19a4e2358"
+    },
+    {
+      "path": "public/assets/media/ingredient-sunspun_syrup.webp",
+      "bytes": 48620,
+      "sha256": "d61ed38008831c41a8dbe12f9e21a21845a4b7a1643912d83b3dfd35ebb58702"
+    },
+    {
+      "path": "public/assets/media/keepsake-moonlit-keepsake.webp",
+      "bytes": 52640,
+      "sha256": "3762ee6a57bdcb6730d8dfca5b79eedb01412a722f4ff2497b68f557bf89961d"
+    },
+    {
+      "path": "public/assets/media/lab-apothecary-environment-360.webp",
+      "bytes": 48844,
+      "sha256": "8794d3f62c04040fd89937500fdf9822f793cf3dd5c9163e7abfa5bba4531b14"
+    },
+    {
+      "path": "public/assets/media/lab-apothecary-environment-600.webp",
+      "bytes": 108334,
+      "sha256": "d7e49fb9d4609b1afef6d0155e0e62960fa43d9cd10b61c209be19a8a448fd35"
+    },
+    {
+      "path": "public/assets/media/lab-apothecary-environment.webp",
+      "bytes": 212274,
+      "sha256": "61dbe03a63abea0aa54f447ec66e4345b7c5f6fdc54e08fee7848966e118b97b"
+    },
+    {
+      "path": "public/assets/media/lab-apothecary-gameplay-360.webp",
+      "bytes": 74608,
+      "sha256": "197a8fecabbdc1e41b55bc0a43048f524178a52015d034d4d4f9b0a26bf68769"
+    },
+    {
+      "path": "public/assets/media/lab-apothecary-gameplay-600.webp",
+      "bytes": 161954,
+      "sha256": "c9c525acf472ecd6da805368ac77669e9597f2a3524bfad269a651d21ce7c812"
+    },
+    {
+      "path": "public/assets/media/lab-apothecary-gameplay.webp",
+      "bytes": 325878,
+      "sha256": "f97dc6f3256792bc6fc37fe59b596a2e213d1404f283f96c0941d5e74120cb4c"
+    },
+    {
+      "path": "public/assets/media/lab-nocturne-environment-360.webp",
+      "bytes": 40874,
+      "sha256": "7454376081d7401bc37bb49ffc1a963c5d24b15b630a152e8112e9ea3045ea1d"
+    },
+    {
+      "path": "public/assets/media/lab-nocturne-environment-600.webp",
+      "bytes": 92228,
+      "sha256": "1251fd459d7a4419c90429b9522e353d365a5b61e56239b16f4499b323ec3fc4"
+    },
+    {
+      "path": "public/assets/media/lab-nocturne-environment.webp",
+      "bytes": 184248,
+      "sha256": "e11cc8020d64c979add681f1c054a6ecb857dd15466196339f4c6e8ce64b92ae"
+    },
+    {
+      "path": "public/assets/media/lab-nocturne-gameplay-360.webp",
+      "bytes": 71282,
+      "sha256": "afe76fc2f2563e919cf43b5ab708f650b9ebbe0386560f3a6cb6b56c1cdb94da"
+    },
+    {
+      "path": "public/assets/media/lab-nocturne-gameplay-600.webp",
+      "bytes": 154756,
+      "sha256": "75478d45baec7be05ed7e4e610065b62be23dc651a2a353a3d7d3b233617a9ab"
+    },
+    {
+      "path": "public/assets/media/lab-nocturne-gameplay.webp",
+      "bytes": 308634,
+      "sha256": "02603cee397797d63565eeeacef032c2b61239787330f530083bfe1190c66eb4"
+    },
+    {
+      "path": "public/assets/media/lab-sparkworks-environment-360.webp",
+      "bytes": 44240,
+      "sha256": "1d974cf578abc2044515df084db6c5b7395a378a020a52a6ff771db57df723f7"
+    },
+    {
+      "path": "public/assets/media/lab-sparkworks-environment-600.webp",
+      "bytes": 91840,
+      "sha256": "a2f0f31ff991aaab074e3c9632d34d6d3c838338cbb1b2649066586eddf660d5"
+    },
+    {
+      "path": "public/assets/media/lab-sparkworks-environment.webp",
+      "bytes": 164944,
+      "sha256": "47fb47cd2b11adc708754ce0566ed7bd15b826129e6dba538dcf2f8af24d40d1"
+    },
+    {
+      "path": "public/assets/media/lab-sparkworks-gameplay-360.webp",
+      "bytes": 71698,
+      "sha256": "02d9f3d0b7070836f49febcd6fe7768c92ea120530692bb68eb620286d30360f"
+    },
+    {
+      "path": "public/assets/media/lab-sparkworks-gameplay-600.webp",
+      "bytes": 152940,
+      "sha256": "d40bcde09e784f4f98ae9c308876b5be1cecef6d8c0fa4e1225b99640a233352"
+    },
+    {
+      "path": "public/assets/media/lab-sparkworks-gameplay.webp",
+      "bytes": 303344,
+      "sha256": "766bf80b50add721cd4c179fec9fd5dcdb281024bb67b0b02b59d09fa60e777e"
+    },
+    {
+      "path": "public/assets/media/social-1200x630.webp",
+      "bytes": 89970,
+      "sha256": "463261c1575cb60c11e6a5017607d1a36d59db69328fa3dac1cf258abafb7b54"
+    },
+    {
+      "path": "public/assets/media/vertical-teaser-poster.webp",
+      "bytes": 152700,
+      "sha256": "bad95dcd5602c81dcc31d62b8c7dbed7c82cba144f2dc15905e8437574ccc1d6"
+    },
+    {
+      "path": "public/fonts/body.woff2",
+      "bytes": 36932,
+      "sha256": "9fea608a947e67020c33cad9a6fe3d60c54119dfb8cff87768a8117a15ed7543"
+    },
+    {
+      "path": "public/fonts/display-latin.woff2",
+      "bytes": 24420,
+      "sha256": "ba7e411a5b55c1c9686c8a0b069a67796c64e088d6d516e44403e444601f49a5"
+    },
+    {
+      "path": "public/fonts/penny-review.woff2",
+      "bytes": 44016,
+      "sha256": "d94e0052966e3ec7cedb7f9d9e96a115044229c0ceb95a0ff0ee2f0abae1ca87"
+    },
+    {
+      "path": "public/fonts/story-italic-latin.woff2",
+      "bytes": 31456,
+      "sha256": "5f6e97157b2c558e87881121510215981604c58eeac398b6db899233275c8afc"
+    },
+    {
+      "path": "public/fonts/story-latin.woff2",
+      "bytes": 29996,
+      "sha256": "76c7e6647909bbcef7b56b0ef6648c9ad13fe57d09fad2b77d87009979ce9a43"
+    },
+    {
+      "path": "public/licenses/brand-pixel-OFL.txt",
+      "bytes": 4394,
+      "sha256": "86c5e9c9382cdcc5948704fdfe60f2aa164a719746931219a42736ecd9cefbd3"
+    },
+    {
+      "path": "public/licenses/brand-script-OFL.txt",
+      "bytes": 4399,
+      "sha256": "61093a21f5e63dedf54222b3c09997e54c0fe43e3851d21386e02ddcbc246d49"
+    },
+    {
+      "path": "public/licenses/cinzel-OFL.txt",
+      "bytes": 4383,
+      "sha256": "f2b3029aba64c378bf0963b62945eee15e564fe4330b934c8f2eb058282b5e83"
+    },
+    {
+      "path": "public/licenses/cormorant-OFL.txt",
+      "bytes": 4387,
+      "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
+    },
+    {
+      "path": "public/licenses/DM-Sans-OFL.txt",
+      "bytes": 4502,
+      "sha256": "6fbd040a29c2037a765dfb9f2561e9965b5c95c6dcb5dce516089d63d5f17af7"
+    },
+    {
+      "path": "public/licenses/hennypenny-OFL.txt",
+      "bytes": 4677,
+      "sha256": "2d83a49d05906b5e23285168e72c0d019fc15e3ad110376f640feeeda34c27d1"
+    },
+    {
+      "path": "public/licenses/WEB-FONT-DERIVATIVES.txt",
+      "bytes": 243,
+      "sha256": "3c7220e1328bdffc00466a3198a2546445dddf8c3e9a046386dafb5dc4d2ced6"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1402,
+      "sha256": "8cca46b54b34c8d4f472c08a9c296df65cf3fcd620d15dc2bff884c22eb8d651"
+    },
+    {
+      "path": "scripts/check-site.mjs",
+      "bytes": 3036,
+      "sha256": "9afca23637ffef4ab6ceebc293e4d20fba3773b31c48a24f1b46cff53a4f455a"
+    },
+    {
+      "path": "scripts/launch-check.mjs",
+      "bytes": 1489,
+      "sha256": "4d15abe9fa920078b3f5343ef2f48cd826aaf18b7f7577d346927af0b474885f"
+    },
+    {
+      "path": "scripts/refresh-inventory.mjs",
+      "bytes": 851,
+      "sha256": "56fcbe257972023b5731cb619140ba79820ed5627df92a2582b52bacec1287ad"
+    },
+    {
+      "path": "src/components/Bestiary.astro",
+      "bytes": 2154,
+      "sha256": "bced8cc40da6304d009ececaf5da3c066e8cb5d35f2439ce2cadf10f947c5c0a"
+    },
+    {
+      "path": "src/components/Clip.astro",
+      "bytes": 774,
+      "sha256": "6305450d150f5d2be7c4770579c713b543bd4755fcd7d70e614098783dd05b27"
+    },
+    {
+      "path": "src/components/Ingredients.astro",
+      "bytes": 1052,
+      "sha256": "ce5563393150417b007f5f856b6aebc72df21ff240e5cabccdc2dcbe554d0507"
+    },
+    {
+      "path": "src/components/Intro.astro",
+      "bytes": 339,
+      "sha256": "7cdc511fbe37446aa36d19327b76b81d8519f0c96a419d6cb685f73c574d643c"
+    },
+    {
+      "path": "src/components/LabExplorer.astro",
+      "bytes": 2003,
+      "sha256": "9d41c73b835d3aaf60d47e797893d622117001b53aecc2862d352ef39ef155ac"
+    },
+    {
+      "path": "src/components/Media.astro",
+      "bytes": 727,
+      "sha256": "1e50192c116ee05d11f2f3f391ef1962d7fda1ced68b739d7045094adbf78eb5"
+    },
+    {
+      "path": "src/components/Pip.astro",
+      "bytes": 447,
+      "sha256": "1ddd37c223a6222d51a49ac4680b615f9ff85d8dc5eea1bfe1868194be7028e0"
+    },
+    {
+      "path": "src/components/ReleaseCTA.astro",
+      "bytes": 528,
+      "sha256": "b7a871a6fa0310651bb725caa466b861ceabd791a6083014edd66c695309394a"
+    },
+    {
+      "path": "src/components/Teaser.astro",
+      "bytes": 2070,
+      "sha256": "e3abc28e5a838818e777256223b6b58477b55f16fa8c9c2d958de8511b1990a8"
+    },
+    {
+      "path": "src/data/media-manifest.json",
+      "bytes": 20182,
+      "sha256": "f9dd6b13db4b96548784a7c57bdff2c7152bfd106a6aa414f1c73037e6d5a70f"
+    },
+    {
+      "path": "src/data/media.ts",
+      "bytes": 186,
+      "sha256": "acde3536ce5f026d0b9696124ae6a2e906ed6eda22e9296261de7441f5f9c504"
+    },
+    {
+      "path": "src/data/site.ts",
+      "bytes": 2204,
+      "sha256": "6d06cab85a83b2b125d447a8a99cb24ffcb66767c8bb5684dfac0b9a7a8b7d0d"
+    },
+    {
+      "path": "src/layouts/Layout.astro",
+      "bytes": 5431,
+      "sha256": "c070049f8db5d22432189db9daa98e490bc7db8b5280df9dedb0d85fffeb7e26"
+    },
+    {
+      "path": "src/pages/404.astro",
+      "bytes": 527,
+      "sha256": "8b3dd8554841a31b5fd5942443a9fa9a3bce1d0c19ca2c46cf69f1bf69a26783"
+    },
+    {
+      "path": "src/pages/account-deletion.astro",
+      "bytes": 528,
+      "sha256": "9b0ee027eda1fdf4924126680cc976e4148c69ad6ded77f1c45415627a615f85"
+    },
+    {
+      "path": "src/pages/account-help.astro",
+      "bytes": 489,
+      "sha256": "f46b468368c7a4b3948440c1649ccb122e1aa3f07460d03344d2dfaf195256a1"
+    },
+    {
+      "path": "src/pages/companions.astro",
+      "bytes": 804,
+      "sha256": "01c240b6ecd48682dbc1f69346bc929aca08407017c80115f47d457aa244cb16"
+    },
+    {
+      "path": "src/pages/customization.astro",
+      "bytes": 1893,
+      "sha256": "fd803daba8a0a7b908b40cb408820f81dc8d90a16b6f9a0fe0e36d1da1d4923f"
+    },
+    {
+      "path": "src/pages/gallery.astro",
+      "bytes": 1479,
+      "sha256": "75d88949941ef2e5b96e574bde6f31ef0f720fff7b6556f4bd5e001afe18da62"
+    },
+    {
+      "path": "src/pages/gameplay.astro",
+      "bytes": 1527,
+      "sha256": "b21f0bb8c0d40d68ec4a38a9db984eadf6d9d138d2c0492aa95c8ced88e631bd"
+    },
+    {
+      "path": "src/pages/grimoire.astro",
+      "bytes": 1255,
+      "sha256": "d0beaae26c2ebba7757f89cb66d0d4ffc56099ab76e0470e174f4db3a6413d97"
+    },
+    {
+      "path": "src/pages/index.astro",
+      "bytes": 4393,
+      "sha256": "b7ad64ef00fe3c40114e0599447187437751e2192bd00af66223e9ad49b5ff73"
+    },
+    {
+      "path": "src/pages/laboratories/[slug].astro",
+      "bytes": 2122,
+      "sha256": "0e54e5d1fe2fa301f915d394c39c7e0f9a0f0c75ea4ca77d4ad1250b4113c7f5"
+    },
+    {
+      "path": "src/pages/laboratories/index.astro",
+      "bytes": 633,
+      "sha256": "799b5dfdf85dbd945e4c183942954db58a4b3590f617ea7d7c2980d0ac7ee910"
+    },
+    {
+      "path": "src/pages/press.astro",
+      "bytes": 2003,
+      "sha256": "30cb8ab1c39acb7f830575b0fea5458706da3fe95dcea466a5eecc27e96d5638"
+    },
+    {
+      "path": "src/pages/privacy.astro",
+      "bytes": 510,
+      "sha256": "1b23ea00b84062248f652e2d9b9dbdd655370e35d0bf3912124521493b0a4212"
+    },
+    {
+      "path": "src/pages/robots.txt.ts",
+      "bytes": 372,
+      "sha256": "a9f1ee0e4b317fd5dbb9237d2280bcfa765585b2ed311ace5e612fbc7eae9b11"
+    },
+    {
+      "path": "src/pages/sitemap.xml.ts",
+      "bytes": 437,
+      "sha256": "95956bc1605d03e6d0c31b02a342df074c96116a9d16933717c2542d929a9b77"
+    },
+    {
+      "path": "src/pages/support.astro",
+      "bytes": 2182,
+      "sha256": "45fdbc4354465bf2a1660935f1a77beab0de221b9dc970a439ba08d47000e2ef"
+    },
+    {
+      "path": "src/scripts/interactions.ts",
+      "bytes": 11963,
+      "sha256": "57fbee92f7192f7f07715d6726553a9d785006c2f2ad6b53fa3df26e148136a6"
+    },
+    {
+      "path": "src/styles/enchanted.css",
+      "bytes": 22067,
+      "sha256": "37e0074674a6fb03769d9f06f7ac62493600e640fbcc79dc77c641a8f1a18c18"
+    },
+    {
+      "path": "src/styles/global.css",
+      "bytes": 23360,
+      "sha256": "5ab6703c4ff3fc41118aea7d9be1b5b14c244b09624b4ee45bb87603d91b9fec"
+    },
+    {
+      "path": "src/styles/personality.css",
+      "bytes": 10876,
+      "sha256": "952ccf3b7cd08494041b7c8a7ccb9f8206ded1da45cd603683b153f7a0a000bd"
+    }
+  ]
+}

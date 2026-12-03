@@ -1,0 +1,56 @@
+---
+import { labs, url } from "../../data/site";
+import Layout from "../../layouts/Layout.astro";
+import Intro from "../../components/Intro.astro";
+import Media from "../../components/Media.astro";
+export function getStaticPaths() {
+  return labs.map((lab) => ({ params: { slug: lab.slug }, props: { lab } }));
+}
+const { lab } = Astro.props;
+---
+
+<Layout
+  title={lab.name}
+  description={`${lab.name} in Cursed Potion Lab. ${lab.description}`}
+>
+  <div style={`--room-accent:${lab.accent}`}>
+    <nav class="wrap breadcrumbs" aria-label="Breadcrumb">
+      <a href={url()}>Home</a> / <a href={url("laboratories/")}>Laboratories</a>{" "}
+      / <span>{lab.name}</span>
+    </nav>
+    <Intro eyebrow={lab.note} title={lab.name} description={lab.description} />
+    <section class="wrap room-pair" aria-label={`${lab.name} artwork and gameplay`}>
+      <figure class="room-art"><Media id={`LAB-${lab.id}-ENV`} priority /><figcaption>Original laboratory environment artwork</figcaption></figure>
+      <figure class="room-capture"><Media id={`LAB-${lab.id}-GAMEPLAY`} /><figcaption>Inside the laboratory.</figcaption></figure>
+    </section>
+    <section class="wrap section split room-page">
+      <figure>
+        <Media id={`LAB-${lab.id}-GAMEPLAY`} priority />
+        <figcaption>A peek inside the workbench.</figcaption>
+      </figure>
+      <div>
+        <h2>
+          Make yourself
+          <em>a little at home.</em>
+        </h2>
+        <p>
+          Mix, discover and arrange favorite bottles in an illustrated setting.
+          The atmosphere changes; the invitation to experiment remains.
+        </p>
+        <p>
+          Make a little room for favorite bottles, earned keepsakes and whatever your next experiment brings.
+        </p>
+        <a class="button" href={url("gameplay/")}>
+          Explore the gameplay
+        </a>
+      </div>
+    </section>
+    <nav class="wrap room-links" aria-label="Other laboratories">
+      {labs
+        .filter((l) => l.id !== lab.id)
+        .map((l) => (
+          <a href={url(`laboratories/${l.slug}/`)}>{l.name}</a>
+        ))}
+    </nav>
+  </div>
+</Layout>

@@ -1,0 +1,11 @@
+---
+import { showMedia } from '../data/media';
+import Media from './Media.astro';
+import { url } from '../data/site';
+const strip=showMedia('COMPANION-pip-LOOP');
+---
+<figure class="pip-companion" data-pip>
+  <Media id="COMPANION-pip-STILL" />
+  {strip && <span class="pip-poses" data-pip-poses data-strip={url(strip.path)} aria-hidden="true"></span>}
+  <figcaption>Pip · A little red dragon with a personality of his own.</figcaption>
+</figure>

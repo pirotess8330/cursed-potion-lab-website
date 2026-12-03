@@ -1,0 +1,404 @@
+/* Private hero trials; body and official game/studio branding stay unchanged. */
+
+@font-face {
+  font-family: PennyReview;
+  src: url("../../public/fonts/penny-review.woff2") format("woff2");
+  font-display: swap;
+}
+
+.lettering-review {
+  padding: 10px 24px;
+  background: #211a2c;
+  border-block: 1px solid #a78b6344;
+  text-align: center;
+  color: #dacbe2;
+  font-size: 0.72rem;
+}
+.lettering-review > span {
+  margin-right: 18px;
+}
+.lettering-review > div {
+  display: inline-flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.lettering-review button {
+  background: transparent;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  color: #e0d3e6;
+  min-height: 44px;
+  padding: 6px 9px;
+  font-size: 0.75rem;
+}
+.lettering-review button[aria-pressed="true"] {
+  color: #b8ffe7;
+  border-bottom-color: #b8ffe7;
+}
+.personality-hero .hero-inscription {
+  max-width: 500px;
+  top: 7%;
+}
+.personality-hero h1 {
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+.headline-lead {
+  display: block;
+}
+.personality-hero h1 > em {
+  margin-top: 0.03em;
+  max-width: 100%;
+  width: max-content;
+}
+.personality-hero .hero-inscription .eyebrow {
+  font:
+    1.3rem Body,
+    sans-serif;
+  letter-spacing: 0.03em;
+  text-transform: none;
+  color: #f9dfae;
+  margin-bottom: 16px;
+  transform: rotate(-3deg);
+  transform-origin: left center;
+}
+.personality-hero[data-lettering="swash"] h1 {
+  font-family: SwashReview, Story, serif;
+  font-size: clamp(4rem, 6.5vw, 6.5rem);
+}
+.personality-hero[data-lettering="swash"] .headline-lead {
+  font-size: 0.7em;
+  transform: rotate(-2deg);
+  transform-origin: left bottom;
+}
+.personality-hero[data-lettering="swash"] h1 > em {
+  font-style: normal;
+  font-size: 1em;
+  transform: rotate(-3deg);
+  color: #a7f5df;
+  text-shadow:
+    0 2px 5px #25102c,
+    0 0 24px #9ef9d12b;
+}
+.personality-hero[data-lettering="penny"] h1 {
+  font-size: clamp(3.5rem, 5.3vw, 5.4rem);
+  letter-spacing: 0.01em;
+}
+.personality-hero[data-lettering="penny"] .headline-lead {
+  font:
+    1em Body,
+    sans-serif;
+  transform: rotate(-5deg);
+  transform-origin: left bottom;
+}
+.personality-hero[data-lettering="penny"] h1 > em {
+  font-family: PennyReview, Story, serif;
+  font-style: normal;
+  color: #ffb8d8;
+  transform: rotate(2deg);
+  text-shadow: 0 3px 8px #210822;
+}
+.personality-hero[data-lettering="ink"] h1 {
+  font-family: Story, serif;
+  font-size: clamp(4rem, 6.4vw, 6.5rem);
+}
+.personality-hero[data-lettering="ink"] .headline-lead {
+  font-size: 0.8em;
+  font-style: italic;
+  transform: rotate(-3deg);
+  transform-origin: left bottom;
+}
+.personality-hero[data-lettering="ink"] .headline-lead::first-letter {
+  font-size: 1.6em;
+  color: #f6d69b;
+}
+.personality-hero[data-lettering="ink"] h1 > em {
+  font-size: 1.15em;
+  color: #e4c1ff;
+  transform: rotate(-5deg);
+  text-shadow: 0 0 16px #9d6dc322;
+}
+.letter-star {
+  position: absolute;
+  color: #fff1b5;
+  pointer-events: none;
+  text-shadow: 0 0 14px #d6b9f1;
+}
+.star-a {
+  left: -30px;
+  top: 40%;
+  font-size: 2rem;
+  transform: rotate(-10deg);
+}
+.star-b {
+  right: 6%;
+  top: 62%;
+  font-size: 1rem;
+  transform: rotate(12deg);
+}
+.personality-hero .magic-tagline {
+  font-size: 1.6rem;
+  margin-top: 22px;
+  transform: rotate(-1deg);
+}
+.release-whisper {
+  font:
+    1.25rem Body,
+    sans-serif;
+  color: #f4e4bf;
+  text-shadow: 0 2px 6px #210925;
+  margin: 0;
+  letter-spacing: 0.02em;
+}
+.personality-hero .hero-invitation {
+  top: auto;
+  bottom: 17%;
+}
+.personality-hero .trailer-link {
+  background: transparent;
+  text-shadow: 0 2px 5px #200820;
+}
+.scribbled-note {
+  font:
+    1.8rem/1.2 Body,
+    sans-serif !important;
+  letter-spacing: 0.01em;
+  color: #ffe5af;
+  transform: rotate(-2deg);
+}
+.cabinet-copy .scribbled-note {
+  color: #e8f9cf;
+  margin-block: 18px 22px;
+}
+.bottle-cabinet figcaption {
+  font-family: Body, sans-serif;
+  font-size: 1.2rem;
+}
+.bottle-cabinet figcaption small {
+  font-family: Body, sans-serif;
+  font-size: 0.65rem;
+}
+.curio-shelf .scribbled-note {
+  max-width: 290px;
+}
+.curio-objects {
+  transform: rotate(-1deg);
+}
+.closing .eyebrow {
+  font:
+    1.35rem Body,
+    sans-serif;
+  letter-spacing: 0.025em;
+  text-transform: none;
+}
+.pip-remark {
+  position: absolute;
+  right: -5px;
+  top: 5px;
+  width: 180px;
+  padding: 18px 17px 12px;
+  border: 1px solid #d9b17c;
+  background: #f2dfba;
+  color: #43233d;
+  border-radius: 42% 45% 40% 16%;
+  font:
+    1.55rem/1.05 Body,
+    sans-serif;
+  box-shadow: 0 5px 12px #180b2755;
+  transform: rotate(5deg);
+}
+.pip-remark::after {
+  content: "";
+  position: absolute;
+  left: 14px;
+  bottom: -11px;
+  width: 18px;
+  height: 18px;
+  background: #f2dfba;
+  border-right: 1px solid #d9b17c;
+  transform: skewY(-30deg) rotate(30deg);
+  clip-path: polygon(0 0, 100% 0, 100% 100%);
+}
+.pip-remark small {
+  display: block;
+  font:
+    0.65rem Body,
+    sans-serif;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  margin-top: 8px;
+  color: #593149;
+}
+.pip-remark:hover {
+  background: #fff0cb;
+}
+.pip-remark:hover::after {
+  background: #fff0cb;
+}
+@media (max-width: 1050px) {
+  .personality-hero .hero-inscription {
+    max-width: 410px;
+  }
+  .pip-remark {
+    width: 150px;
+    right: -10px;
+    top: 0;
+    font-size: 1.3rem;
+  }
+}
+@media (max-width: 760px) {
+  .lettering-review {
+    padding: 5px 10px;
+  }
+  .lettering-review > span {
+    display: block;
+    margin: 0;
+    font-size: 0.65rem;
+  }
+  .lettering-review > div {
+    gap: 0;
+    display: flex;
+    justify-content: space-between;
+  }
+  .lettering-review button {
+    font-size: 0.62rem;
+    padding: 6px 3px;
+    min-height: 40px;
+  }
+  .personality-hero .hero-inscription {
+    top: 22px;
+    left: 22px;
+    max-width: 310px;
+  }
+  .personality-hero[data-lettering="swash"] h1 {
+    font-size: 3.75rem;
+  }
+  .personality-hero[data-lettering="penny"] h1 {
+    font-size: 2.8rem;
+  }
+  .personality-hero[data-lettering="ink"] h1 {
+    font-size: 3.6rem;
+  }
+  .personality-hero .hero-inscription .eyebrow {
+    font-size: 1.1rem;
+    margin-bottom: 14px;
+  }
+  .personality-hero h1 > em {
+    margin-left: 0.28em;
+  }
+  .personality-hero .magic-tagline {
+    font-size: 1.4rem;
+    margin: 16px 0 0;
+  }
+  .personality-hero .hero-invitation {
+    bottom: 10px;
+    gap: 0;
+  }
+  .release-whisper {
+    font-size: 1rem;
+  }
+  .personality-hero .trailer-link {
+    line-height: 1.2;
+    min-height: 30px;
+    display: flex;
+    align-items: center;
+  }
+  .star-a {
+    left: -16px;
+    top: 44%;
+    font-size: 1.2rem;
+  }
+  .star-b {
+    right: 2%;
+    top: 70%;
+    font-size: 0.8rem;
+  }
+  .pip-remark {
+    right: -2px;
+    top: 3px;
+    width: 125px;
+    padding: 15px 13px 12px;
+    font-size: 1.15rem;
+  }
+  .pip-remark small {
+    font-size: 0.6rem;
+  }
+  .bottle-cabinet figcaption {
+    font-size: 1.05rem;
+  }
+  .bottle-cabinet figcaption small {
+    font-size: 0.6rem;
+  }
+  .scribbled-note {
+    font-size: 1.55rem !important;
+  }
+  .curio-shelf .scribbled-note {
+    max-width: 280px;
+  }
+}
+@media (max-width: 350px) {
+  .personality-hero .hero-inscription {
+    max-width: 274px;
+  }
+  .personality-hero[data-lettering="swash"] h1 {
+    font-size: 3.2rem;
+  }
+  .personality-hero[data-lettering="penny"] h1 {
+    font-size: 2.4rem;
+  }
+  .personality-hero[data-lettering="ink"] h1 {
+    font-size: 3.1rem;
+  }
+  .pip-remark {
+    right: -7px;
+    width: 113px;
+    font-size: 1.05rem;
+  }
+}
+@media (max-width: 760px) {
+  .lettering-review button {
+    font-size: 0.85rem;
+    min-height: 44px;
+    line-height: 1.2;
+    max-width: 33%;
+  }
+  .lettering-review > span {
+    font-size: 0.75rem;
+  }
+}
+@media (min-width: 761px) {
+  .lettering-review button {
+    font-size: 0.875rem;
+  }
+}
+/* Keep the offscreen skip-link plate fully clipped until keyboard focus. */
+.skip:not(:focus){clip-path:inset(50%);}
+/* Owner refinement: calm serif leads, contained decorative second lines. */
+:is(h1,h2,h3){font-family:Story,Georgia,serif;font-weight:400;letter-spacing:.005em;}
+:is(h1,h2,h3)>em{font-family:var(--heading-accent-font,Story),Georgia,serif;font-weight:400;font-style:var(--heading-accent-style,italic);transform:none;line-height:1.12;text-wrap:balance;}
+.personality-hero .hero-inscription{max-width:460px;top:7%;}
+.personality-hero h1{font-family:Story,Georgia,serif;font-size:clamp(3.4rem,6.1vw,6rem);letter-spacing:.012em;line-height:1.05;}
+.personality-hero .headline-lead{font-family:Story,Georgia,serif;font-style:normal;font-size:1em;letter-spacing:.012em;transform:none;}
+.personality-hero .headline-lead::first-letter{font:inherit;color:inherit;}
+.personality-hero h1>em{font-size:.93em;font-style:var(--heading-accent-style,italic);width:auto;max-width:100%;margin-top:.13em;margin-left:.18em;transform:none;color:#ffb8d8;}
+.personality-hero .hero-inscription .eyebrow,.personality-hero .magic-tagline,.scribbled-note,.curio-objects,.pip-remark,.storybook-capture{transform:none;}
+.bottle-cabinet figure:hover img,.bottle-cabinet figure:focus img{transform:translateY(-5px);}
+.storybook-layout .journal-leaf h2>em{font-size:clamp(.85rem,4.1vw,2.15rem);}
+@media(max-width:760px){.personality-hero .hero-inscription{top:22px;left:22px;max-width:305px;}.personality-hero h1{font-size:3.45rem;}.personality-hero h1>em{margin-left:.16em;}.personality-hero .magic-tagline{margin-top:16px;}.personality-hero .hero-invitation{bottom:10px;}}
+@media(max-width:350px){.personality-hero .hero-inscription{max-width:274px;}.personality-hero h1{font-size:3rem;}}
+:root{--heading-accent-font:PennyReview;--heading-accent-style:normal;}
+.mystery-creature:is(:hover,:focus-visible,[aria-pressed=true]) .mystery-portrait>img{transform:translateY(-4px);}
+.mystery-creature:has(.mystery-rim):is(:hover,:focus-visible,[aria-pressed=true]) .mystery-portrait>img{transform:none;}
+/* Owner spacing pass: preserve hero line spacing, indent the accent clearly. */
+:is(h1,h2,h3)>em{margin-block-start:clamp(.5rem,.32em,1.5rem);}
+.personality-hero h1>em{margin-block-start:.13em;margin-inline-start:.75em;margin-left:.75em;max-width:calc(100% - .75em);}
+.personality-hero .magic-tagline{margin-top:16px;}
+.personality-hero .hero-inscription .eyebrow{font:400 .875rem/1.5 Body,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;}
+.scribbled-note{font:400 1rem/1.6 Body,system-ui,sans-serif!important;letter-spacing:0;}
+.bottle-cabinet figcaption{font-family:Body,system-ui,sans-serif;font-size:.875rem;line-height:1.4;}
+.release-whisper{font:400 .85rem/1.5 Body,system-ui,sans-serif;}
+.closing .eyebrow{font:400 .8rem/1.6 Body,system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;}
+.pip-remark{font:400 1rem/1.35 Body,system-ui,sans-serif;}
+@media(max-width:760px){.personality-hero .magic-tagline{margin-top:10px;}.pip-remark{font-size:.875rem;}.release-whisper{font-size:.8rem;}.bottle-cabinet figcaption{font-size:.875rem;}}
+@media(max-width:350px){.pip-remark{font-size:.875rem;}}

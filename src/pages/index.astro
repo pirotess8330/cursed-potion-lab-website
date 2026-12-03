@@ -1,0 +1,45 @@
+---
+import Layout from '../layouts/Layout.astro';
+import Media from '../components/Media.astro';
+import Teaser from '../components/Teaser.astro';
+import Ingredients from '../components/Ingredients.astro';
+import Bestiary from '../components/Bestiary.astro';
+import Clip from '../components/Clip.astro';
+import LabExplorer from '../components/LabExplorer.astro';
+import ReleaseCTA from '../components/ReleaseCTA.astro';
+import {showMedia} from '../data/media';
+import {url,releaseLabel} from '../data/site';
+const desktop=showMedia('HERO-01'),mobile=showMedia('HERO-02');
+---
+<Layout title="Mix a little mischief" description="A curious little Android potion game. Pour luminous ingredients, stir up surprises and meet the adorable side effects in Cursed Potion Lab.">
+  {mobile && <link slot="head" rel="preload" as="image" type="image/webp" media="(max-width:760px)" href={url(mobile.path)} imagesrcset={mobile.variants?.map(v=>`${url(v.path)} ${v.width}w`).join(', ')} imagesizes="100vw" fetchpriority="high" />}
+
+  <section class="enchanted-hero personality-hero" data-lettering="settled" aria-labelledby="hero-title">
+    <div class="laboratory-scene" aria-hidden="true">{desktop&&<picture>{mobile&&<source media="(max-width:760px)" srcset={mobile.variants?.map(v=>`${url(v.path)} ${v.width}w`).join(', ')||url(mobile.path)} sizes="100vw"/>}<img src={url(desktop.path)} srcset={desktop.variants?.map(v=>`${url(v.path)} ${v.width}w`).join(', ')} sizes="100vw" width={desktop.width} height={desktop.height} alt="" loading="eager" decoding="async" fetchpriority="high" /></picture>}</div>
+    <div class="hero-inscription">
+      <p class="eyebrow">A very curious potion game</p>
+      <h1 id="hero-title"><span class="headline-lead">Mix a little</span><em>mischief.</em></h1><span class="letter-star star-a" aria-hidden="true">✧</span><span class="letter-star star-b" aria-hidden="true">✦</span>
+      <p class="magic-tagline">Pour. Stir. Discover.</p>
+
+    </div>
+    <div class="hero-invitation"><a class="enamel-action" href="#mixing"><Media id="UI-ENAMEL-TEAL"/><span>Let’s make a little magic</span></a><a class="trailer-link" href="#teaser">Watch the trailer</a><p class="release-whisper">{releaseLabel}</p></div>
+
+    <div class="motes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  </section>
+  <section id="mixing" class="chapter mixing-chapter" aria-labelledby="mixing-title">
+    <div class="wrap"><p class="eyebrow">What could possibly go wrong?</p><h2 id="mixing-title">A pour. A swirl. <em>Oh, hello.</em></h2>
+    <div class="living-strip"><Clip id="GAME-pour" title="A little pour…" description="Luminous liquid. Endless possibilities."/><Clip id="GAME-stir" title="A suspicious swirl…" description="Mix colors. Stir up a little trouble."/><Clip id="GAME-discovery" title="A lovely surprise." description="Find out what your curiosity made."/></div>
+    <a class="text-link" href={url('gameplay/')}>Peek inside the workbench</a></div>
+  </section>
+  <Ingredients/>
+  <Bestiary/>
+  <section class="storybook-chapter chapter" aria-labelledby="story-title"><div class="wrap storybook-layout">
+    <figure class="journal-leaf"><Media id="GRIMOIRE-FRAME"/><div><p class="eyebrow">Field notes & little secrets</p><h2 id="story-title">Well, that was <em>unexpected.</em></h2><p>Potions to remember.<br/>Clues to follow.<br/>One more thing to try.</p><a class="ink-link" href={url('grimoire/')}>Open your grimoire</a></div></figure>
+    <figure class="storybook-capture"><Media id="GRIMOIRE-01"/><figcaption>Your discoveries, tucked into an illustrated grimoire.</figcaption></figure>
+    <div class="storybook-curio" aria-hidden="true"><Media id="KEEPSAKES-01"/></div>
+  </div></section>
+  <LabExplorer/>
+  <section class="curio-shelf chapter"><div class="wrap"><div><p class="eyebrow">Make yourself strangely at home</p><h2>A shelf with <em>a story.</em></h2><p class="scribbled-note">A perfectly respectable amount of clutter.</p><a class="text-link" href={url('customization/')}>Make room for magic</a></div><div class="curio-objects"><Media id="GLASS-filled"/><Media id="CUSTOM-curio"/><Media id="KEEPSAKES-01"/></div></div></section>
+  <Teaser/>
+  <section class="closing chapter"><div class="wrap"><p class="eyebrow">Made with magic and questionable judgment.</p><h2>Curiosity looks <em>good on you.</em></h2><ReleaseCTA/></div></section>
+</Layout>

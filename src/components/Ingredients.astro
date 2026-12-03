@@ -1,0 +1,10 @@
+---
+import Media from './Media.astro';
+import {url} from '../data/site';
+const items=[['moonwater','Moonwater'],['star_sand','Star sand'],['opal_chips','Opal chips'],['pearl_essence','Pearl Essence'],['sunspun_syrup','Sunspun Syrup'],['eclipse_essence','Eclipse Essence']];
+---
+<section class="ingredient-cabinet chapter" aria-labelledby="ingredients-title">
+ <div class="cabinet-scenery" aria-hidden="true"><Media id="LAB-apothecary-ENV"/></div>
+ <div class="wrap cabinet-layout"><div class="cabinet-copy"><p class="eyebrow">The cabinet of excellent ideas</p><h2 id="ingredients-title">A pinch of <em>“what if?”</em></h2><p class="scribbled-note">A pinch of this. A questionable amount of that.</p><a class="text-link" href={url('gameplay/')}>Find your next experiment</a></div>
+ <div class="bottle-cabinet">{items.map(([id,name])=><figure tabindex="0"><Media id={`INGREDIENT-${id}`} sizes="(max-width:760px) 28vw,180px"/><figcaption>{name}{id==='eclipse_essence'&&<small>Optional expansion</small>}</figcaption></figure>)}</div></div>
+</section>
