@@ -394,7 +394,7 @@
     "path": "assets/media/flask-filled.webp",
     "width": 640,
     "height": 740,
-    "alt": "GLASS filled — Cursed Potion Lab",
+    "alt": "GLASS filled \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -465,7 +465,7 @@
     "path": "assets/media/game-pour.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME pour — Cursed Potion Lab",
+    "alt": "GAME pour \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -475,7 +475,7 @@
     "path": "assets/media/game-pour-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME pour POSTER — Cursed Potion Lab",
+    "alt": "GAME pour POSTER \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -485,7 +485,7 @@
     "path": "assets/media/game-stir.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME stir — Cursed Potion Lab",
+    "alt": "GAME stir \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -495,7 +495,7 @@
     "path": "assets/media/game-stir-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME stir POSTER — Cursed Potion Lab",
+    "alt": "GAME stir POSTER \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -505,7 +505,7 @@
     "path": "assets/media/game-discovery.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME discovery — Cursed Potion Lab",
+    "alt": "GAME discovery \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -515,7 +515,7 @@
     "path": "assets/media/game-discovery-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME discovery POSTER — Cursed Potion Lab",
+    "alt": "GAME discovery POSTER \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -525,7 +525,7 @@
     "path": "assets/media/game-aurora.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME aurora — Cursed Potion Lab",
+    "alt": "GAME aurora \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -535,7 +535,7 @@
     "path": "assets/media/game-aurora-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME aurora POSTER — Cursed Potion Lab",
+    "alt": "GAME aurora POSTER \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -545,7 +545,7 @@
     "path": "assets/media/game-lightning.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME lightning — Cursed Potion Lab",
+    "alt": "GAME lightning \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -555,7 +555,7 @@
     "path": "assets/media/game-lightning-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME lightning POSTER — Cursed Potion Lab",
+    "alt": "GAME lightning POSTER \u2014 Cursed Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -780,6 +780,36 @@
     "width": 512,
     "height": 512,
     "alt": "Unrevealed companion silhouette 07",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "LEARNING-COLOR",
+    "type": "image",
+    "path": "assets/media/cpl-learning-color-v1.jpg",
+    "width": 1200,
+    "height": 700,
+    "alt": "Three authentic unfinished flasks:turquoise,golden orange and their green mixture",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "LEARNING-PROPORTIONS",
+    "type": "image",
+    "path": "assets/media/cpl-learning-proportions-v1.jpg",
+    "width": 1200,
+    "height": 700,
+    "alt": "Actual mixture comparisons move from teal through green toward yellow green as proportions change",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "LEARNING-SPARKLE",
+    "type": "image",
+    "path": "assets/media/cpl-learning-sparkle-v1.jpg",
+    "width": 1200,
+    "height": 700,
+    "alt": "Actual green mixture before and after gold glitter or pearlescent material;surface appearance changes",
     "approval": "public-approved",
     "variants": []
   }

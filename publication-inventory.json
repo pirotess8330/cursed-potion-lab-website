@@ -17,6 +17,9 @@
     "assets/media/bestiary-07-silhouette.webp",
     "assets/media/companion-pip-poses.webp",
     "assets/media/companion-pip-still.webp",
+    "assets/media/cpl-learning-color-v1.jpg",
+    "assets/media/cpl-learning-proportions-v1.jpg",
+    "assets/media/cpl-learning-sparkle-v1.jpg",
     "assets/media/curio-apothecary-curio.webp",
     "assets/media/current-color-and-glitter-360.webp",
     "assets/media/current-color-and-glitter-600.webp",
@@ -212,6 +215,21 @@
       "path": "public/assets/media/companion-pip-still.webp",
       "bytes": 66082,
       "sha256": "cbf469e1536706f0df2e2fdeb3c4ae062c7f208cc6e1355febf5afb19e817051"
+    },
+    {
+      "path": "public/assets/media/cpl-learning-color-v1.jpg",
+      "bytes": 165933,
+      "sha256": "b36f4acbcf75ab3a8da9eb50694efda73edc00f63042a843c178df8db2b5a320"
+    },
+    {
+      "path": "public/assets/media/cpl-learning-proportions-v1.jpg",
+      "bytes": 163986,
+      "sha256": "4ccf63b656dc4a998ff0034b60982338d94565089c22d29e6342067465a1e38e"
+    },
+    {
+      "path": "public/assets/media/cpl-learning-sparkle-v1.jpg",
+      "bytes": 171614,
+      "sha256": "78438d99adc71b30588121357f80a3972680881def2747acf59bb3498e6dc6fd"
     },
     {
       "path": "public/assets/media/curio-apothecary-curio.webp",
@@ -705,8 +723,8 @@
     },
     {
       "path": "src/data/media-manifest.json",
-      "bytes": 20182,
-      "sha256": "f9dd6b13db4b96548784a7c57bdff2c7152bfd106a6aa414f1c73037e6d5a70f"
+      "bytes": 21167,
+      "sha256": "4702075d1bf579573710f0e123c28f19e9d95d646a9d84ac8e5a4fcb2b755cbb"
     },
     {
       "path": "src/data/media.ts",
@@ -780,8 +798,8 @@
     },
     {
       "path": "src/pages/learning-through-magic.astro",
-      "bytes": 9266,
-      "sha256": "0c26afcd27976644962638cf627b5e3fe4e4a02d88a175d765b0da305c685245"
+      "bytes": 9993,
+      "sha256": "40cc226847503437bf9f40866835a1ac7c7a224b5052df97eff44b61f690abb7"
     },
     {
       "path": "src/pages/press.astro",
