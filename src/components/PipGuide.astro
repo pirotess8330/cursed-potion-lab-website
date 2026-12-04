@@ -1,0 +1,6 @@
+---
+import Media from './Media.astro';
+const {question,pose='GREET'}=Astro.props;
+---
+<aside class="pip-guide" aria-label={"Pip asks: "+question}><Media id={'PIP-GUIDE-'+pose}/><p>{question}</p></aside>
+<style>.pip-guide{display:flex;align-items:center;gap:1rem;margin:1.5rem 0;max-width:36rem}.pip-guide :global(img){width:100px;height:100px;object-fit:contain}.pip-guide p{margin:0;padding:1rem;border:1px solid var(--gold);border-radius:1rem;background:var(--deep);color:var(--paper);font-style:italic}@media(max-width:400px){.pip-guide :global(img){width:72px;height:72px}.pip-guide{gap:.5rem}}</style>

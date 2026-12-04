@@ -812,5 +812,45 @@
     "alt": "Actual green mixture before and after gold glitter or pearlescent material;surface appearance changes",
     "approval": "public-approved",
     "variants": []
+  },
+  {
+    "id": "PIP-GUIDE-REST",
+    "type": "image",
+    "path": "assets/media/cpl-pip-rest-v1.png",
+    "width": 256,
+    "height": 256,
+    "alt": "Pip, the little red dragon",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "PIP-GUIDE-GREET",
+    "type": "image",
+    "path": "assets/media/cpl-pip-greet-v1.png",
+    "width": 256,
+    "height": 256,
+    "alt": "Pip, the little red dragon",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "PIP-GUIDE-CELEBRATE",
+    "type": "image",
+    "path": "assets/media/cpl-pip-celebrate-v1.png",
+    "width": 256,
+    "height": 256,
+    "alt": "Pip, the little red dragon",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "LEARNING-COMPANIONS",
+    "type": "image",
+    "path": "assets/media/cpl-companions-v1.jpg",
+    "width": 1200,
+    "height": 700,
+    "alt": "Pip and seven mysterious companion silhouettes",
+    "approval": "public-approved",
+    "variants": []
   }
 ]
