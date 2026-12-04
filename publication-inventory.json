@@ -109,14 +109,19 @@
       "sha256": "2895cf7a4ca40ca7ee2ac7aa2fd8076e8da0756af2d3e83c1a90304e8fb5b7b0"
     },
     {
-      "path": "astro.config.mjs",
-      "bytes": 256,
-      "sha256": "062ab2839c03ce8986c4c15615b16af2128e75c3688bf693ae568eeb42c0e69e"
-    },
-    {
       "path": "NOTICE.md",
       "bytes": 194,
       "sha256": "58627809e55d0a075e902618390ab3c1f7c6f039b48901b362ffd4b6b3537159"
+    },
+    {
+      "path": "README.md",
+      "bytes": 1871,
+      "sha256": "c0fd8680708bb1292ccfe4af5d6160e5ecf0831a7f484fb14d26b7779c455258"
+    },
+    {
+      "path": "astro.config.mjs",
+      "bytes": 256,
+      "sha256": "062ab2839c03ce8986c4c15615b16af2128e75c3688bf693ae568eeb42c0e69e"
     },
     {
       "path": "package-lock.json",
@@ -604,6 +609,16 @@
       "sha256": "76c7e6647909bbcef7b56b0ef6648c9ad13fe57d09fad2b77d87009979ce9a43"
     },
     {
+      "path": "public/licenses/DM-Sans-OFL.txt",
+      "bytes": 4502,
+      "sha256": "6fbd040a29c2037a765dfb9f2561e9965b5c95c6dcb5dce516089d63d5f17af7"
+    },
+    {
+      "path": "public/licenses/WEB-FONT-DERIVATIVES.txt",
+      "bytes": 243,
+      "sha256": "3c7220e1328bdffc00466a3198a2546445dddf8c3e9a046386dafb5dc4d2ced6"
+    },
+    {
       "path": "public/licenses/brand-pixel-OFL.txt",
       "bytes": 4394,
       "sha256": "86c5e9c9382cdcc5948704fdfe60f2aa164a719746931219a42736ecd9cefbd3"
@@ -624,29 +639,14 @@
       "sha256": "60700d351cac4650c51f3f9db318d2a420f8b45052dba2715eb5fec41f0f6956"
     },
     {
-      "path": "public/licenses/DM-Sans-OFL.txt",
-      "bytes": 4502,
-      "sha256": "6fbd040a29c2037a765dfb9f2561e9965b5c95c6dcb5dce516089d63d5f17af7"
-    },
-    {
       "path": "public/licenses/hennypenny-OFL.txt",
       "bytes": 4677,
       "sha256": "2d83a49d05906b5e23285168e72c0d019fc15e3ad110376f640feeeda34c27d1"
     },
     {
-      "path": "public/licenses/WEB-FONT-DERIVATIVES.txt",
-      "bytes": 243,
-      "sha256": "3c7220e1328bdffc00466a3198a2546445dddf8c3e9a046386dafb5dc4d2ced6"
-    },
-    {
-      "path": "README.md",
-      "bytes": 1402,
-      "sha256": "8cca46b54b34c8d4f472c08a9c296df65cf3fcd620d15dc2bff884c22eb8d651"
-    },
-    {
       "path": "scripts/check-site.mjs",
-      "bytes": 3036,
-      "sha256": "9afca23637ffef4ab6ceebc293e4d20fba3773b31c48a24f1b46cff53a4f455a"
+      "bytes": 3407,
+      "sha256": "d7e76f76d49ba89a09db2a44bfbe7230ea9248fa4300fc32c1fcbbdf410a4e19"
     },
     {
       "path": "scripts/launch-check.mjs",
@@ -660,8 +660,8 @@
     },
     {
       "path": "src/components/Bestiary.astro",
-      "bytes": 2154,
-      "sha256": "bced8cc40da6304d009ececaf5da3c066e8cb5d35f2439ce2cadf10f947c5c0a"
+      "bytes": 2146,
+      "sha256": "23a4eb3ecab8fe8174da70894fc9f44504bd09e723a5b8cb7963d3086366c627"
     },
     {
       "path": "src/components/Clip.astro",
@@ -670,8 +670,8 @@
     },
     {
       "path": "src/components/Ingredients.astro",
-      "bytes": 1052,
-      "sha256": "ce5563393150417b007f5f856b6aebc72df21ff240e5cabccdc2dcbe554d0507"
+      "bytes": 1057,
+      "sha256": "9dd45df66f71401082a04532c513a3755e2f50a5c3bcd276d1b7f16e97e7d4ed"
     },
     {
       "path": "src/components/Intro.astro",
@@ -715,13 +715,13 @@
     },
     {
       "path": "src/data/site.ts",
-      "bytes": 2204,
-      "sha256": "6d06cab85a83b2b125d447a8a99cb24ffcb66767c8bb5684dfac0b9a7a8b7d0d"
+      "bytes": 2233,
+      "sha256": "d2f4b6476cc2002c3fab37242c240d0087d5291e38d31dca29734eaba26c14a6"
     },
     {
       "path": "src/layouts/Layout.astro",
-      "bytes": 5431,
-      "sha256": "c070049f8db5d22432189db9daa98e490bc7db8b5280df9dedb0d85fffeb7e26"
+      "bytes": 5488,
+      "sha256": "0fbcf6c3f6c6df74f7e642f5bc00445464457d0909900f233e8e719b89f0e3dc"
     },
     {
       "path": "src/pages/404.astro",
@@ -765,8 +765,8 @@
     },
     {
       "path": "src/pages/index.astro",
-      "bytes": 4393,
-      "sha256": "b7ad64ef00fe3c40114e0599447187437751e2192bd00af66223e9ad49b5ff73"
+      "bytes": 4383,
+      "sha256": "a96d4988b7389f27c3ab08d9ed4b5294791cf6db91e24a933de2208b24dc30d7"
     },
     {
       "path": "src/pages/laboratories/[slug].astro",
@@ -777,6 +777,11 @@
       "path": "src/pages/laboratories/index.astro",
       "bytes": 633,
       "sha256": "799b5dfdf85dbd945e4c183942954db58a4b3590f617ea7d7c2980d0ac7ee910"
+    },
+    {
+      "path": "src/pages/learning-through-magic.astro",
+      "bytes": 9266,
+      "sha256": "0c26afcd27976644962638cf627b5e3fe4e4a02d88a175d765b0da305c685245"
     },
     {
       "path": "src/pages/press.astro",
@@ -805,8 +810,8 @@
     },
     {
       "path": "src/scripts/interactions.ts",
-      "bytes": 11963,
-      "sha256": "57fbee92f7192f7f07715d6726553a9d785006c2f2ad6b53fa3df26e148136a6"
+      "bytes": 11955,
+      "sha256": "8f8f99804fada43f6e5437a71a4ed1e0c6fe6e523d851ab4c54a0a8f089001fd"
     },
     {
       "path": "src/styles/enchanted.css",

@@ -54,6 +54,7 @@ export const labs = [
 export const routes = [
   "",
   "gameplay/",
+  "learning-through-magic/",
   "laboratories/",
   ...labs.map((l) => `laboratories/${l.slug}/`),
   "companions/",

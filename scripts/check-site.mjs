@@ -64,13 +64,17 @@ for (const file of pages) {
     checked++;
   }
 }
-assert.equal(pages.length, 16);
+assert.equal(pages.length, 17);
 assert(!fs.readFileSync("dist/sitemap.xml", "utf8").includes("media-status/"));
 assert.equal(
   (fs.readFileSync("dist/sitemap.xml", "utf8").match(/<loc>/g) || []).length,
-  15,
+  16,
 );
 if (production) assert(!fs.existsSync("dist/review-media"));
 console.log(
   `PASS: ${pages.length} HTML pages; ${checked} local references; unique SEO, canonical/base paths, release and private-media guards.`,
 );
+
+for(const file of pages)assert(!/questionable judgment|questionable amount/i.test(fs.readFileSync(file,'utf8')),'Family copy regression');
+const learning=fs.readFileSync('dist/learning-through-magic/index.html','utf8');
+assert(learning.includes('sRGB')&&learning.toLowerCase().includes('website-only')&&learning.includes('The Magic of Color'),'Learning page contract');

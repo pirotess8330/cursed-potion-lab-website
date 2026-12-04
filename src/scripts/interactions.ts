@@ -351,7 +351,7 @@ document
   });
 
 const pipRemarks = [
-  "Definitely not responsible for the smoke.",
+  "A little sparkle goes a long way.",
   "That looks almost intentional.",
   "A perfectly respectable amount of sparkle.",
 ];
