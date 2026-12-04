@@ -118,8 +118,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 1871,
-      "sha256": "c0fd8680708bb1292ccfe4af5d6160e5ecf0831a7f484fb14d26b7779c455258"
+      "bytes": 1991,
+      "sha256": "aa25ec9e08a317630e4929371f04353739fef2bb1d900f4266bda3bf5698055a"
     },
     {
       "path": "astro.config.mjs",
