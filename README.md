@@ -1,6 +1,6 @@
-# Cursed Potion Lab website
+# Enchanted Potion Lab website
 
-Astro static website. Node24; npm ci; npm run check; npm run build; npm test. Production root: https://pirotess8330.github.io/cursed-potion-lab-website/.
+Astro static website. Node24; npm ci; npm run check; npm run build; npm test. Production root: https://potionlab.velvetandpixel.com/.
 
 Preparation only: GitHub Pages deployment is manual and blocked by launch-approval.json until final policy, release-copy verification and explicit launch authorization. The game remains in release preparation; no download CTA. No accounts/backend/analytics on the website.
 
@@ -22,3 +22,14 @@ Accepted typography, artwork, layout and the permanent Caveat ban remain intact.
 Prepared production build:17HTMLpages/583local references. The corresponding private
 review passed20responsive/accessibility samples and existing interactive checks.
 Publication/policy/release approvals remain unchanged. No public deployment performed.
+
+
+## December 9, 2026 — approved name, private preparation only
+
+Enchanted Potion Lab; primary tagline Pour. Stir. Discover. Canonical https://potionlab.velvetandpixel.com/ and existing /press/ and /learning-through-magic/ routes are unchanged. Repository/campaign key cursed-potion-lab and Android package com.velvetandpixel.cursedpotionlab remain stable. No provisional ASO suffix is promoted.
+
+Text, accessible names, metadata and structured data now use the approved name. Original typography, hero composition, artwork, Pip/silhouettes, section layout, learning copy and encoded-sRGB website demonstration are retained. Current social metadata uses existing title-free laboratory art pending a renamed composition. Historic title-bearing media remains explicitly labeled; approved replacement wordmark/banners/social/press art are pending Marketing. Authentic screenshots must be recaptured/approved, never painted over.
+
+No new public deployment, release claim or YouTube destination. Store CTA stays disabled; policyVerified and launch approval remain false. The existing prepared policy/account wording remains draft for approval. Website, press and Learning Through Magic are not verified live. No route renames or redirects are necessary.
+
+Printable-resource gallery requirement remains queued: final files and public redistribution approval have not been delivered, and no implemented downloadable gallery was found in this source. Do not add duplicate press pages, empty downloads or invented resources. When final files arrive, use one reusable resource gallery on the existing learning route, with stable resource ID, title, description, local/public verified href, MIME, file size, accessible preview alt/dimensions, version and approval status. Keep source masters private; register only selected derivatives. No additional email export file is required.

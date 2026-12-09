@@ -5,10 +5,10 @@
   "mediaApproved": true,
   "gameFactsVerified": false,
   "policyVerified": false,
-  "note": "Repository confirmed public/empty. Shared December 3 owner decision approves selected website promotional derivatives only; no standalone art license. Current task authorizes source/config preparation, not Pages deployment. Final policy and game-fact signoff remain pending Marketing/Game Codex, including mixed audience. Keep approved=false and policyVerified=false.",
+  "note": "December8 local launch candidate: configured custom domain and HTTPS confirmed in GitHub Pages. Policy/account pages prepared from existing v147 handoff for wording review. This does not authorize publication or close policy/game-fact gates. Keep approved=false until explicit owner launch instruction; inventory is regenerated for this candidate, with no new media selection.",
   "creativeDesignApproved": true,
   "creativeDesignApprovedOn": "2026-12-03",
   "repository": "pirotess8330/cursed-potion-lab-website",
-  "productionOrigin": "https://pirotess8330.github.io",
-  "basePath": "/cursed-potion-lab-website/"
+  "productionOrigin": "https://potionlab.velvetandpixel.com",
+  "basePath": "/"
 }

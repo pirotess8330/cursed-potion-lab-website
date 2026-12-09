@@ -1,8 +1,8 @@
-export const review = false;
+export const review = import.meta.env.SITE_MODE !== "production";
 export const base = import.meta.env.BASE_URL;
 export const url = (path = "") =>
   base + (path.startsWith("/") ? path.slice(1) : path);
-export const studio = "https://pirotess8330.github.io/velvet-and-pixel/";
+export const studio = "https://velvetandpixel.com/";
 export const contact = "velvetandpixel@gmail.com";
 export const release = {
   status: "release-preparation" as

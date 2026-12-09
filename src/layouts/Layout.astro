@@ -11,7 +11,7 @@ interface Props {
   noindex?: boolean;
 }
 const { title, description, noindex = false } = Astro.props;
-const poster = showMedia("SOCIAL-01") || showMedia("PROMO-01");
+const poster = showMedia("HERO-01"); // Title-free approved artwork until Marketing delivers the renamed social composition.
 const icon = showMedia("BRAND-03");
 const canonical = new URL(
   Astro.url.pathname.endsWith("/404/") ? url("404.html") : Astro.url.pathname,
@@ -35,7 +35,7 @@ const nav = [
       name="viewport"
       content="width=device-width,initial-scale=1,viewport-fit=cover"
     />
-    <title>{title} | Cursed Potion Lab</title>
+    <title>{title} | Enchanted Potion Lab</title>
     <meta name="description" content={description} />
     <meta
       name="robots"
@@ -43,10 +43,10 @@ const nav = [
     />
     <link rel="canonical" href={canonical} />
     <meta name="theme-color" content="#18111e" />
-    <meta property="og:title" content={`${title} | Cursed Potion Lab`} />
+    <meta property="og:title" content={`${title} | Enchanted Potion Lab`} />
     <meta property="og:description" content={description} />
-    <meta property="og:site_name" content="Cursed Potion Lab" />
-    <meta name="twitter:title" content={`${title} | Cursed Potion Lab`} />
+    <meta property="og:site_name" content="Enchanted Potion Lab" />
+    <meta name="twitter:title" content={`${title} | Enchanted Potion Lab`} />
     <meta name="twitter:description" content={description} />
     <meta property="og:type" content="website" />
     <meta property="og:url" content={canonical} />
@@ -65,7 +65,7 @@ const nav = [
         <meta property="og:image:height" content={String(poster.height)} />
         <meta
           property="og:image:alt"
-          content="Cursed Potion Lab promotional composite: luminous potion glass, Pip and an illustrated laboratory"
+          content="Enchanted Potion Lab: an illustrated magical laboratory"
         />
       </>
     )}
@@ -83,7 +83,9 @@ const nav = [
       set:html={JSON.stringify({
         "@context": "https://schema.org",
         "@type": "VideoGame",
-        name: "Cursed Potion Lab",
+        name: "Enchanted Potion Lab",
+        alternateName: "Cursed Potion Lab",
+        slogan: "Pour. Stir. Discover.",
         description,
         operatingSystem: "Android",
         applicationCategory: "GameApplication",
@@ -107,10 +109,10 @@ const nav = [
       </div>
     )}
     <header class="site-header wrap">
-      <a class="brand" href={url()} aria-label="Cursed Potion Lab home">
+      <a class="brand" href={url()} aria-label="Enchanted Potion Lab home">
         {icon && <img src={url(icon.path)} width="48" height="48" alt="" />}
         <span>
-          Cursed <em>Potion Lab</em>
+          Enchanted <em>Potion Lab</em>
         </span>
       </a>
       <nav class="desktop-nav" aria-label="Primary">
@@ -133,7 +135,7 @@ const nav = [
     <footer class="wrap">
       <div>
         <a class="brand" href={url()}>
-          Cursed <em>Potion Lab</em>
+          Enchanted <em>Potion Lab</em>
         </a>
         <p>Mix a little mischief.</p>
         <p>

@@ -11,7 +11,7 @@ import {showMedia} from '../data/media';
 import {url,releaseLabel} from '../data/site';
 const desktop=showMedia('HERO-01'),mobile=showMedia('HERO-02');
 ---
-<Layout title="Mix a little mischief" description="A curious little Android potion game. Pour luminous ingredients, stir up surprises and meet the adorable side effects in Cursed Potion Lab.">
+<Layout title="Pour. Stir. Discover." description="A curious little Android potion game. Pour luminous ingredients, stir up surprises and meet the adorable side effects in Enchanted Potion Lab.">
   {mobile && <link slot="head" rel="preload" as="image" type="image/webp" media="(max-width:760px)" href={url(mobile.path)} imagesrcset={mobile.variants?.map(v=>`${url(v.path)} ${v.width}w`).join(', ')} imagesizes="100vw" fetchpriority="high" />}
 
   <section class="enchanted-hero personality-hero" data-lettering="settled" aria-labelledby="hero-title">
@@ -22,7 +22,7 @@ const desktop=showMedia('HERO-01'),mobile=showMedia('HERO-02');
       <p class="magic-tagline">Pour. Stir. Discover.</p>
 
     </div>
-    <div class="hero-invitation"><a class="enamel-action" href="#mixing"><Media id="UI-ENAMEL-TEAL"/><span>Let’s make a little magic</span></a><a class="trailer-link" href="#teaser">Watch the trailer</a><p class="release-whisper">{releaseLabel}</p></div>
+    <div class="hero-invitation"><a class="enamel-action" href="#mixing"><Media id="UI-ENAMEL-TEAL"/><span>Let’s make a little magic</span></a><a class="trailer-link" href="#teaser">See the magic in motion</a><p class="release-whisper">{releaseLabel}</p></div>
 
     <div class="motes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   </section>

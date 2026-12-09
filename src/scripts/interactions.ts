@@ -126,7 +126,7 @@ document.querySelectorAll<HTMLElement>("[data-youtube]").forEach((root) => {
     if (!id || !/^[-\w]{11}$/.test(id)) return;
     const frame = document.createElement("iframe");
     frame.src = `https://www.youtube-nocookie.com/embed/${id}?rel=0`;
-    frame.title = "Cursed Potion Lab official gameplay teaser";
+    frame.title = "Enchanted Potion Lab official gameplay teaser";
     frame.allow = "encrypted-media; fullscreen; picture-in-picture";
     frame.referrerPolicy = "strict-origin-when-cross-origin";
     frame.allowFullscreen = true;

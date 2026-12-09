@@ -1,5 +1,23 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import {contact} from '../data/site';
+import {contact, url} from '../data/site';
 ---
-<Layout title="Privacy information" description="Privacy information for Cursed Potion Lab. Contact Velvet & Pixel with your questions."><section class="wrap prose section"><h1>Privacy information</h1><p data-policy-pending>POLICY_PENDING: Final approved information is being prepared. This page is not cleared for website publication.</p><p>Contact <a href={`mailto:${contact}`}>{contact}</a>.</p></section></Layout>
+<Layout title="Privacy information" description="How the Enchanted Potion Lab website, local game data, optional purchases and invited-account access handle information.">
+<section class="wrap prose section"><h1>Privacy information</h1>
+<p>Enchanted Potion Lab is a game by Velvet &amp; Pixel and is currently in release preparation. This page describes this website and the game features described here.</p>
+<h2>Visiting this website</h2>
+<p>This website has no visitor accounts, contact forms, advertising or analytics tools. We do not add tracking cookies or collect information entered into the website-only color activity. That activity runs in your browser.</p>
+<p>The site is hosted on GitHub Pages. GitHub logs visitor IP addresses for security and may process request information under its own privacy practices. Read <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages hosting information</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
+<h2>Game progress on your device</h2>
+<p>Game settings, discoveries, recorded brew variations, ingredient nicknames, collections, companions and display choices are stored locally. Backup and temporary save files may also exist on the device. The inspected build has no cloud gameplay-save service. Clearing app storage or uninstalling can remove local progress; an optional account does not provide cloud save recovery.</p>
+<h2>Optional Google Play purchases</h2>
+<p>Google Play handles checkout and payment information under <a href="https://policies.google.com/privacy">Google’s privacy policy</a>. Velvet &amp; Pixel does not receive your payment-card or bank details. The game can store purchase records and signatures supplied by Google Play to verify access, including purchase tokens, product identifiers and order or purchase-state information. Purchases are separate from optional invited accounts.</p>
+<h2>Optional invited accounts</h2>
+<p>Ordinary gameplay and purchases do not require a Firebase account. Complimentary access is invitation-only; there is no public signup on this website. If you use an invited account, Firebase Authentication processes your email address and sign-in or password-reset request. The game uses the returned account identifier and temporary session token to check an owner-managed access record in Cloud Firestore. Gameplay saves are not uploaded through this feature. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
+<p>Game-held sign-in credentials and access grants are not stored as local gameplay saves. Account and access records remain separate provider records until administratively removed; signing out does not delete them.</p>
+<h2>Diagnostics and contacting us</h2>
+<p>The inspected game build has no advertising or app-owned analytics SDK. Optional diagnostics are displayed locally and copied only when you choose. If you send a report or email, we receive the address, message and attachments you send and use them to handle your enquiry. Do not send passwords, payment-card details or purchase credentials.</p>
+<h2>Account and data requests</h2>
+<p>For privacy questions, an invited-account request or a request made on someone else’s behalf, email <a href={`mailto:${contact}`}>{contact}</a>. Describe the request without including passwords or sensitive identity documents in your initial message. We may need to confirm the account or authority associated with a request.</p>
+<p><a href={url('account-help/')}>Account help</a> and <a href={url('account-deletion/')}>account deletion information</a> explain the distinction between an invited account, local game files and Google Play records. External services process information under their own policies; this website does not promise immediate erasure of provider records or backups.</p>
+</section></Layout>

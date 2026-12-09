@@ -5,9 +5,10 @@
     "path": "assets/media/banner.webp",
     "width": 1920,
     "height": 1080,
-    "alt": "Cursed Potion Lab official promotional banner; artwork contains baked-in game title.",
+    "alt": "Historical Cursed Potion Lab artwork, retained pending approved Enchanted Potion Lab replacement",
     "approval": "public-approved",
-    "variants": []
+    "variants": [],
+    "rebrandStatus": "historical-branding-awaiting-replacement"
   },
   {
     "id": "LAB-apothecary-ENV",
@@ -292,7 +293,7 @@
     "path": "assets/media/icon-512.webp",
     "width": 512,
     "height": 512,
-    "alt": "Cursed Potion Lab turquoise and violet potion icon",
+    "alt": "Enchanted Potion Lab turquoise and violet potion icon",
     "approval": "public-approved",
     "variants": []
   },
@@ -394,7 +395,7 @@
     "path": "assets/media/flask-filled.webp",
     "width": 640,
     "height": 740,
-    "alt": "GLASS filled \u2014 Cursed Potion Lab",
+    "alt": "GLASS filled — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -450,14 +451,15 @@
     "path": "assets/media/social-1200x630.webp",
     "width": 1200,
     "height": 630,
-    "alt": "Cursed Potion Lab promotional artwork: an illustrated laboratory, luminous potion and Pip.",
+    "alt": "Historical Cursed Potion Lab artwork, retained pending approved Enchanted Potion Lab replacement",
     "approval": "public-approved",
     "variants": [
       {
         "path": "assets/media/social-1200x630.webp",
         "width": 1200
       }
-    ]
+    ],
+    "rebrandStatus": "historical-branding-awaiting-replacement"
   },
   {
     "id": "GAME-pour",
@@ -465,7 +467,7 @@
     "path": "assets/media/game-pour.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME pour \u2014 Cursed Potion Lab",
+    "alt": "GAME pour — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -475,7 +477,7 @@
     "path": "assets/media/game-pour-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME pour POSTER \u2014 Cursed Potion Lab",
+    "alt": "GAME pour POSTER — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -485,7 +487,7 @@
     "path": "assets/media/game-stir.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME stir \u2014 Cursed Potion Lab",
+    "alt": "GAME stir — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -495,7 +497,7 @@
     "path": "assets/media/game-stir-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME stir POSTER \u2014 Cursed Potion Lab",
+    "alt": "GAME stir POSTER — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -505,7 +507,7 @@
     "path": "assets/media/game-discovery.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME discovery \u2014 Cursed Potion Lab",
+    "alt": "GAME discovery — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -515,7 +517,7 @@
     "path": "assets/media/game-discovery-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME discovery POSTER \u2014 Cursed Potion Lab",
+    "alt": "GAME discovery POSTER — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -525,7 +527,7 @@
     "path": "assets/media/game-aurora.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME aurora \u2014 Cursed Potion Lab",
+    "alt": "GAME aurora — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -535,7 +537,7 @@
     "path": "assets/media/game-aurora-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME aurora POSTER \u2014 Cursed Potion Lab",
+    "alt": "GAME aurora POSTER — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -545,7 +547,7 @@
     "path": "assets/media/game-lightning.mp4",
     "width": 560,
     "height": 760,
-    "alt": "GAME lightning \u2014 Cursed Potion Lab",
+    "alt": "GAME lightning — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -555,7 +557,7 @@
     "path": "assets/media/game-lightning-poster.webp",
     "width": 560,
     "height": 760,
-    "alt": "GAME lightning POSTER \u2014 Cursed Potion Lab",
+    "alt": "GAME lightning POSTER — Enchanted Potion Lab",
     "approval": "public-approved",
     "variants": []
   },
@@ -565,7 +567,7 @@
     "path": "assets/media/cursed-potion-lab-vertical-teaser-v146.mp4",
     "width": 720,
     "height": 1280,
-    "alt": "Cursed Potion Lab,pouring,glitter,stirring,discovery,Pip and shelf placement",
+    "alt": "Enchanted Potion Lab,pouring,glitter,stirring,discovery,Pip and shelf placement",
     "approval": "public-approved",
     "variants": []
   },

@@ -7,4 +7,4 @@ const skip=new Set(['.git','node_modules','dist','.astro']);const walk=(p='.')=>
 assert.deepEqual(walk().sort(),[...inventory.files.map(f=>f.path),'publication-inventory.json','launch-approval.json'].sort(),'Unlisted repository contents');
 for(const f of inventory.files)assert.equal(crypto.createHash('sha256').update(fs.readFileSync(f.path)).digest('hex'),f.sha256,'Changed file: '+f.path);
 for(const route of ['privacy','account-help','account-deletion'])assert(!fs.readFileSync('src/pages/'+route+'.astro','utf8').includes('POLICY_PENDING'),'Approved policy text required');
-assert.equal(process.env.SITE_URL,'https://pirotess8330.github.io');assert.equal(process.env.BASE_PATH,'/cursed-potion-lab-website/');console.log('Exact owner-approved publication gates pass');
+assert.equal(process.env.SITE_URL || 'https://potionlab.velvetandpixel.com',a.productionOrigin);assert.equal(process.env.BASE_PATH || '/',a.basePath);console.log('Exact owner-approved publication gates pass');

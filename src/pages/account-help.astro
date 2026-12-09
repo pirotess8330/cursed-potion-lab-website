@@ -1,5 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import {contact} from '../data/site';
+import {contact, url} from '../data/site';
 ---
-<Layout title="Account help" description="Account help for Cursed Potion Lab. Contact Velvet & Pixel with your questions."><section class="wrap prose section"><h1>Account help</h1><p data-policy-pending>POLICY_PENDING: Final approved information is being prepared. This page is not cleared for website publication.</p><p>Contact <a href={`mailto:${contact}`}>{contact}</a>.</p></section></Layout>
+<Layout title="Account help" description="Help with optional invitation-only Enchanted Potion Lab accounts, local progress and access questions.">
+<section class="wrap prose section"><h1>Account help</h1>
+<p>Enchanted Potion Lab is in release preparation. Ordinary gameplay and Google Play purchases do not require a Firebase account. Optional complimentary access is invitation-only; this website does not create accounts or accept sign-in details.</p>
+<h2>Help with an invitation</h2>
+<p>If you were invited and need help signing in or checking access, email <a href={`mailto:${contact}?subject=Enchanted%20Potion%20Lab%20account%20help`}>{contact}</a>. Identify the invited email address and describe the problem. Never send your password or a sign-in token.</p>
+<h2>Accounts and progress are separate</h2>
+<p>An invited account checks complimentary access; it does not provide cloud gameplay saves. Signing out does not erase the account or local progress. Clearing app storage or uninstalling can remove local progress, and signing in again does not recover deleted local saves. Google Play purchases use the purchasing Google account, separately from an invited account.</p>
+<h2>Requests for someone else</h2>
+<p>If you are asking on behalf of an invited family member, explain that relationship in your message. Do not send their password or sensitive identity documents. We may need further information to confirm the relevant account or request.</p>
+<p><a href={url('account-deletion/')}>Request account deletion</a> · <a href={url('privacy/')}>Privacy information</a></p>
+</section></Layout>

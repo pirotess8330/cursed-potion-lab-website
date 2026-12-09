@@ -12,8 +12,8 @@ jobs:
     timeout-minutes: 8
     env:
       SITE_MODE: production
-      SITE_URL: https://pirotess8330.github.io
-      BASE_PATH: /cursed-potion-lab-website/
+      SITE_URL: https://potionlab.velvetandpixel.com
+      BASE_PATH: /
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4

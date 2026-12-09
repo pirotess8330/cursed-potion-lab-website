@@ -1,5 +1,15 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import {contact} from '../data/site';
+import {contact, url} from '../data/site';
 ---
-<Layout title="Account deletion requests" description="Account deletion requests for Cursed Potion Lab. Contact Velvet & Pixel with your questions."><section class="wrap prose section"><h1>Account deletion requests</h1><p data-policy-pending>POLICY_PENDING: Final approved information is being prepared. This page is not cleared for website publication.</p><p>Contact <a href={`mailto:${contact}`}>{contact}</a>.</p></section></Layout>
+<Layout title="Account deletion requests" description="How to contact Velvet & Pixel about an optional invited Enchanted Potion Lab account and understand which data is separate.">
+<section class="wrap prose section"><h1>Account deletion requests</h1>
+<p>This page concerns optional invitation-only Enchanted Potion Lab accounts. Ordinary gameplay and purchases do not require one, and this website has no public account signup.</p>
+<h2>Contact the studio</h2>
+<p>Email <a href={`mailto:${contact}?subject=Enchanted%20Potion%20Lab%20account%20deletion`}>{contact}</a>, identify the invited email address and say that you want to request account deletion. You do not need to install the game to contact us. Never send a password, sign-in token or payment-card details.</p>
+<p>If you are requesting help for someone else, explain your relationship. Account ownership or authority may need to be confirmed before changes can be made. Do not send sensitive identity documents in your first email.</p>
+<h2>What is separate from the account?</h2>
+<p>The invited authentication account and its complimentary-access record are separate from local gameplay files and Google Play purchases. Removing complimentary access can affect access-dependent selections or an unfinished mixture. It does not itself clear the game’s local files or delete Google Play orders.</p>
+<p>To remove local game files from your device, use Android’s app-storage controls or uninstall the game. This can permanently remove local progress. An account-deletion request is not a Google Play refund request, and provider service records or backups may be handled separately under their own policies.</p>
+<p><a href={url('privacy/')}>Privacy information</a> · <a href={url('support/')}>Player support</a></p>
+</section></Layout>

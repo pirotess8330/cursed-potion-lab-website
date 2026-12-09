@@ -1,8 +1,8 @@
 import fs from "node:fs";
 import path from "node:path";
 import assert from "node:assert/strict";
-const base = process.env.BASE_PATH || "/cursed-potion-lab-website/";
-const origin = process.env.SITE_URL || "https://pirotess8330.github.io";
+const base = process.env.BASE_PATH || "/";
+const origin = process.env.SITE_URL || "https://potionlab.velvetandpixel.com";
 const production = true;
 const walk = (p) =>
   fs
