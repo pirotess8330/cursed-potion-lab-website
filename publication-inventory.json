@@ -122,8 +122,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 4667,
-      "sha256": "2415398c3ae5ea61572021523a3ea7ca3d2b4d1898087d1e6ba1f22a7aa11b00"
+      "bytes": 5075,
+      "sha256": "6ff9ab21e4b2345d4750c3dfc500309baec505fb5173df7e3aba80f025adf428"
     },
     {
       "path": "astro.config.mjs",
@@ -762,8 +762,8 @@
     },
     {
       "path": "src/data/site.ts",
-      "bytes": 2249,
-      "sha256": "09a116b9dc2a10d5aedeb7522deedeeb61191497ef9ac6120728d211a64cf261"
+      "bytes": 2248,
+      "sha256": "98354af8e131c9448c6fa76479ef76d937bc4fca4f158cfa30606189c88ec8f3"
     },
     {
       "path": "src/layouts/Layout.astro",

@@ -11,7 +11,7 @@ export const release = {
   storeUrl:
     "https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedpotionlab",
   publicStoreVerifiedAt: null as string | null,
-  policyVerified: false,
+  policyVerified: true,
   pressDownloadsApproved: false,
   youtubeId: null as string | null,
 };

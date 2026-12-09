@@ -1,14 +1,15 @@
 {
-  "approved": false,
+  "approved": true,
   "repositoryConfirmed": true,
   "productionURLConfirmed": true,
   "mediaApproved": true,
-  "gameFactsVerified": false,
-  "policyVerified": false,
-  "note": "December8 local launch candidate: configured custom domain and HTTPS confirmed in GitHub Pages. Policy/account pages prepared from existing v147 handoff for wording review. This does not authorize publication or close policy/game-fact gates. Keep approved=false until explicit owner launch instruction; inventory is regenerated for this candidate, with no new media selection.",
+  "gameFactsVerified": true,
+  "policyVerified": true,
+  "note": "Owner explicitly approved deploy December9 following website/catalog/converter rebrand review. Public brochure facts checked against shared v147/v148 handoff; prepared factual website privacy/account wording approved for this launch. Not a game-release, billing, provider-deletion, child-compliance or replacement-artwork certification. Prelaunch and disabled Play CTA remain.",
   "creativeDesignApproved": true,
   "creativeDesignApprovedOn": "2026-12-03",
   "repository": "pirotess8330/cursed-potion-lab-website",
   "productionOrigin": "https://potionlab.velvetandpixel.com",
-  "basePath": "/"
+  "basePath": "/",
+  "publicInventorySha256": "286b93330ddc005c906da0e60377119ee3089b27df039d313dd14b6b9140cf82"
 }
