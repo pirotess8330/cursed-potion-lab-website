@@ -3,11 +3,12 @@ interface Props {
   eyebrow: string;
   title: string;
   description: string;
+  compact?: boolean;
 }
-const { eyebrow, title, description } = Astro.props;
+const { eyebrow, title, description, compact=false } = Astro.props;
 ---
 
-<section class="wrap page-intro">
+<section class:list={["wrap","page-intro",{"is-compact":compact}]}>
   <p class="eyebrow">{eyebrow}</p>
   <h1>{title}</h1>
   <p class="lede">{description}</p>

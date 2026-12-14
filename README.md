@@ -52,3 +52,18 @@ December14 branding: owner-supplied transparent Enchanted Potion Lab wordmark no
 
 
 December14 icon alignment: official canonical Play Store potion-bottle icon now supplies the header, favicon and BRAND-03 media mapping. Unmodified original retained; small display variants use the existing Astro image pipeline. Other branding,game facts and prelaunch gates remain unchanged.
+
+
+## December 14, 2026 — premium website refinement, OWNER REVIEW ONLY
+
+Prepared on review/premium-refinement, not deployed. The dedicated game gains a centered two-tier gold-wordmark header, accessible native mobile menu with explicit keyboard focus loop, consistent readable typography/focus/button targets, clearer workbench CTA, environment-led room selector, anonymous bestiary framing, and a more prominent full-cover printable library. The studio retains its black/white/pink editorial design with readable navigation, separated portfolio links and a balanced Potion Lab product introduction. The interactive flask/Pip/environment, seven mystery boundaries, existing color demonstration, legal routes and permanent Caveat prohibition are preserved.
+
+Approved gaming master and corrected educational master (v2, without the rejected chemistry wording) are integrated with responsive derivatives and explicit key-art captions. Canonical email media adds epl-gaming-banner-v2.jpg (1200x600) and epl-education-banner-v2.jpg (1200x675); these URLs are STAGED, not verified public until a later approved deployment. All 144 previously published media files/URLs are byte-preserved. Canonical product/root and creative-learning hero mappings use the approved masters; no renderer/footer redesign, production export replacement or sends.
+
+Validation: both Astro checks/builds/static suites pass; 90 actual browser page/viewport cases at360/390/768/1024/1440 and36 WCAG A/AA automated scans report no violations/overflow/broken images. Additional native mobile touch swipe, actual local clip playback, menu Tab/ShiftTab/Escape/focus return, room selection, companion controls, gallery, sRGB reset, reduced motion and seven back-to-top scroll positions pass. Automated checks do not certify universal accessibility or actual Gmail/Outlook rendering. No new dependency, CI job or public deployment.
+
+All19 approved PDFs are byte-preserved: original32970182bytes; lossless web edition28510714bytes;17individual pages unchanged. Full worksheet previews remain uncropped. The prior72/144dpi identity verification remains applicable because files have not changed. Resource URLs and site routes remain stable.
+
+Remaining dependency: Game Codex's current renamed gameplay capture collection. Actual older captures/footage retain baked-in former-name pixels, are explicitly labeled historical and are not presented as final release media. They were not repainted, fabricated or silently replaced. Approved wordmark, icon and both new key-art masters are available; no approved banner is missing. Play remains unverified/prelaunch and YouTube unset. Keep publication inventory/authorization separate from this owner-review branch; owner review is next, not automatic deployment.
+
+Before/after PNGs, browser evidence and review PDF are retained privately under /workspace/artifacts/premium-refinement/. Before captures are actual current live sites; after captures are the private built refinement. Shared Drive handoffs record exact revisions and review PDF location.

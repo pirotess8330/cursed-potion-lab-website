@@ -1,4 +1,6 @@
 ---
+import { Image } from 'astro:assets';
+import educationBanner from '../assets/epl-education-banner-v2.png';
 import Layout from '../layouts/Layout.astro';
 import Intro from '../components/Intro.astro';
 import Media from '../components/Media.astro';
@@ -9,6 +11,7 @@ import {url} from '../data/site';
 ---
 <Layout title="Learning Through Magic — The Magic of Color" description="Little experiments. Big discoveries. Download 17 free illustrated printable activities and explore color, patterns, textures and creative design with Enchanted Potion Lab. No installation required.">
  <Intro eyebrow="Learning Through Magic" title="The Magic of Color" description="Little experiments. Big discoveries."/>
+ <figure class="wrap learning-key-art"><Image src={educationBanner} alt="Enchanted Potion Lab: Little experiments. Big discoveries. Colorful potion key art with a curious cat and an illustrated book" widths={[480,960,1600]} sizes="(max-width:760px) 100vw, 1100px" format="webp" loading="lazy"/><figcaption>Illustrative promotional artwork. Pip guides the website activities below.</figcaption></figure>
  <div class="wrap"><PipGuide question="What do you think will happen?"/><p class="fine">Pip guides these optional website activities. This is not an instructional mode inside the game.</p></div>
  <PrintableResources/>
  <section class="wrap section split learning-opening">

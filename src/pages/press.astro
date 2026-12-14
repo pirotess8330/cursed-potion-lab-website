@@ -1,10 +1,9 @@
 ---
+import { Image } from "astro:assets";
+import gamingBanner from "../assets/epl-gaming-banner-v1.png";
 import Layout from "../layouts/Layout.astro";
 import Intro from "../components/Intro.astro";
-import Media from "../components/Media.astro";
 import { review, contact, url, release } from "../data/site";
-import { showMedia } from "../data/media";
-const poster = showMedia("PROMO-01");
 ---
 
 <Layout
@@ -40,7 +39,7 @@ const poster = showMedia("PROMO-01");
     </a>
   </div>
   <figure class="wrap press-banner">
-    <Media id="PROMO-01" />
+    <Image src={gamingBanner} alt="Enchanted Potion Lab approved promotional key art: a luminous potion, grimoire and moonlit laboratory" widths={[480,960,1600]} sizes="(max-width:760px) 100vw, 1100px" format="webp"/><figcaption>Approved illustrative promotional key art, not a gameplay screenshot.</figcaption>
     <figcaption>Historical artwork shows the former Cursed Potion Lab title. Updated promotional artwork is being prepared.</figcaption>
     {review && (
       <figcaption>
@@ -48,8 +47,8 @@ const poster = showMedia("PROMO-01");
         selection is still pending.
       </figcaption>
     )}
-    {release.pressDownloadsApproved && poster?.approval === "public-approved" && (
-      <a class="button" href={url(poster.path)} download>
+    {release.pressDownloadsApproved && (
+      <a class="button" href={gamingBanner.src} download>
         Download approved promotional artwork
       </a>
     )}

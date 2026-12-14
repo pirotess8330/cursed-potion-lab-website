@@ -6,6 +6,7 @@ import bodyFont from "../../public/fonts/body.woff2?url";
 import "../styles/global.css";
 import "../styles/enchanted.css";
 import "../styles/personality.css";
+import "../styles/refinement.css";
 import { url, review, studio, contact } from "../data/site";
 import { showMedia } from "../data/media";
 interface Props {
@@ -25,7 +26,7 @@ const nav = [
   ["laboratories/", "Laboratories"],
   ["grimoire/", "The grimoire"],
   ["learning-through-magic/", "Learning Through Magic"],
-  ["companions/", "Little creatures"],
+  ["companions/", "Companions"],
   ["gallery/", "Gallery"],
 ];
 ---
@@ -113,22 +114,21 @@ const nav = [
     )}
     <header class="site-header wrap">
       <a class="brand" href={url()} aria-label="Enchanted Potion Lab home">
-        <Image src={gameIcon} width={48} height={48} widths={[48,96]} sizes="48px" format="webp" alt="" />
-        <Image class="game-wordmark" src={gameWordmark} alt="Enchanted Potion Lab" width={640} widths={[320,640]} sizes="200px" format="webp" loading="eager" />
+        <Image class="brand-icon" src={gameIcon} width={48} height={48} widths={[48,96]} sizes="48px" format="webp" alt="" />
+        <Image class="game-wordmark" src={gameWordmark} alt="Enchanted Potion Lab" width={640} widths={[320,640]} sizes="(max-width:900px) 220px, 300px" format="webp" loading="eager" />
       </a>
       <nav class="desktop-nav" aria-label="Primary">
         {nav.map(([p, t]) => (
-          <a href={url(p)}>{t}</a>
+          <a href={url(p)} aria-current={Astro.url.pathname === url(p) ? "page" : Astro.url.pathname.startsWith(url(p)) ? "location" : undefined}>{t}</a>
         ))}
       </nav>
-      <details class="mobile-nav">
-        <summary>Explore the laboratory</summary>
-        <nav aria-label="Mobile">
-          {nav.map(([p, t]) => (
-            <a href={url(p)}>{t}</a>
-          ))}
-        </nav>
-      </details>
+      <button type="button" class="menu-toggle" data-menu-toggle aria-controls="site-menu" aria-expanded="false" aria-haspopup="dialog" hidden><svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="1.5"/></svg>Menu</button>
+      <noscript><nav aria-label="Mobile">{nav.map(([p,t])=><a href={url(p)}>{t}</a>)}</nav></noscript>
+      <dialog id="site-menu" class="site-menu" aria-labelledby="site-menu-title">
+        <div class="menu-heading"><p id="site-menu-title">Your little laboratory</p><button type="button" data-menu-close autofocus aria-label="Close menu">Close <span aria-hidden="true">×</span></button></div>
+        <nav aria-label="Mobile">{[["","Home"],...nav,["press/","Press kit"],["support/","Support"]].map(([p,t])=><a href={url(p)} aria-current={Astro.url.pathname===url(p)?"page":undefined}>{t}<span aria-hidden="true">↗</span></a>)}</nav>
+        <p class="menu-note">Pour. Stir. Discover.<br/><span>In release preparation · Android</span></p>
+      </dialog>
     </header>
     <main id="main" tabindex="-1">
       <slot />
@@ -179,7 +179,3 @@ const nav = [
     </script>
   </body>
 </html>
-
-<style>
-.brand :global(.game-wordmark){width:200px;height:auto;max-width:100%;border-radius:0;object-fit:contain}.brand{min-width:0}footer .brand :global(.game-wordmark){width:230px}@media(max-width:600px){.brand :global(.game-wordmark){width:160px}}
-</style>

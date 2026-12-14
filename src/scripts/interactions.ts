@@ -12,12 +12,12 @@ document
           image.srcset = button.dataset.srcset || "";
           image.alt = button.dataset.alt || "Laboratory preview";
         }
-        const ambience =
-          root.querySelector<HTMLImageElement>(".room-ambience img");
-        if (ambience && button.dataset.envSrc) {
-          ambience.src = button.dataset.envSrc;
-          ambience.srcset = "";
-        }
+        const gameplay=root.querySelector<HTMLImageElement>('.room-gameplay img');
+        if(gameplay&&button.dataset.gameSrc){gameplay.src=button.dataset.gameSrc;gameplay.srcset='';}
+        const title=root.querySelector<HTMLElement>('[data-room-title]');if(title)title.textContent=button.dataset.title||'';
+        const description=root.querySelector<HTMLElement>('[data-room-description]');if(description)description.textContent=button.dataset.description||'';
+        const link=root.querySelector<HTMLAnchorElement>('[data-room-link]');if(link&&button.dataset.href){link.href=button.dataset.href;link.textContent='Explore '+button.dataset.title;}
+        if(button.dataset.accent)root.style.setProperty('--room-accent',button.dataset.accent);
         root.dataset.activeRoom = button.dataset.lab;
         const status = root.querySelector<HTMLElement>("[data-lab-status]");
         if (status) status.textContent = button.textContent + " preview shown.";
@@ -366,3 +366,22 @@ document
       button.dispatchEvent(new CustomEvent("pipremark", { bubbles: true }));
     });
   });
+
+// Native dialog supplies focus trapping, Escape and an inert background.
+const menu=document.querySelector<HTMLDialogElement>('#site-menu');
+const menuToggle=document.querySelector<HTMLButtonElement>('[data-menu-toggle]');
+if(menu && menuToggle){
+ menuToggle.hidden=false;
+ menuToggle.addEventListener('click',()=>{menu.showModal();menuToggle.setAttribute('aria-expanded','true');});
+ menu.querySelector('[data-menu-close]')?.addEventListener('click',()=>menu.close());
+ menu.addEventListener('keydown',e=>{
+  if(e.key!=='Tab')return;
+  const controls=[...menu.querySelectorAll<HTMLElement>('a[href],button:not([disabled]),[tabindex="0"]')].filter(e=>e.getClientRects().length);
+  const first=controls[0],last=controls.at(-1);
+  if(e.shiftKey&&document.activeElement===first){e.preventDefault();last?.focus();}
+  else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first?.focus();}
+ });
+ menu.addEventListener('close',()=>{menuToggle.setAttribute('aria-expanded','false');if(menuToggle.getClientRects().length)menuToggle.focus({preventScroll:true});else document.querySelector<HTMLAnchorElement>('.desktop-nav a')?.focus({preventScroll:true});});
+ menu.addEventListener('click',e=>{if(e.target===menu){const r=menu.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)menu.close();}});
+ matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches&&menu.open)menu.close();});
+}
