@@ -300,94 +300,102 @@
   {
     "id": "LAB-apothecary-GAMEPLAY",
     "type": "image",
-    "path": "assets/media/lab-apothecary-gameplay.webp",
-    "width": 960,
-    "height": 1800,
-    "alt": "Moonlit Apothecary gameplay with a luminous turquoise mixture, ingredient shelf and Pip beside the flask.",
+    "path": "assets/media/epl-desktop-apothecary-v149.webp",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Moonlit Apothecary laboratory with Pip and the approved Enchanted Potion Lab wordmark, captured in the desktop renderer.",
     "approval": "public-approved",
     "variants": [
       {
-        "path": "assets/media/lab-apothecary-gameplay-360.webp",
+        "path": "assets/media/epl-desktop-apothecary-v149-360.webp",
         "width": 360
       },
       {
-        "path": "assets/media/lab-apothecary-gameplay-600.webp",
+        "path": "assets/media/epl-desktop-apothecary-v149-600.webp",
         "width": 600
       },
       {
-        "path": "assets/media/lab-apothecary-gameplay.webp",
-        "width": 960
+        "path": "assets/media/epl-desktop-apothecary-v149.webp",
+        "width": 1080
       }
-    ]
+    ],
+    "sourceVersion": "0.0.149",
+    "captureProvenance": "Actual Linux desktop renderer; native side letterboxing retained. Not an Android device capture."
   },
   {
     "id": "LAB-nocturne-GAMEPLAY",
     "type": "image",
-    "path": "assets/media/lab-nocturne-gameplay.webp",
-    "width": 960,
-    "height": 1800,
-    "alt": "Velvet Nocturne gameplay with violet curtains, ornate glass and the potion workbench.",
+    "path": "assets/media/epl-desktop-nocturne-v149.webp",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Velvet Nocturne laboratory with the approved Enchanted Potion Lab wordmark, captured in the desktop renderer.",
     "approval": "public-approved",
     "variants": [
       {
-        "path": "assets/media/lab-nocturne-gameplay-360.webp",
+        "path": "assets/media/epl-desktop-nocturne-v149-360.webp",
         "width": 360
       },
       {
-        "path": "assets/media/lab-nocturne-gameplay-600.webp",
+        "path": "assets/media/epl-desktop-nocturne-v149-600.webp",
         "width": 600
       },
       {
-        "path": "assets/media/lab-nocturne-gameplay.webp",
-        "width": 960
+        "path": "assets/media/epl-desktop-nocturne-v149.webp",
+        "width": 1080
       }
-    ]
+    ],
+    "sourceVersion": "0.0.149",
+    "captureProvenance": "Actual Linux desktop renderer; native side letterboxing retained. Not an Android device capture."
   },
   {
     "id": "LAB-sparkworks-GAMEPLAY",
     "type": "image",
-    "path": "assets/media/lab-sparkworks-gameplay.webp",
-    "width": 960,
-    "height": 1800,
-    "alt": "The Sparkworks gameplay with a green mixture, mechanical bubbler and ingredient controls.",
+    "path": "assets/media/epl-desktop-sparkworks-v149.webp",
+    "width": 1080,
+    "height": 1920,
+    "alt": "The Sparkworks laboratory with the approved Enchanted Potion Lab wordmark, captured in the desktop renderer.",
     "approval": "public-approved",
     "variants": [
       {
-        "path": "assets/media/lab-sparkworks-gameplay-360.webp",
+        "path": "assets/media/epl-desktop-sparkworks-v149-360.webp",
         "width": 360
       },
       {
-        "path": "assets/media/lab-sparkworks-gameplay-600.webp",
+        "path": "assets/media/epl-desktop-sparkworks-v149-600.webp",
         "width": 600
       },
       {
-        "path": "assets/media/lab-sparkworks-gameplay.webp",
-        "width": 960
+        "path": "assets/media/epl-desktop-sparkworks-v149.webp",
+        "width": 1080
       }
-    ]
+    ],
+    "sourceVersion": "0.0.149",
+    "captureProvenance": "Actual Linux desktop renderer; native side letterboxing retained. Not an Android device capture."
   },
   {
     "id": "GRIMOIRE-01",
     "type": "image",
-    "path": "assets/media/grimoire-current.webp",
-    "width": 960,
-    "height": 1800,
-    "alt": "The illustrated grimoire open to early discovered potions in the actual game.",
+    "path": "assets/media/epl-desktop-grimoire-v149.webp",
+    "width": 1080,
+    "height": 1920,
+    "alt": "An open illustrated grimoire with discovered potions and an undiscovered silhouette, captured in the desktop renderer.",
     "approval": "public-approved",
     "variants": [
       {
-        "path": "assets/media/grimoire-current-360.webp",
+        "path": "assets/media/epl-desktop-grimoire-v149-360.webp",
         "width": 360
       },
       {
-        "path": "assets/media/grimoire-current-600.webp",
+        "path": "assets/media/epl-desktop-grimoire-v149-600.webp",
         "width": 600
       },
       {
-        "path": "assets/media/grimoire-current.webp",
-        "width": 960
+        "path": "assets/media/epl-desktop-grimoire-v149.webp",
+        "width": 1080
       }
-    ]
+    ],
+    "sourceVersion": "0.0.149",
+    "captureProvenance": "Actual Linux desktop renderer; native side letterboxing retained. Not an Android device capture."
   },
   {
     "id": "GLASS-filled",
@@ -589,71 +597,77 @@
   {
     "id": "GAME-COLOR-01",
     "type": "image",
-    "path": "assets/media/current-color-and-glitter.webp",
-    "width": 720,
-    "height": 1350,
-    "alt": "Actual gameplay showing layered color and glitter mixing inside the glass flask.",
+    "path": "assets/media/epl-desktop-color-v149.webp",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Turquoise and golden colors inside an unfinished potion in the authentic Enchanted Potion Lab desktop renderer.",
     "approval": "public-approved",
     "variants": [
       {
-        "path": "assets/media/current-color-and-glitter-360.webp",
+        "path": "assets/media/epl-desktop-color-v149-360.webp",
         "width": 360
       },
       {
-        "path": "assets/media/current-color-and-glitter-600.webp",
+        "path": "assets/media/epl-desktop-color-v149-600.webp",
         "width": 600
       },
       {
-        "path": "assets/media/current-color-and-glitter.webp",
-        "width": 720
+        "path": "assets/media/epl-desktop-color-v149.webp",
+        "width": 1080
       }
-    ]
+    ],
+    "sourceVersion": "0.0.149",
+    "captureProvenance": "Actual Linux desktop renderer; native side letterboxing retained. Not an Android device capture."
   },
   {
     "id": "COMPANION-pip-GAMEPLAY",
     "type": "image",
-    "path": "assets/media/current-pip-animation.webp",
-    "width": 720,
-    "height": 1350,
-    "alt": "Pip reacting beside a luminous mixture in the actual laboratory.",
+    "path": "assets/media/epl-desktop-companion-v149.webp",
+    "width": 1080,
+    "height": 1920,
+    "alt": "Pip beside the flask in the authentic Enchanted Potion Lab desktop renderer.",
     "approval": "public-approved",
     "variants": [
       {
-        "path": "assets/media/current-pip-animation-360.webp",
+        "path": "assets/media/epl-desktop-companion-v149-360.webp",
         "width": 360
       },
       {
-        "path": "assets/media/current-pip-animation-600.webp",
+        "path": "assets/media/epl-desktop-companion-v149-600.webp",
         "width": 600
       },
       {
-        "path": "assets/media/current-pip-animation.webp",
-        "width": 720
+        "path": "assets/media/epl-desktop-companion-v149.webp",
+        "width": 1080
       }
-    ]
+    ],
+    "sourceVersion": "0.0.149",
+    "captureProvenance": "Actual Linux desktop renderer; native side letterboxing retained. Not an Android device capture."
   },
   {
     "id": "CUSTOM-02",
     "type": "image",
-    "path": "assets/media/current-shelf-personalization.webp",
-    "width": 720,
-    "height": 1350,
-    "alt": "The real shelf placement interface with a decorated bottle being arranged in the laboratory.",
+    "path": "assets/media/epl-desktop-customization-v149.webp",
+    "width": 1080,
+    "height": 1920,
+    "alt": "A bottle displayed on the laboratory shelf in an authentic Enchanted Potion Lab desktop capture.",
     "approval": "public-approved",
     "variants": [
       {
-        "path": "assets/media/current-shelf-personalization-360.webp",
+        "path": "assets/media/epl-desktop-customization-v149-360.webp",
         "width": 360
       },
       {
-        "path": "assets/media/current-shelf-personalization-600.webp",
+        "path": "assets/media/epl-desktop-customization-v149-600.webp",
         "width": 600
       },
       {
-        "path": "assets/media/current-shelf-personalization.webp",
-        "width": 720
+        "path": "assets/media/epl-desktop-customization-v149.webp",
+        "width": 1080
       }
-    ]
+    ],
+    "sourceVersion": "0.0.149",
+    "captureProvenance": "Actual Linux desktop renderer; native side letterboxing retained. Not an Android device capture."
   },
   {
     "id": "COMPANION-MYSTERY-01",
