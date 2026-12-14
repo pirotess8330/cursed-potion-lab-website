@@ -290,10 +290,10 @@
   {
     "id": "BRAND-03",
     "type": "image",
-    "path": "assets/media/epl-app-icon-v2.png",
+    "path": "assets/media/epl-app-icon-v3.png",
     "width": 512,
     "height": 512,
-    "alt": "Enchanted Potion Lab jeweled turquoise potion bottle icon",
+    "alt": "Enchanted Potion Lab icon featuring Pip with a glowing turquoise and purple potion",
     "approval": "public-approved",
     "variants": []
   },
