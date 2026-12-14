@@ -5,11 +5,11 @@
   "mediaApproved": true,
   "gameFactsVerified": true,
   "policyVerified": true,
-  "note": "Owner explicitly approved deploy December9 following website/catalog/converter rebrand review. Public brochure facts checked against shared v147/v148 handoff; prepared factual website privacy/account wording approved for this launch. Not a game-release, billing, provider-deletion, child-compliance or replacement-artwork certification. Prelaunch and disabled Play CTA remain.",
+  "note": "Owner explicitly approved deploy December9 following website/catalog/converter rebrand review. Public brochure facts checked against shared v147/v148 handoff; prepared factual website privacy/account wording approved for this launch. Not a game-release, billing, provider-deletion, child-compliance or replacement-artwork certification. Prelaunch and disabled Play CTA remain. December14: owner-approved seventeen-page printable editions and requested website integration; existing brochure approval retained. Email variant production approval and Google Play release remain separate.",
   "creativeDesignApproved": true,
   "creativeDesignApprovedOn": "2026-12-03",
   "repository": "pirotess8330/cursed-potion-lab-website",
   "productionOrigin": "https://potionlab.velvetandpixel.com",
   "basePath": "/",
-  "publicInventorySha256": "286b93330ddc005c906da0e60377119ee3089b27df039d313dd14b6b9140cf82"
+  "publicInventorySha256": "60b7248cc376c0d21bf68e890fd9ee21fa3d0d88077de902c83d61a1024b79ba"
 }

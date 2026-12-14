@@ -36,3 +36,13 @@ Printable-resource gallery requirement remains queued: final files and public re
 
 
 December 9 launch authorization: owner explicitly approved deployment of the prepared Enchanted rebrand and prelaunch policy/account wording. This supersedes earlier publication-pending notes. Approval covers this static website only; Google Play availability, provider erasure testing, final game binaries and new artwork are not certified. Keep prelaunch/no-YouTube state and historical-art disclosures.
+
+## Free printable activities
+
+The Learning Through Magic page includes the approved 17-page Color Exploration Activity Book, standalone individual PDFs and faithful page thumbnails. No installation, registration or purchase is required. Traditional art-color examples are distinguished from artistic game blending and the separate website sRGB demonstration.
+
+- Gallery: https://potionlab.velvetandpixel.com/learning-through-magic/#free-printables
+- Resource metadata: https://potionlab.velvetandpixel.com/resources/printables/manifest-v1.json
+- All download/thumbnail URLs, exact byte sizes and checksums: https://potionlab.velvetandpixel.com/resources/printables/resource-urls-v1.txt
+
+The supplied full-quality PDF is retained byte-for-byte (32,970,182 bytes). The smaller web edition (28,510,714 bytes) removes ASCII85 transport wrapping without recompressing artwork. All 17 pages render identically at tested 72/144dpi; all individual PDFs match their booklet pages. The PDFs are image-based; accessible descriptions are provided in the website gallery without claiming tagged-PDF accessibility. Rejected editions are excluded. Thumbnail images reuse the canonical studio email-media library.

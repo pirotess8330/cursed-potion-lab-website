@@ -122,8 +122,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 5075,
-      "sha256": "6ff9ab21e4b2345d4750c3dfc500309baec505fb5173df7e3aba80f025adf428"
+      "bytes": 6274,
+      "sha256": "3c58e99066c60996d53c6a5265670f3c9df00324b834e08e61f2278669c18e26"
     },
     {
       "path": "astro.config.mjs",
@@ -686,6 +686,111 @@
       "sha256": "2d83a49d05906b5e23285168e72c0d019fc15e3ad110376f640feeeda34c27d1"
     },
     {
+      "path": "public/resources/printables/01-cover-v1.pdf",
+      "bytes": 2109813,
+      "sha256": "80bba4da429ee516634deedd94dd4e5113db8db3da52b577e916b9a7aa28a6f3"
+    },
+    {
+      "path": "public/resources/printables/02-meet-pip-v1.pdf",
+      "bytes": 2171076,
+      "sha256": "b7ae5a901e2a3164cd048bf1bfd3431021ade51654c02ea0bf88d463abcc7b01"
+    },
+    {
+      "path": "public/resources/printables/03-design-a-potion-v1.pdf",
+      "bytes": 1882211,
+      "sha256": "cdfa6e05b6510eb2ebaa90d125aa7a893d5fa27db811f28c413784c1b096ece8"
+    },
+    {
+      "path": "public/resources/printables/04-ingredient-shelf-v1.pdf",
+      "bytes": 2765719,
+      "sha256": "c7ca82469626fe9df112abd5af78c8179d8666f30f07c1ce07048852e8e6d520"
+    },
+    {
+      "path": "public/resources/printables/05-design-your-own-potions-v1.pdf",
+      "bytes": 2264042,
+      "sha256": "bdb28b4e1704523951fafbec9497e7c20103e1d12d5ffbf2566956d408babc7a"
+    },
+    {
+      "path": "public/resources/printables/06-design-your-magical-companion-v1.pdf",
+      "bytes": 1764099,
+      "sha256": "04d3e48e083726c9ce0c815450a3ca217f49a8aa7bda2c06153875157581074d"
+    },
+    {
+      "path": "public/resources/printables/07-mix-and-discover-v1.pdf",
+      "bytes": 1834695,
+      "sha256": "a395494a6469f0874224638c173af75cc2aa072dde9bef70d229ba895636591e"
+    },
+    {
+      "path": "public/resources/printables/08-rainbow-of-potions-v1.pdf",
+      "bytes": 1920034,
+      "sha256": "84b9d5c90c74dfbb9f10cca93c84d58a6f4bb4eefb49dc09d125d4f0db6bef48"
+    },
+    {
+      "path": "public/resources/printables/09-moonlight-or-sunshine-v1.pdf",
+      "bytes": 1858470,
+      "sha256": "6e8765708c227089a9576a18733e36edd17dd108c154e6e4ca158efd9c961a13"
+    },
+    {
+      "path": "public/resources/printables/10-a-little-more-a-little-less-v1.pdf",
+      "bytes": 1803760,
+      "sha256": "10f7f29fa81686d9a001b042faa061344217bc50c1e40e0971499aa3372ad869"
+    },
+    {
+      "path": "public/resources/printables/11-all-that-glitters-v1.pdf",
+      "bytes": 1861238,
+      "sha256": "d189d05c07a3a5c6d9002e6630a7a04724ee2a9bd40dc04a69eefdc55d674701"
+    },
+    {
+      "path": "public/resources/printables/12-pattern-magic-v1.pdf",
+      "bytes": 1645409,
+      "sha256": "69e47f37a73a7b11cffea97b932e9512d01c95eb61e8ee2aa32ca24c9aa20c73"
+    },
+    {
+      "path": "public/resources/printables/13-potion-ingredients-v1.pdf",
+      "bytes": 1864425,
+      "sha256": "aa1db0052163838bb7a7411d2d22bb4c358809ef580d771f50c867a68dc50013"
+    },
+    {
+      "path": "public/resources/printables/14-discovery-journal-v1.pdf",
+      "bytes": 1697308,
+      "sha256": "ea34c3161fba3de616632026f629ded803b35bc851cc93e50a413f3dcd8f7bbf"
+    },
+    {
+      "path": "public/resources/printables/15-design-a-potion-label-v1.pdf",
+      "bytes": 1753754,
+      "sha256": "5f4d0592f6149e58a6c1a242dbfc1971f78e288c6ad206182eb37444ec9573c0"
+    },
+    {
+      "path": "public/resources/printables/16-parent-and-teacher-guide-v1.pdf",
+      "bytes": 1940712,
+      "sha256": "c825b97aa97a457045f34742c75d0ed13f52b2450147dd034301535cd35c49d5"
+    },
+    {
+      "path": "public/resources/printables/17-certified-potion-explorer-v1.pdf",
+      "bytes": 2020740,
+      "sha256": "e4c4e9ce3c0bffbd168cd221be28938172d89581e1a0b7380255255863be8c74"
+    },
+    {
+      "path": "public/resources/printables/enchanted-potion-lab-activity-book-original-v1.pdf",
+      "bytes": 32970182,
+      "sha256": "0acd00b87d729c7e58e8c706fb9d7c84c0793ec11425bc4a01451935ceb043bd"
+    },
+    {
+      "path": "public/resources/printables/enchanted-potion-lab-activity-book-web-v1.pdf",
+      "bytes": 28510714,
+      "sha256": "477b42c07b649d8f8f03bf755845ae21b884fc79009f4c98e597199f0a8077a4"
+    },
+    {
+      "path": "public/resources/printables/manifest-v1.json",
+      "bytes": 14891,
+      "sha256": "cb977394644354bbcee8f165e29150c632e24310b1067f56c96aa3911fd91198"
+    },
+    {
+      "path": "public/resources/printables/resource-urls-v1.txt",
+      "bytes": 7350,
+      "sha256": "b8281180f9ec2c0f558bb0b3f7afbc8906bd07643e135f4569f05cd43c8307ce"
+    },
+    {
       "path": "scripts/check-site.mjs",
       "bytes": 3387,
       "sha256": "47ee56e22550576bd929f236117e3fe2fd8ff89794101305d7d2df81d67b1694"
@@ -741,6 +846,11 @@
       "sha256": "4a7366162a52907d5b0cce6b3fd67885063d0cbb12780c386edd42a3725cb938"
     },
     {
+      "path": "src/components/PrintableResources.astro",
+      "bytes": 5177,
+      "sha256": "39357398d460000e277009fafd3993edbecb5d8a316d23cd0059a9030730cc59"
+    },
+    {
       "path": "src/components/ReleaseCTA.astro",
       "bytes": 531,
       "sha256": "0dd56cc4cb3cc973e29912dd434a1fc5557648fd57dc0ce81fc4625b58aced70"
@@ -759,6 +869,11 @@
       "path": "src/data/media.ts",
       "bytes": 186,
       "sha256": "acde3536ce5f026d0b9696124ae6a2e906ed6eda22e9296261de7441f5f9c504"
+    },
+    {
+      "path": "src/data/printables.json",
+      "bytes": 14891,
+      "sha256": "cb977394644354bbcee8f165e29150c632e24310b1067f56c96aa3911fd91198"
     },
     {
       "path": "src/data/site.ts",
@@ -827,13 +942,13 @@
     },
     {
       "path": "src/pages/learning-through-magic.astro",
-      "bytes": 10941,
-      "sha256": "14337b6293961ddf183bcbe0405aacbf1a1262d2cb89fbc2d8a88b62a121c57b"
+      "bytes": 11077,
+      "sha256": "43acc1f163993b056ee28b5afb40ad820cc8e1a74e5301450ead21bec184b455"
     },
     {
       "path": "src/pages/press.astro",
-      "bytes": 2149,
-      "sha256": "2c7cf5b9a30b2d26189d611dabcf5fd02f0d75652e5dc8649cebce6d9271a228"
+      "bytes": 2692,
+      "sha256": "15ef61e9378c0835001e46513008b70b3b931007db5e63c2369cc1171aa7fc91"
     },
     {
       "path": "src/pages/privacy.astro",
