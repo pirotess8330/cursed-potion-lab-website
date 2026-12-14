@@ -122,8 +122,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6274,
-      "sha256": "3c58e99066c60996d53c6a5265670f3c9df00324b834e08e61f2278669c18e26"
+      "bytes": 6597,
+      "sha256": "6482b71475c3d4170326f7a0e26f205f1d3cce0ef17b43810e32417cbb75598c"
     },
     {
       "path": "astro.config.mjs",
@@ -806,6 +806,11 @@
       "sha256": "56fcbe257972023b5731cb619140ba79820ed5627df92a2582b52bacec1287ad"
     },
     {
+      "path": "src/assets/epl-wordmark-v1.png",
+      "bytes": 1319672,
+      "sha256": "d90de969503bdaeb3d0c1e1ed40f79d2a1d5ce2bd9a01cc16dcf13918195ad26"
+    },
+    {
       "path": "src/components/Bestiary.astro",
       "bytes": 2146,
       "sha256": "23a4eb3ecab8fe8174da70894fc9f44504bd09e723a5b8cb7963d3086366c627"
@@ -882,8 +887,8 @@
     },
     {
       "path": "src/layouts/Layout.astro",
-      "bytes": 5616,
-      "sha256": "ceb2ba3b9c6919c464818b91469773766f079447d2f91f8dbfe981e75b0ea1a5"
+      "bytes": 6224,
+      "sha256": "86821e5f7174f4d3df95940078482cccccf3cbcada40d4ce192b804ab8332b48"
     },
     {
       "path": "src/pages/404.astro",

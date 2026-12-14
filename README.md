@@ -46,3 +46,6 @@ The Learning Through Magic page includes the approved 17-page Color Exploration 
 - All download/thumbnail URLs, exact byte sizes and checksums: https://potionlab.velvetandpixel.com/resources/printables/resource-urls-v1.txt
 
 The supplied full-quality PDF is retained byte-for-byte (32,970,182 bytes). The smaller web edition (28,510,714 bytes) removes ASCII85 transport wrapping without recompressing artwork. All 17 pages render identically at tested 72/144dpi; all individual PDFs match their booklet pages. The PDFs are image-based; accessible descriptions are provided in the website gallery without claiming tagged-PDF accessibility. Rejected editions are excluded. Thumbnail images reuse the canonical studio email-media library.
+
+
+December14 branding: owner-supplied transparent Enchanted Potion Lab wordmark now titles the site header/footer. Original source pixels are preserved; responsive WebP sizes are produced by the existing Astro image pipeline. Copy/SEO names remain accessible live metadata; established hero typography/artwork is retained.
