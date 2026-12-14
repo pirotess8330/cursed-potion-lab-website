@@ -38,6 +38,28 @@
     "assets/media/enamel-plum.webp",
     "assets/media/enamel-teal.webp",
     "assets/media/epl-app-icon-v2.png",
+    "assets/media/epl-app-icon-v3.png",
+    "assets/media/epl-desktop-apothecary-v149-360.webp",
+    "assets/media/epl-desktop-apothecary-v149-600.webp",
+    "assets/media/epl-desktop-apothecary-v149.webp",
+    "assets/media/epl-desktop-color-v149-360.webp",
+    "assets/media/epl-desktop-color-v149-600.webp",
+    "assets/media/epl-desktop-color-v149.webp",
+    "assets/media/epl-desktop-companion-v149-360.webp",
+    "assets/media/epl-desktop-companion-v149-600.webp",
+    "assets/media/epl-desktop-companion-v149.webp",
+    "assets/media/epl-desktop-customization-v149-360.webp",
+    "assets/media/epl-desktop-customization-v149-600.webp",
+    "assets/media/epl-desktop-customization-v149.webp",
+    "assets/media/epl-desktop-grimoire-v149-360.webp",
+    "assets/media/epl-desktop-grimoire-v149-600.webp",
+    "assets/media/epl-desktop-grimoire-v149.webp",
+    "assets/media/epl-desktop-nocturne-v149-360.webp",
+    "assets/media/epl-desktop-nocturne-v149-600.webp",
+    "assets/media/epl-desktop-nocturne-v149.webp",
+    "assets/media/epl-desktop-sparkworks-v149-360.webp",
+    "assets/media/epl-desktop-sparkworks-v149-600.webp",
+    "assets/media/epl-desktop-sparkworks-v149.webp",
     "assets/media/flask-filled.webp",
     "assets/media/game-aurora-poster.webp",
     "assets/media/game-aurora.mp4",
@@ -123,8 +145,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6892,
-      "sha256": "aeeeab6be3c22231c72171ac2295f1c274b141bec450cccd2270d2d369760be1"
+      "bytes": 16726,
+      "sha256": "55b35fbfa15fe15565487bfd2d1a043e24bb973cb163b4a4476bfd9386e3cd08"
     },
     {
       "path": "astro.config.mjs",
@@ -325,6 +347,116 @@
       "path": "public/assets/media/epl-app-icon-v2.png",
       "bytes": 215733,
       "sha256": "d9ef854d6b6199549da42666e83b23b28d6727fb36123880179e248ce71f2d23"
+    },
+    {
+      "path": "public/assets/media/epl-app-icon-v3.png",
+      "bytes": 550252,
+      "sha256": "29298c4d66bf7624269bdb8752b3daeb4db215a5fb61658cf431f22a84257e52"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-apothecary-v149-360.webp",
+      "bytes": 66446,
+      "sha256": "d11541ba058b16d4ac8b6bf8e93ec5b5c474f88dd7a45c8dd5c01d50a9000e0f"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-apothecary-v149-600.webp",
+      "bytes": 153438,
+      "sha256": "dc851d3f06828bd48f761ad6f3ea8540274de928a7a147ad0b28605a0c3511cf"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-apothecary-v149.webp",
+      "bytes": 375010,
+      "sha256": "dfcbd042af716614a88da425d446117db77b7179e09dd23b9240eb1b36848b17"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-color-v149-360.webp",
+      "bytes": 65556,
+      "sha256": "5abaf9913e05824cd7b50461df5548ae02de17d0e360c6c6adeb141e2038835d"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-color-v149-600.webp",
+      "bytes": 151756,
+      "sha256": "9ce6070a858ee79ae3e22f9bf4a4d6c524542f4509efd586d1e8d66875eef3de"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-color-v149.webp",
+      "bytes": 374238,
+      "sha256": "ea95b5c7ee64df6387ac1d7647bdbc5bd8a6a07d8e16449fec3329253a16d21e"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-companion-v149-360.webp",
+      "bytes": 64656,
+      "sha256": "9d1b8e17568d5fa38078e743affbd7b9ca1944839377f6d215b510c7d9f20e3b"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-companion-v149-600.webp",
+      "bytes": 150434,
+      "sha256": "baa472d2b84d89ea23045e4d53e8c177bd48697c756a8eb570c063a40fdd0f05"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-companion-v149.webp",
+      "bytes": 369966,
+      "sha256": "036944dba51a1da485d21a0d2cf86234b112aa697fd51e868eb157663254f639"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-customization-v149-360.webp",
+      "bytes": 63866,
+      "sha256": "6d81bbdffdcd622f2047c5331f52d580cf438d97d687f053e493bfefe5fbdddb"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-customization-v149-600.webp",
+      "bytes": 148482,
+      "sha256": "c8c85dcc418e9f2611f3411b569704b28c7616d2254a8a499e49d2a22f412bc2"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-customization-v149.webp",
+      "bytes": 366184,
+      "sha256": "16517f60c75754b369f14ddab988cdfb2af5f0b0c89f6618dea57247df2c22f3"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-grimoire-v149-360.webp",
+      "bytes": 32844,
+      "sha256": "6fbf959d1b1058724c7387ac7b20ea0fa4a68e7f0970418e26751fa642875ced"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-grimoire-v149-600.webp",
+      "bytes": 73122,
+      "sha256": "5eacc2cf594774ce392117c9cbd3cb3dc5fee64109f55183785cac9335bc8d45"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-grimoire-v149.webp",
+      "bytes": 178278,
+      "sha256": "e0f025b30f1f6e83a4e798d5f5ad648e1076a48b5e5529c4fdee0911eb092351"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-nocturne-v149-360.webp",
+      "bytes": 63648,
+      "sha256": "6639a599bea8fabbe9dee94f5c075e9191fe0ed33c9895461190739d41d929f6"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-nocturne-v149-600.webp",
+      "bytes": 147806,
+      "sha256": "2a1fc68d7502a7d37ae688075b3ea3bbbaef315bbb8e1bb52f2114c1d9b55d2e"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-nocturne-v149.webp",
+      "bytes": 358594,
+      "sha256": "c95c01931ce4bd151dfdc15efe3ed052bd6691ad14acd9b253d7c43eeb336197"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-sparkworks-v149-360.webp",
+      "bytes": 65986,
+      "sha256": "944c91d9a8f0d2cece984d1df49c8eb764f7f94a3ac4d2fce474b1febb22a880"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-sparkworks-v149-600.webp",
+      "bytes": 147032,
+      "sha256": "7d0d365c53bb2827d8525d4fb978edf8bb5167157f00a78a50a6b58f6c6cd67c"
+    },
+    {
+      "path": "public/assets/media/epl-desktop-sparkworks-v149.webp",
+      "bytes": 347888,
+      "sha256": "5c21da5af8c9f93ecc2938504658d89188f2022bdfdeb2e9d1ff55c64fef872e"
     },
     {
       "path": "public/assets/media/flask-filled.webp",
@@ -817,6 +949,21 @@
       "sha256": "d9ef854d6b6199549da42666e83b23b28d6727fb36123880179e248ce71f2d23"
     },
     {
+      "path": "src/assets/epl-app-icon-v3.png",
+      "bytes": 550252,
+      "sha256": "29298c4d66bf7624269bdb8752b3daeb4db215a5fb61658cf431f22a84257e52"
+    },
+    {
+      "path": "src/assets/epl-education-banner-v2.png",
+      "bytes": 2972218,
+      "sha256": "6ade792ab53d2c38c85bbb1a358ac0593500f3955cdb3f260ff5032322e4632d"
+    },
+    {
+      "path": "src/assets/epl-gaming-banner-v1.png",
+      "bytes": 2741447,
+      "sha256": "3b5696f4661f12e4453eceda93c0cd8157318202198e841d01da90683bd06ec6"
+    },
+    {
       "path": "src/assets/epl-wordmark-v1.png",
       "bytes": 1319672,
       "sha256": "d90de969503bdaeb3d0c1e1ed40f79d2a1d5ce2bd9a01cc16dcf13918195ad26"
@@ -838,13 +985,13 @@
     },
     {
       "path": "src/components/Intro.astro",
-      "bytes": 339,
-      "sha256": "7cdc511fbe37446aa36d19327b76b81d8519f0c96a419d6cb685f73c574d643c"
+      "bytes": 409,
+      "sha256": "e690ce5c73b73092be4675daedf14530d7a79ebc59403f9e274bdbf195a35cc5"
     },
     {
       "path": "src/components/LabExplorer.astro",
-      "bytes": 2003,
-      "sha256": "9d41c73b835d3aaf60d47e797893d622117001b53aecc2862d352ef39ef155ac"
+      "bytes": 2137,
+      "sha256": "cb817c6d2393999042df4e35d17031b30aa5ca271d5f866a487646f8afa29885"
     },
     {
       "path": "src/components/Media.astro",
@@ -863,8 +1010,8 @@
     },
     {
       "path": "src/components/PrintableResources.astro",
-      "bytes": 5177,
-      "sha256": "39357398d460000e277009fafd3993edbecb5d8a316d23cd0059a9030730cc59"
+      "bytes": 5220,
+      "sha256": "08c9f2b6964558e8e225d0704250309378ced0724029e5428ad4ee551f84f654"
     },
     {
       "path": "src/components/ReleaseCTA.astro",
@@ -873,13 +1020,13 @@
     },
     {
       "path": "src/components/Teaser.astro",
-      "bytes": 2073,
-      "sha256": "6112635f679f4a027afcd41c9ec498d5f3678c905d0deecc8564e4f72a79cb01"
+      "bytes": 2165,
+      "sha256": "232f29e474543c6abdaf82e2caefe4e604d072ddbbfafe97fce745ae3ab8f3a5"
     },
     {
       "path": "src/data/media-manifest.json",
-      "bytes": 22323,
-      "sha256": "89b19ca3d71b53409ac4c63d21f19556bdc5f13306ee4cbea0402d355ca18a26"
+      "bytes": 23703,
+      "sha256": "2ea4f80a2ba767ce1e886856a8c5b0c53b19788442d8fa298f840542d39960fe"
     },
     {
       "path": "src/data/media.ts",
@@ -898,8 +1045,8 @@
     },
     {
       "path": "src/layouts/Layout.astro",
-      "bytes": 6380,
-      "sha256": "a990ba709e882f12cef84218d34313b15ba49b02c9a6393d993ce400c05f45fa"
+      "bytes": 7155,
+      "sha256": "95cb1bbcd1fb2345411cff9124affaa83e6bb420f1f57e24c2c23ab28d23265d"
     },
     {
       "path": "src/pages/404.astro",
@@ -918,8 +1065,8 @@
     },
     {
       "path": "src/pages/companions.astro",
-      "bytes": 807,
-      "sha256": "29335e8e311abde7325951657c91547f03cbc14355516c780ade85340cd57d00"
+      "bytes": 880,
+      "sha256": "8d41c593858d5e011fa3fe172efda132b9a6028cabf0b8ca5d24735869a881e1"
     },
     {
       "path": "src/pages/customization.astro",
@@ -928,8 +1075,8 @@
     },
     {
       "path": "src/pages/gallery.astro",
-      "bytes": 1482,
-      "sha256": "032c7701131379d4f5f70022e0051818b21c77aa44d8033a4e3b9d5d26dabebb"
+      "bytes": 1568,
+      "sha256": "088e9e71dc1af172a4186762806a5ecb56bf1eb16d74d740167e09a2c590b708"
     },
     {
       "path": "src/pages/gameplay.astro",
@@ -944,7 +1091,7 @@
     {
       "path": "src/pages/index.astro",
       "bytes": 4392,
-      "sha256": "2a29162c098547baa76d72d9c0f27c0e7433ec8f6a50c7ec173920ed155d7502"
+      "sha256": "125fe2f98395222b4e8d3687594a1f2746e7625f5f59f61512603e55abe2310a"
     },
     {
       "path": "src/pages/laboratories/[slug].astro",
@@ -953,18 +1100,18 @@
     },
     {
       "path": "src/pages/laboratories/index.astro",
-      "bytes": 636,
-      "sha256": "69ca42ea4d069e79dbfa45aa65f780f3913b50afc22b30ab47d766ae95003f9e"
+      "bytes": 657,
+      "sha256": "df7fe0e9a8395465f32cc1efca39b53e1a55a02aa861aade9edd2d954758cb1b"
     },
     {
       "path": "src/pages/learning-through-magic.astro",
-      "bytes": 11077,
-      "sha256": "43acc1f163993b056ee28b5afb40ad820cc8e1a74e5301450ead21bec184b455"
+      "bytes": 11587,
+      "sha256": "511ee3fae279255e084c571c766bd8ba841b880c55c067a54172d4ea3b859bd0"
     },
     {
       "path": "src/pages/press.astro",
-      "bytes": 2692,
-      "sha256": "15ef61e9378c0835001e46513008b70b3b931007db5e63c2369cc1171aa7fc91"
+      "bytes": 2770,
+      "sha256": "11a2eb70decf36115a348b60dca2408daacb5de9900d8c5ba7f64ebc132dcfb0"
     },
     {
       "path": "src/pages/privacy.astro",
@@ -988,8 +1135,8 @@
     },
     {
       "path": "src/scripts/interactions.ts",
-      "bytes": 11958,
-      "sha256": "423c55f30100f31086290e442357178cd8f05a964cb081371d00b68daff8d139"
+      "bytes": 13935,
+      "sha256": "55b800f8fff0c6f67cb2bdab3bb82e39f0755cbed93caccd2d7ffb4224c6599f"
     },
     {
       "path": "src/styles/enchanted.css",
@@ -1005,6 +1152,11 @@
       "path": "src/styles/personality.css",
       "bytes": 10876,
       "sha256": "952ccf3b7cd08494041b7c8a7ccb9f8206ded1da45cd603683b153f7a0a000bd"
+    },
+    {
+      "path": "src/styles/refinement.css",
+      "bytes": 16220,
+      "sha256": "27eb48c39363109986ed9a0c94d130869d39fe15a3fd6e958cef6ca751ca1afa"
     }
   ]
 }
