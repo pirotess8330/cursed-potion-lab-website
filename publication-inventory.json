@@ -37,6 +37,7 @@
     "assets/media/cursed-potion-lab-vertical-teaser-v146.mp4",
     "assets/media/enamel-plum.webp",
     "assets/media/enamel-teal.webp",
+    "assets/media/epl-app-icon-v2.png",
     "assets/media/flask-filled.webp",
     "assets/media/game-aurora-poster.webp",
     "assets/media/game-aurora.mp4",
@@ -122,8 +123,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 6597,
-      "sha256": "6482b71475c3d4170326f7a0e26f205f1d3cce0ef17b43810e32417cbb75598c"
+      "bytes": 6892,
+      "sha256": "aeeeab6be3c22231c72171ac2295f1c274b141bec450cccd2270d2d369760be1"
     },
     {
       "path": "astro.config.mjs",
@@ -319,6 +320,11 @@
       "path": "public/assets/media/enamel-teal.webp",
       "bytes": 8424,
       "sha256": "e676ba96b031152bc186be14967506ccf8e81812badb8bc37493612049066591"
+    },
+    {
+      "path": "public/assets/media/epl-app-icon-v2.png",
+      "bytes": 215733,
+      "sha256": "d9ef854d6b6199549da42666e83b23b28d6727fb36123880179e248ce71f2d23"
     },
     {
       "path": "public/assets/media/flask-filled.webp",
@@ -806,6 +812,11 @@
       "sha256": "56fcbe257972023b5731cb619140ba79820ed5627df92a2582b52bacec1287ad"
     },
     {
+      "path": "src/assets/epl-app-icon-v2.png",
+      "bytes": 215733,
+      "sha256": "d9ef854d6b6199549da42666e83b23b28d6727fb36123880179e248ce71f2d23"
+    },
+    {
       "path": "src/assets/epl-wordmark-v1.png",
       "bytes": 1319672,
       "sha256": "d90de969503bdaeb3d0c1e1ed40f79d2a1d5ce2bd9a01cc16dcf13918195ad26"
@@ -867,8 +878,8 @@
     },
     {
       "path": "src/data/media-manifest.json",
-      "bytes": 22313,
-      "sha256": "bfcf878c5b9f5e46befd15cf7e448230f6b8373bb24e37a2125e75eac865e9ea"
+      "bytes": 22323,
+      "sha256": "89b19ca3d71b53409ac4c63d21f19556bdc5f13306ee4cbea0402d355ca18a26"
     },
     {
       "path": "src/data/media.ts",
@@ -887,8 +898,8 @@
     },
     {
       "path": "src/layouts/Layout.astro",
-      "bytes": 6224,
-      "sha256": "86821e5f7174f4d3df95940078482cccccf3cbcada40d4ce192b804ab8332b48"
+      "bytes": 6380,
+      "sha256": "a990ba709e882f12cef84218d34313b15ba49b02c9a6393d993ce400c05f45fa"
     },
     {
       "path": "src/pages/404.astro",

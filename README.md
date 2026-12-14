@@ -49,3 +49,6 @@ The supplied full-quality PDF is retained byte-for-byte (32,970,182 bytes). The 
 
 
 December14 branding: owner-supplied transparent Enchanted Potion Lab wordmark now titles the site header/footer. Original source pixels are preserved; responsive WebP sizes are produced by the existing Astro image pipeline. Copy/SEO names remain accessible live metadata; established hero typography/artwork is retained.
+
+
+December14 icon alignment: official canonical Play Store potion-bottle icon now supplies the header, favicon and BRAND-03 media mapping. Unmodified original retained; small display variants use the existing Astro image pipeline. Other branding,game facts and prelaunch gates remain unchanged.

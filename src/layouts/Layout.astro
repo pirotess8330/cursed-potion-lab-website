@@ -1,5 +1,6 @@
 ---
-import { Image } from "astro:assets";
+import { Image, getImage } from "astro:assets";
+import gameIcon from "../assets/epl-app-icon-v2.png";
 import gameWordmark from "../assets/epl-wordmark-v1.png";
 import bodyFont from "../../public/fonts/body.woff2?url";
 import "../styles/global.css";
@@ -14,7 +15,7 @@ interface Props {
 }
 const { title, description, noindex = false } = Astro.props;
 const poster = showMedia("HERO-01"); // Title-free approved artwork until Marketing delivers the renamed social composition.
-const icon = showMedia("BRAND-03");
+const favicon = await getImage({src:gameIcon,width:64,height:64,format:"png"});
 const canonical = new URL(
   Astro.url.pathname.endsWith("/404/") ? url("404.html") : Astro.url.pathname,
   Astro.site,
@@ -71,7 +72,7 @@ const nav = [
         />
       </>
     )}
-    {icon && <link rel="icon" href={url(icon.path)} />}
+    <link rel="icon" type="image/png" sizes="64x64" href={favicon.src} />
     <link
       rel="preload"
       as="font"
@@ -112,7 +113,7 @@ const nav = [
     )}
     <header class="site-header wrap">
       <a class="brand" href={url()} aria-label="Enchanted Potion Lab home">
-        {icon && <img src={url(icon.path)} width="48" height="48" alt="" />}
+        <Image src={gameIcon} width={48} height={48} widths={[48,96]} sizes="48px" format="webp" alt="" />
         <Image class="game-wordmark" src={gameWordmark} alt="Enchanted Potion Lab" width={640} widths={[320,640]} sizes="200px" format="webp" loading="eager" />
       </a>
       <nav class="desktop-nav" aria-label="Primary">
