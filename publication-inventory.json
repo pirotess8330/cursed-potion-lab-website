@@ -15,8 +15,41 @@
     "assets/media/bestiary-06-poses.webp",
     "assets/media/bestiary-06-silhouette.webp",
     "assets/media/bestiary-07-silhouette.webp",
+    "assets/media/collector-briarheart-filled151.webp",
+    "assets/media/collector-briarheart.webp",
+    "assets/media/collector-cathedral_tear-filled151.webp",
+    "assets/media/collector-cathedral_tear.webp",
+    "assets/media/collector-pressureglass-filled151.webp",
+    "assets/media/collector-pressureglass.webp",
+    "assets/media/companion-bonbon-celebrate-shop151.webp",
+    "assets/media/companion-bonbon-greet-shop151.webp",
+    "assets/media/companion-bonbon-rest-shop151.webp",
+    "assets/media/companion-hush-celebrate-shop151.webp",
+    "assets/media/companion-hush-greet-shop151.webp",
+    "assets/media/companion-hush-rest-shop151.webp",
+    "assets/media/companion-nimbus-celebrate-shop151.webp",
+    "assets/media/companion-nimbus-greet-shop151.webp",
+    "assets/media/companion-nimbus-rest-shop151.webp",
+    "assets/media/companion-nova-celebrate-shop151.webp",
+    "assets/media/companion-nova-greet-shop151.webp",
+    "assets/media/companion-nova-rest-shop151.webp",
+    "assets/media/companion-orbit-celebrate-shop151.webp",
+    "assets/media/companion-orbit-greet-shop151.webp",
+    "assets/media/companion-orbit-rest-shop151.webp",
     "assets/media/companion-pip-poses.webp",
     "assets/media/companion-pip-still.webp",
+    "assets/media/companion-rumble-celebrate-shop151.webp",
+    "assets/media/companion-rumble-greet-shop151.webp",
+    "assets/media/companion-rumble-rest-shop151.webp",
+    "assets/media/companion-thimble-celebrate-shop151.webp",
+    "assets/media/companion-thimble-greet-shop151.webp",
+    "assets/media/companion-thimble-rest-shop151.webp",
+    "assets/media/companion-truffle-celebrate-shop151.webp",
+    "assets/media/companion-truffle-greet-shop151.webp",
+    "assets/media/companion-truffle-rest-shop151.webp",
+    "assets/media/companion-valentine-celebrate-shop151.webp",
+    "assets/media/companion-valentine-greet-shop151.webp",
+    "assets/media/companion-valentine-rest-shop151.webp",
     "assets/media/cpl-companions-v1.jpg",
     "assets/media/cpl-learning-color-v1.jpg",
     "assets/media/cpl-learning-proportions-v1.jpg",
@@ -25,6 +58,12 @@
     "assets/media/cpl-pip-greet-v1.png",
     "assets/media/cpl-pip-rest-v1.png",
     "assets/media/curio-apothecary-curio.webp",
+    "assets/media/curio-magnetic_orrery.webp",
+    "assets/media/curio-premium_apothecary_2.webp",
+    "assets/media/curio-premium_sparkworks_2.webp",
+    "assets/media/curio-premium_sparkworks_3.webp",
+    "assets/media/curio-velvet_rose_cloche.webp",
+    "assets/media/curio-venom_orchid.webp",
     "assets/media/current-color-and-glitter-360.webp",
     "assets/media/current-color-and-glitter-600.webp",
     "assets/media/current-color-and-glitter.webp",
@@ -35,6 +74,14 @@
     "assets/media/current-shelf-personalization-600.webp",
     "assets/media/current-shelf-personalization.webp",
     "assets/media/cursed-potion-lab-vertical-teaser-v146.mp4",
+    "assets/media/effect-confetti-151-poster.webp",
+    "assets/media/effect-confetti-151.mp4",
+    "assets/media/effect-metallic-leaf-151-poster.webp",
+    "assets/media/effect-metallic-leaf-151.mp4",
+    "assets/media/effect-pearlescence-151-poster.webp",
+    "assets/media/effect-pearlescence-151.mp4",
+    "assets/media/effect-wispfire-151-poster.webp",
+    "assets/media/effect-wispfire-151.mp4",
     "assets/media/enamel-plum.webp",
     "assets/media/enamel-teal.webp",
     "assets/media/epl-app-icon-v2.png",
@@ -85,6 +132,8 @@
     "assets/media/ingredient-eclipse_essence-180.webp",
     "assets/media/ingredient-eclipse_essence-280.webp",
     "assets/media/ingredient-eclipse_essence.webp",
+    "assets/media/ingredient-frostglass_syrup.webp",
+    "assets/media/ingredient-heart_confetti.webp",
     "assets/media/ingredient-moonwater-180.webp",
     "assets/media/ingredient-moonwater-280.webp",
     "assets/media/ingredient-moonwater.webp",
@@ -94,12 +143,14 @@
     "assets/media/ingredient-pearl_essence-180.webp",
     "assets/media/ingredient-pearl_essence-280.webp",
     "assets/media/ingredient-pearl_essence.webp",
+    "assets/media/ingredient-rose_gold_leaf.webp",
     "assets/media/ingredient-star_sand-180.webp",
     "assets/media/ingredient-star_sand-280.webp",
     "assets/media/ingredient-star_sand.webp",
     "assets/media/ingredient-sunspun_syrup-180.webp",
     "assets/media/ingredient-sunspun_syrup-280.webp",
     "assets/media/ingredient-sunspun_syrup.webp",
+    "assets/media/ingredient-wispfire.webp",
     "assets/media/keepsake-moonlit-keepsake.webp",
     "assets/media/lab-apothecary-environment-360.webp",
     "assets/media/lab-apothecary-environment-600.webp",
@@ -145,8 +196,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 18202,
-      "sha256": "436abc92a32f8087b322e4c1fb8aad5e14087c380c496d92b2128ba4d82b7c1e"
+      "bytes": 27533,
+      "sha256": "e34d44fd5d79684b00765425f9b7ca7a2f774ef1334d04bf30e88014c6d1da35"
     },
     {
       "path": "astro.config.mjs",
@@ -234,6 +285,111 @@
       "sha256": "39260a13ec5bafa83290487547994e16cae78ab714f50e65069df35c6bc312a9"
     },
     {
+      "path": "public/assets/media/collector-briarheart-filled151.webp",
+      "bytes": 132670,
+      "sha256": "14174adcb800e463076a8afbfca74df25b31e87097d36321c9abe0db117adf51"
+    },
+    {
+      "path": "public/assets/media/collector-briarheart.webp",
+      "bytes": 131728,
+      "sha256": "1a0a381c6c7ec98d95cd328817bebbfba03320ff609253c1298418e713162347"
+    },
+    {
+      "path": "public/assets/media/collector-cathedral_tear-filled151.webp",
+      "bytes": 103840,
+      "sha256": "a4019ee49e0863a00e918f70e9a8fe944e6599220bbf7a65320f938f6e601d0b"
+    },
+    {
+      "path": "public/assets/media/collector-cathedral_tear.webp",
+      "bytes": 103684,
+      "sha256": "cd2ea9771e0d24a577f350689de9d4e89b938287d835d531c562af6fc50ae63d"
+    },
+    {
+      "path": "public/assets/media/collector-pressureglass-filled151.webp",
+      "bytes": 89492,
+      "sha256": "ce2f73796e844dadae5d5d748d5ebfead5dcab7ddb6e2698b580c9ef95440cc9"
+    },
+    {
+      "path": "public/assets/media/collector-pressureglass.webp",
+      "bytes": 68694,
+      "sha256": "8b36c54b078fb0b1e1bc93bfaa112d9d8c21e637e74afd61fe129cac0ba17612"
+    },
+    {
+      "path": "public/assets/media/companion-bonbon-celebrate-shop151.webp",
+      "bytes": 54942,
+      "sha256": "3e9ce56ac321035652744361c1f3fb4f3877d242e998f18317fa8b8ed9a01ad1"
+    },
+    {
+      "path": "public/assets/media/companion-bonbon-greet-shop151.webp",
+      "bytes": 55130,
+      "sha256": "65464a3fa0f58232c344419afc5268b480a9032ae0d4b09b0cd55fe2051c320f"
+    },
+    {
+      "path": "public/assets/media/companion-bonbon-rest-shop151.webp",
+      "bytes": 52424,
+      "sha256": "948ee24101726cdcaade1514a417d2ecaa4d3ae093bc720d489651e47d962a48"
+    },
+    {
+      "path": "public/assets/media/companion-hush-celebrate-shop151.webp",
+      "bytes": 97446,
+      "sha256": "2669590623b0f99dc4246f2eb88187615d31d27c14bdd5198aa0a2544d00990a"
+    },
+    {
+      "path": "public/assets/media/companion-hush-greet-shop151.webp",
+      "bytes": 102770,
+      "sha256": "fa8e4b7c3f231d8bbba151d08ae192b80ee318a2d99cf4ccc8d8864c2145dd7b"
+    },
+    {
+      "path": "public/assets/media/companion-hush-rest-shop151.webp",
+      "bytes": 95304,
+      "sha256": "90402c4ae183d4b6ee160a7a947c25943bee3bea002c076911a76b762f173309"
+    },
+    {
+      "path": "public/assets/media/companion-nimbus-celebrate-shop151.webp",
+      "bytes": 59664,
+      "sha256": "d6edf5e29ca452ecacf0a439ca9a212cadc8f265ef0b53c2d048659c95019e9c"
+    },
+    {
+      "path": "public/assets/media/companion-nimbus-greet-shop151.webp",
+      "bytes": 56426,
+      "sha256": "80e89022f80239fd77c5c424de2878193ce18dc457916d0e411e9c42432a9bae"
+    },
+    {
+      "path": "public/assets/media/companion-nimbus-rest-shop151.webp",
+      "bytes": 55700,
+      "sha256": "0b593208798d909bb6b4708b94fce064890de180bee6d85ed379b5efbb8915cd"
+    },
+    {
+      "path": "public/assets/media/companion-nova-celebrate-shop151.webp",
+      "bytes": 59116,
+      "sha256": "6c3e5a862132580cc8531017b25fd6163a599803b71a7dd3379f4b4cff740f61"
+    },
+    {
+      "path": "public/assets/media/companion-nova-greet-shop151.webp",
+      "bytes": 57360,
+      "sha256": "7e0d3257e90a6343af1f94474580db99696b5e595358cfb05613c55d96923c4b"
+    },
+    {
+      "path": "public/assets/media/companion-nova-rest-shop151.webp",
+      "bytes": 58124,
+      "sha256": "6c7bd2ef5bfd8dbf83cbaa87592512b6be0b80b52a914094350cc3c6250db637"
+    },
+    {
+      "path": "public/assets/media/companion-orbit-celebrate-shop151.webp",
+      "bytes": 43110,
+      "sha256": "fbdaa5dc0300d8cc814e98cfd199cae9f88d922a95e79fabba4dc6c9f8db6098"
+    },
+    {
+      "path": "public/assets/media/companion-orbit-greet-shop151.webp",
+      "bytes": 43996,
+      "sha256": "c51b1d15d85bd8cec79a26ddf73cabd75eb9e85a9e880a046b1e6094f0d9a4d9"
+    },
+    {
+      "path": "public/assets/media/companion-orbit-rest-shop151.webp",
+      "bytes": 42998,
+      "sha256": "ac9ec1f8e7b97d68dcf54db5c50a55f892012212141553ff56f1d1d38752a35d"
+    },
+    {
       "path": "public/assets/media/companion-pip-poses.webp",
       "bytes": 220576,
       "sha256": "5f2807bcf9705bca003bcddbb4900f8433b8fdc0178848bcaf5dfa600eacf217"
@@ -242,6 +398,66 @@
       "path": "public/assets/media/companion-pip-still.webp",
       "bytes": 66082,
       "sha256": "cbf469e1536706f0df2e2fdeb3c4ae062c7f208cc6e1355febf5afb19e817051"
+    },
+    {
+      "path": "public/assets/media/companion-rumble-celebrate-shop151.webp",
+      "bytes": 61784,
+      "sha256": "b9809493fde45914976b4ba981352fd362c78da39a24ca9d6accace932e54645"
+    },
+    {
+      "path": "public/assets/media/companion-rumble-greet-shop151.webp",
+      "bytes": 49172,
+      "sha256": "dc20078f92335a3fddd6e7289c36e108a2d1aaef6c12f82f0c3dabbc49c048b3"
+    },
+    {
+      "path": "public/assets/media/companion-rumble-rest-shop151.webp",
+      "bytes": 48488,
+      "sha256": "210e8c586ecdc78d59e48d78e71e1e1632cd9bf8c047fa50d35a842782d48231"
+    },
+    {
+      "path": "public/assets/media/companion-thimble-celebrate-shop151.webp",
+      "bytes": 61550,
+      "sha256": "5b02e45e37da0279264d44d7e359a56bbc76c8d77befee4c23eb473cebaeaac1"
+    },
+    {
+      "path": "public/assets/media/companion-thimble-greet-shop151.webp",
+      "bytes": 59014,
+      "sha256": "eada6ab2f3522bd7342d88c27e123c3cdd880f0fb574993038ad5a61d6282c6d"
+    },
+    {
+      "path": "public/assets/media/companion-thimble-rest-shop151.webp",
+      "bytes": 58226,
+      "sha256": "9cb628bd22d4df05c3ea4b3bac8384d8d87986b04bb4fb3f92a9e744ff86ad39"
+    },
+    {
+      "path": "public/assets/media/companion-truffle-celebrate-shop151.webp",
+      "bytes": 56112,
+      "sha256": "9829f287b26b65170a649fad38f2c082136f35ebaf4c67932b4136b00d925de9"
+    },
+    {
+      "path": "public/assets/media/companion-truffle-greet-shop151.webp",
+      "bytes": 49662,
+      "sha256": "5ee4e08ae3726bfeff991d7384613b996857df821e6fcfc3c137da15d18fdf01"
+    },
+    {
+      "path": "public/assets/media/companion-truffle-rest-shop151.webp",
+      "bytes": 44616,
+      "sha256": "82cb2182d862bd21a1c87881e84e2627696745c3eef37e7559a1bff6247ad086"
+    },
+    {
+      "path": "public/assets/media/companion-valentine-celebrate-shop151.webp",
+      "bytes": 67996,
+      "sha256": "e89088fc7d837350c61a2058c8ab3976857f296516553c9d433f4c5354040fc3"
+    },
+    {
+      "path": "public/assets/media/companion-valentine-greet-shop151.webp",
+      "bytes": 52642,
+      "sha256": "e987fee383d55028de9aaa0b1b78493900a2716e7460bd83f9fd9705e6014c51"
+    },
+    {
+      "path": "public/assets/media/companion-valentine-rest-shop151.webp",
+      "bytes": 55286,
+      "sha256": "8f0eef492e83c7434bb05b4445be36eb76614847fbd8a2983c991c02d046e582"
     },
     {
       "path": "public/assets/media/cpl-companions-v1.jpg",
@@ -282,6 +498,36 @@
       "path": "public/assets/media/curio-apothecary-curio.webp",
       "bytes": 43908,
       "sha256": "efc0c94c115ec4e84c49ea4a3d070a0fc4af46ebdca1d031233a692107b3fba0"
+    },
+    {
+      "path": "public/assets/media/curio-magnetic_orrery.webp",
+      "bytes": 85442,
+      "sha256": "da987bef37377bce575ee75a1c6cfee262d1d9b3825839ca8673af432794869f"
+    },
+    {
+      "path": "public/assets/media/curio-premium_apothecary_2.webp",
+      "bytes": 62548,
+      "sha256": "285c99e1b3638990078f35e19e10c4024ef3654e19e390a403f5b8dfdf0a5d82"
+    },
+    {
+      "path": "public/assets/media/curio-premium_sparkworks_2.webp",
+      "bytes": 59564,
+      "sha256": "d05f14877425940216b9afedb5a71260a7c7102df19b77bd02e2abeca2575408"
+    },
+    {
+      "path": "public/assets/media/curio-premium_sparkworks_3.webp",
+      "bytes": 78200,
+      "sha256": "f75530bc34c9c55bfd8f3c152cf4db46e420a5e1fd5340a627a3502bffd0d567"
+    },
+    {
+      "path": "public/assets/media/curio-velvet_rose_cloche.webp",
+      "bytes": 55594,
+      "sha256": "075fa7caa7c1a937f98b894c0490852f0ca0e604fb3dbb320d1acf6934ba1079"
+    },
+    {
+      "path": "public/assets/media/curio-venom_orchid.webp",
+      "bytes": 91242,
+      "sha256": "3ef8a3ec3cf8b3090cc543c4fafa2d78b53c6a6fc68a370b1f37d273ec2c59c7"
     },
     {
       "path": "public/assets/media/current-color-and-glitter-360.webp",
@@ -332,6 +578,46 @@
       "path": "public/assets/media/cursed-potion-lab-vertical-teaser-v146.mp4",
       "bytes": 2575863,
       "sha256": "d985c5b980b54a441f4d60fd3fe9895f5fb48c114de597bcb2612ffc60bc6681"
+    },
+    {
+      "path": "public/assets/media/effect-confetti-151-poster.webp",
+      "bytes": 22246,
+      "sha256": "9707e5057ab6d63a7ce00608f5a4eb15915d37920665c71a113c31057b86d3a7"
+    },
+    {
+      "path": "public/assets/media/effect-confetti-151.mp4",
+      "bytes": 269675,
+      "sha256": "9c0c5595f0cfbe06124909e627b6009f9e6d0039fff0bb5a0d0e6fa1cc7566e6"
+    },
+    {
+      "path": "public/assets/media/effect-metallic-leaf-151-poster.webp",
+      "bytes": 24040,
+      "sha256": "65745b4428172b1d00dd86b7134f866a2902456393b3694f5d1ba641519069bd"
+    },
+    {
+      "path": "public/assets/media/effect-metallic-leaf-151.mp4",
+      "bytes": 291225,
+      "sha256": "e028cc66bd5985375be5ef35917f91f2fe9dd66f11f5a79f8b6310c1c17e37f6"
+    },
+    {
+      "path": "public/assets/media/effect-pearlescence-151-poster.webp",
+      "bytes": 17310,
+      "sha256": "da9b6366ff1d235e0efd033d809e7423590b8c283da45a1b72ea180ad9b7f514"
+    },
+    {
+      "path": "public/assets/media/effect-pearlescence-151.mp4",
+      "bytes": 96328,
+      "sha256": "3d874a83e3015ce5729605e830a8f486bbdbc911b642f94ff87964e7c2aad437"
+    },
+    {
+      "path": "public/assets/media/effect-wispfire-151-poster.webp",
+      "bytes": 21018,
+      "sha256": "c2ffe0e4170602de20aee9b74eeff335b7063e18c0e7331f0a7fc333b5b3d4a8"
+    },
+    {
+      "path": "public/assets/media/effect-wispfire-151.mp4",
+      "bytes": 196805,
+      "sha256": "e726ecaaf01ba843507f782d08cad5edfc1c4b0a441b3ae7144049e252d352ca"
     },
     {
       "path": "public/assets/media/enamel-plum.webp",
@@ -584,6 +870,16 @@
       "sha256": "05965da67d5a5a2cfcaa9abc75142a0fd219523c94227323d2c151486bb9ce79"
     },
     {
+      "path": "public/assets/media/ingredient-frostglass_syrup.webp",
+      "bytes": 49368,
+      "sha256": "b134ca26deb3d0a493dea54a9f8d9b9ff1df15b7732e8ed8aae82b3991b6828d"
+    },
+    {
+      "path": "public/assets/media/ingredient-heart_confetti.webp",
+      "bytes": 42000,
+      "sha256": "4dc784dac4e45d009bde4b083bdc5b5e62c12b07e5f94707a5530cf2f80d6dc9"
+    },
+    {
       "path": "public/assets/media/ingredient-moonwater-180.webp",
       "bytes": 16078,
       "sha256": "e06e35b2c26abd67a4935c38d5c29363190b7864ed45e1a5cfa589c285dc6860"
@@ -629,6 +925,11 @@
       "sha256": "2058d45004d6d602f19de04d0f9a4bb4264a6ab148188e9b7089a6f0fd53df1a"
     },
     {
+      "path": "public/assets/media/ingredient-rose_gold_leaf.webp",
+      "bytes": 69222,
+      "sha256": "71ae53b20149fb64de0616402c1a9d23d2252d347effb0241db7dba569a6a3d8"
+    },
+    {
       "path": "public/assets/media/ingredient-star_sand-180.webp",
       "bytes": 12784,
       "sha256": "43d8736fc2fa3ab7f2c1cf172f69f36b8285af1e456e278b81afb2891ef6e735"
@@ -657,6 +958,11 @@
       "path": "public/assets/media/ingredient-sunspun_syrup.webp",
       "bytes": 48620,
       "sha256": "d61ed38008831c41a8dbe12f9e21a21845a4b7a1643912d83b3dfd35ebb58702"
+    },
+    {
+      "path": "public/assets/media/ingredient-wispfire.webp",
+      "bytes": 58950,
+      "sha256": "1533c59798e1016992394aeffb82d25dbcda7af3666ba1b9f253ce65c21fbf1f"
     },
     {
       "path": "public/assets/media/keepsake-moonlit-keepsake.webp",
@@ -930,8 +1236,8 @@
     },
     {
       "path": "scripts/check-site.mjs",
-      "bytes": 3387,
-      "sha256": "47ee56e22550576bd929f236117e3fe2fd8ff89794101305d7d2df81d67b1694"
+      "bytes": 6398,
+      "sha256": "3fcfce9e3b4f8f095a4087e2e06e831e67690bd659a2d58b070e57c29eb0011a"
     },
     {
       "path": "scripts/launch-check.mjs",
@@ -970,13 +1276,33 @@
     },
     {
       "path": "src/components/Bestiary.astro",
-      "bytes": 2146,
-      "sha256": "23a4eb3ecab8fe8174da70894fc9f44504bd09e723a5b8cb7963d3086366c627"
+      "bytes": 2275,
+      "sha256": "70e97638cd0a618792d8f204f5ce560411fdfcd275bcb3d1d3da3ff915a27cb9"
+    },
+    {
+      "path": "src/components/CabinetOfCuriosities.astro",
+      "bytes": 2596,
+      "sha256": "9beaea4c3d6d6df47de4428fb8e55adf8c41c8b5e5b7c09014200cd9bd0f2588"
     },
     {
       "path": "src/components/Clip.astro",
       "bytes": 774,
       "sha256": "6305450d150f5d2be7c4770579c713b543bd4755fcd7d70e614098783dd05b27"
+    },
+    {
+      "path": "src/components/CollectorsGlass.astro",
+      "bytes": 2673,
+      "sha256": "45b57e986e1b3e48fffd36aefbdd579000e383c82b68a33cb561fca2ef370ac7"
+    },
+    {
+      "path": "src/components/EffectsShowcase.astro",
+      "bytes": 1946,
+      "sha256": "397aacaf7d52b2996fa450e13751ac8f3dfea48a7bb9e03aa4d9285010610279"
+    },
+    {
+      "path": "src/components/FamiliarEmporium.astro",
+      "bytes": 2410,
+      "sha256": "06306825859aab61401c1774a7d2a02c383a09d56fc1ed06c3da87d1e7520ab1"
     },
     {
       "path": "src/components/Ingredients.astro",
@@ -997,6 +1323,11 @@
       "path": "src/components/Media.astro",
       "bytes": 727,
       "sha256": "1e50192c116ee05d11f2f3f391ef1962d7fda1ced68b739d7045094adbf78eb5"
+    },
+    {
+      "path": "src/components/ObjectPreview.astro",
+      "bytes": 811,
+      "sha256": "7e7d3c04a1dc12a28ee708e73c135f211bceed2dafb54003fead45e671bff4fe"
     },
     {
       "path": "src/components/Pip.astro",
@@ -1024,9 +1355,14 @@
       "sha256": "232f29e474543c6abdaf82e2caefe4e604d072ddbbfafe97fce745ae3ab8f3a5"
     },
     {
+      "path": "src/components/WhatsBrewing.astro",
+      "bytes": 816,
+      "sha256": "53994a9e629de9e3a17894b9cdff8122565f1d5f3cdb036844f8bb5a5ec620c6"
+    },
+    {
       "path": "src/data/media-manifest.json",
-      "bytes": 23703,
-      "sha256": "2ea4f80a2ba767ce1e886856a8c5b0c53b19788442d8fa298f840542d39960fe"
+      "bytes": 37250,
+      "sha256": "977451409fea46362f49770524790cde4e0d09b164cd93fe7c11c6503f5224bd"
     },
     {
       "path": "src/data/media.ts",
@@ -1039,14 +1375,19 @@
       "sha256": "cb977394644354bbcee8f165e29150c632e24310b1067f56c96aa3911fd91198"
     },
     {
+      "path": "src/data/showcases.ts",
+      "bytes": 9926,
+      "sha256": "4a1fdd3520cc17b21578615e360f0a6d33543f804b33c6ce8ffad15ed52f74da"
+    },
+    {
       "path": "src/data/site.ts",
       "bytes": 2248,
       "sha256": "98354af8e131c9448c6fa76479ef76d937bc4fca4f158cfa30606189c88ec8f3"
     },
     {
       "path": "src/layouts/Layout.astro",
-      "bytes": 6995,
-      "sha256": "fd835b5fcc7443ff726df2f99dbf464ddef7e6fc7ba1e25c536ddec4f0adb3b9"
+      "bytes": 7029,
+      "sha256": "393050279ff3024a58c37ebf2be52bdb0ddfbba25261d10ecb5ab07652e09dd7"
     },
     {
       "path": "src/pages/404.astro",
@@ -1065,13 +1406,13 @@
     },
     {
       "path": "src/pages/companions.astro",
-      "bytes": 880,
-      "sha256": "8d41c593858d5e011fa3fe172efda132b9a6028cabf0b8ca5d24735869a881e1"
+      "bytes": 970,
+      "sha256": "1981fc34b28735a713824d8e7bc145b102731888ea38aa898f919d29e8ddb812"
     },
     {
       "path": "src/pages/customization.astro",
-      "bytes": 1896,
-      "sha256": "7f51e2041b4ce504ded38f4c099b339941006bdffc7b927789eeaf772f2c2b05"
+      "bytes": 973,
+      "sha256": "31014924925ea511953e810d6f077e9ca875f3d61dda2a337cb1e298bcdb38c6"
     },
     {
       "path": "src/pages/gallery.astro",
@@ -1080,8 +1421,8 @@
     },
     {
       "path": "src/pages/gameplay.astro",
-      "bytes": 1530,
-      "sha256": "385169f99fe32ea8a77aa44d5b859082ed18c0cecb845fc0379a83869f722cde"
+      "bytes": 1109,
+      "sha256": "69eedfe0a411f8fffb1298fcb6a778c94ca09ba33a6d9da2cd42afe99116f727"
     },
     {
       "path": "src/pages/grimoire.astro",
@@ -1090,8 +1431,8 @@
     },
     {
       "path": "src/pages/index.astro",
-      "bytes": 4556,
-      "sha256": "cee3995dd1180c5ac8a73ea9e20c58368d3a74489200240bf46d90ab203c4f0d"
+      "bytes": 4554,
+      "sha256": "c7f66c7ca471fceadb62d4d464f94642d4c8f595c19a33df8c29b4491487b128"
     },
     {
       "path": "src/pages/laboratories/[slug].astro",
@@ -1135,13 +1476,18 @@
     },
     {
       "path": "src/scripts/interactions.ts",
-      "bytes": 13918,
-      "sha256": "9dc59c76a243f93370f20458f8238e28b986d6129092334b6c18b14235f6388c"
+      "bytes": 19274,
+      "sha256": "7a563bc86dc9b07a2a479a7a3ca5b4082786e90480bdad22f324122f8847587b"
     },
     {
       "path": "src/styles/enchanted.css",
       "bytes": 22067,
       "sha256": "37e0074674a6fb03769d9f06f7ac62493600e640fbcc79dc77c641a8f1a18c18"
+    },
+    {
+      "path": "src/styles/expansion.css",
+      "bytes": 17946,
+      "sha256": "74291fffd60296b3fea2de3055728d6b2a571941aa8e416302f536adf3e11233"
     },
     {
       "path": "src/styles/global.css",
