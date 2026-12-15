@@ -133,43 +133,16 @@ const nav = [
     <main id="main" tabindex="-1">
       <slot />
     </main>
-    <footer class="wrap">
-      <div>
-        <a class="brand" href={url()} aria-label="Enchanted Potion Lab home">
-          <Image class="game-wordmark" src={gameWordmark} alt="Enchanted Potion Lab" width={640} widths={[320,640]} sizes="230px" format="webp" loading="lazy" />
-        </a>
-        <p>Mix a little mischief.</p>
-        <p>
-          A game by <a href={studio}>Velvet &amp; Pixel</a>
-        </p>
+    <footer class="wrap site-footer">
+      <div class="footer-intro">
+        <a class="brand" href={url()} aria-label="Enchanted Potion Lab home"><Image class="game-wordmark" src={gameWordmark} alt="Enchanted Potion Lab" width={460} widths={[230,460]} sizes="230px" format="webp" loading="lazy" /></a>
+        <p>Mix a little mischief.<br/>A game by <a href={studio}>Velvet &amp; Pixel</a>.</p>
       </div>
-      <nav aria-label="Footer">
-        {[
-          ["customization/", "Make it yours"],
-          ["support/", "Support"],
-          ["account-help/", "Account help"],
-          ["account-deletion/", "Account deletion"],
-          ["privacy/", "Privacy"],
-          ["press/", "Press resources"],
-        ].map(([p, t]) => (
-          <a href={url(p)}>{t}</a>
-        ))}
-        <a href={`mailto:${contact}`}>Contact the studio</a>
+      <nav aria-label="Footer" class="footer-links">
+        <div><h2>Explore</h2><a href={url("customization/")}>Make it yours</a><a href={url("learning-through-magic/")}>Learning Through Magic</a><a href={url("press/")}>Press resources</a></div>
+        <div><h2>Help &amp; privacy</h2><a href={url("support/")}>Support</a><a href={url("account-help/")}>Account help</a><a href={url("account-deletion/")}>Account deletion</a><a href={url("privacy/")}>Privacy</a><a href={`mailto:${contact}`}>Contact the studio</a></div>
       </nav>
-      <div class="footer-bottom">
-        <p>
-          © {new Date().getUTCFullYear()} Velvet &amp; Pixel · Android release
-          preparation
-        </p>
-        <button
-          class="motion-toggle"
-          type="button"
-          aria-pressed="false"
-          data-motion-toggle
-        >
-          Pause decorative motion
-        </button>
-      </div>
+      <div class="footer-bottom"><p>© {new Date().getUTCFullYear()} Velvet &amp; Pixel</p><p>Android · In release preparation</p></div>
     </footer>
     <button class="return-top" type="button" aria-label="Return to top" hidden>
       ↑

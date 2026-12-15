@@ -145,8 +145,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 16726,
-      "sha256": "55b35fbfa15fe15565487bfd2d1a043e24bb973cb163b4a4476bfd9386e3cd08"
+      "bytes": 18202,
+      "sha256": "436abc92a32f8087b322e4c1fb8aad5e14087c380c496d92b2128ba4d82b7c1e"
     },
     {
       "path": "astro.config.mjs",
@@ -1045,8 +1045,8 @@
     },
     {
       "path": "src/layouts/Layout.astro",
-      "bytes": 7155,
-      "sha256": "95cb1bbcd1fb2345411cff9124affaa83e6bb420f1f57e24c2c23ab28d23265d"
+      "bytes": 6995,
+      "sha256": "fd835b5fcc7443ff726df2f99dbf464ddef7e6fc7ba1e25c536ddec4f0adb3b9"
     },
     {
       "path": "src/pages/404.astro",
@@ -1090,8 +1090,8 @@
     },
     {
       "path": "src/pages/index.astro",
-      "bytes": 4392,
-      "sha256": "125fe2f98395222b4e8d3687594a1f2746e7625f5f59f61512603e55abe2310a"
+      "bytes": 4556,
+      "sha256": "cee3995dd1180c5ac8a73ea9e20c58368d3a74489200240bf46d90ab203c4f0d"
     },
     {
       "path": "src/pages/laboratories/[slug].astro",
@@ -1135,8 +1135,8 @@
     },
     {
       "path": "src/scripts/interactions.ts",
-      "bytes": 13935,
-      "sha256": "55b800f8fff0c6f67cb2bdab3bb82e39f0755cbed93caccd2d7ffb4224c6599f"
+      "bytes": 13918,
+      "sha256": "9dc59c76a243f93370f20458f8238e28b986d6129092334b6c18b14235f6388c"
     },
     {
       "path": "src/styles/enchanted.css",
@@ -1155,8 +1155,8 @@
     },
     {
       "path": "src/styles/refinement.css",
-      "bytes": 16220,
-      "sha256": "27eb48c39363109986ed9a0c94d130869d39fe15a3fd6e958cef6ca751ca1afa"
+      "bytes": 18259,
+      "sha256": "f3f82a9401ca9ddceb24acf8abb19fbea2648e1b8f69c78d30f92816b0686507"
     }
   ]
 }

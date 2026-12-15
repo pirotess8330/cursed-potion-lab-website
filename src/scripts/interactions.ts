@@ -58,10 +58,10 @@ function paintMotion() {
     motion.disabled = reduced.matches;
     motion.setAttribute("aria-pressed", String(paused));
     motion.textContent = reduced.matches
-      ? "Motion reduced by device preference"
+      ? "Reduced motion is on"
       : paused
-        ? "Enable decorative motion"
-        : "Pause decorative motion";
+        ? "Resume animated effects"
+        : "Pause animated effects";
   }
 }
 motion?.addEventListener("click", () => {
