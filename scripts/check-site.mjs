@@ -93,3 +93,15 @@ for (const item of [...showcases.curiosities,...showcases.collectorGlass]) {
 }
 console.log('PASS: collection classifications, individual-art references, unverified-familiar and unapproved-roadmap exclusion gates.');
 for (const page of ['dist/index.html','dist/companions/index.html']) assert.equal((fs.readFileSync(page,'utf8').match(/data-creature /g)||[]).length,7,'Keep all seven anonymous discovery companions');
+const approvedShopNames=new Set(['Hush','Pip','Nova','Orbit','Valentine','Thimble','Nimbus','Rumble','Bonbon','Truffle']);
+assert.equal(showcases.shopFamiliars.length,10);
+for(const familiar of showcases.shopFamiliars){
+ assert(approvedShopNames.has(familiar.name)&&familiar.ownerApproved&&familiar.shopVisibleVerified,'Only individually authorized shop identities');
+ assert(familiar.acquisition==='Core discovery companion'||familiar.acquisition==='Optional chapter discovery reward');
+ for(const id of [familiar.asset,familiar.greetingAsset,familiar.celebrationAsset]) assert(JSON.parse(fs.readFileSync('src/data/media-manifest.json')).some(m=>m.id===id&&m.approval==='public-approved'),'Each pose individually registered');
+}
+assert.equal(showcases.shopFamiliars.filter(x=>x.acquisition==='Core discovery companion').length,2);
+for(const item of showcases.collectorGlass)assert(item.filledAsset,'Empty and filled collector renders required');
+assert.equal(showcases.materialTakes.length,4);
+for(const file of files)assert(!/upcoming-.*owner-review|showcase151.*source|catalog\.json/.test(file),'Unapproved upcoming or full source delivery in public output');
+console.log('PASS: explicit10-identity allowlist,core/chapter acquisition,30pose references,3filledglass and4actualmaterial takes;upcoming/source masters excluded.');

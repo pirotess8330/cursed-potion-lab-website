@@ -85,7 +85,7 @@ if (topButton) {
     const left = right - parseFloat(style.width);
     const top = bottom - parseFloat(style.height);
     const obstructsControl = [...document.querySelectorAll<HTMLElement>(
-      "main a, main button, main summary, main video, footer a",
+      "main a, main button, main summary, main video, footer a, .familiar-acquisition",
     )].some((element) => {
       const rect = element.getBoundingClientRect();
       return rect.width > 0 && rect.height > 0 &&
@@ -407,13 +407,9 @@ function showArtwork(dialog: HTMLDialogElement, trigger: HTMLElement) {
     const node = dialog.querySelector<HTMLElement>(selector!);
     if (node) node.textContent = value || '';
   }
-  const greet = dialog.querySelector<HTMLButtonElement>('[data-object-greet]');
-  if (greet) {
-    greet.hidden = !trigger.dataset.greeting;
-    greet.dataset.rest = trigger.dataset.art;
-    greet.dataset.greeting = trigger.dataset.greeting || '';
-    greet.textContent = 'Show greeting pose';
-    greet.setAttribute('aria-pressed','false');
+  for(const [selector,key,label] of [['[data-object-greet]','greeting','Show greeting pose'],['[data-object-celebrate]','celebration','Show celebration pose']]){
+    const button=dialog.querySelector<HTMLButtonElement>(selector!);
+    if(button){button.hidden=!trigger.dataset[key!];button.dataset.rest=trigger.dataset.art;button.dataset.pose=trigger.dataset[key!]||'';button.dataset.label=label;button.textContent=label!;button.setAttribute('aria-pressed','false');}
   }
   objectTriggers.set(dialog, trigger);
   dialog.showModal();
@@ -433,15 +429,15 @@ artworkDialogs.forEach(dialog => {
     if (e.shiftKey && document.activeElement===first) { e.preventDefault();last?.focus(); }
     else if (!e.shiftKey && document.activeElement===last) { e.preventDefault();first?.focus(); }
   });
-  dialog.querySelector<HTMLButtonElement>('[data-object-greet]')?.addEventListener('click', e => {
-    const button=e.currentTarget as HTMLButtonElement;
+  dialog.querySelectorAll<HTMLButtonElement>('[data-object-greet],[data-object-celebrate]').forEach(button=>button.addEventListener('click',()=>{
     const image=dialog.querySelector<HTMLImageElement>('[data-object-image] img');
-    if (!image || !button.dataset.greeting) return;
+    if(!image||!button.dataset.pose)return;
     const active=button.getAttribute('aria-pressed')!=='true';
-    image.src=(active?button.dataset.greeting:button.dataset.rest)!;
+    dialog.querySelectorAll<HTMLButtonElement>('[data-object-greet],[data-object-celebrate]').forEach(other=>{other.setAttribute('aria-pressed','false');other.textContent=other.dataset.label||'';});
+    image.src=(active?button.dataset.pose:button.dataset.rest)!;
     button.setAttribute('aria-pressed',String(active));
-    button.textContent=active?'Show resting pose':'Show greeting pose';
-  });
+    button.textContent=active?'Show resting pose':button.dataset.label!;
+  }));
 });
 document.querySelectorAll<HTMLElement>('[data-object-open]').forEach(trigger => {
   trigger.addEventListener('click', () => {

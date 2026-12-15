@@ -835,7 +835,7 @@
     "path": "assets/media/cpl-pip-rest-v1.png",
     "width": 256,
     "height": 256,
-    "alt": "Pip, the little red dragon",
+    "alt": "Pip, the little red bat",
     "approval": "public-approved",
     "variants": []
   },
@@ -845,7 +845,7 @@
     "path": "assets/media/cpl-pip-greet-v1.png",
     "width": 256,
     "height": 256,
-    "alt": "Pip, the little red dragon",
+    "alt": "Pip, the little red bat",
     "approval": "public-approved",
     "variants": []
   },
@@ -855,7 +855,7 @@
     "path": "assets/media/cpl-pip-celebrate-v1.png",
     "width": 256,
     "height": 256,
-    "alt": "Pip, the little red dragon",
+    "alt": "Pip, the little red bat",
     "approval": "public-approved",
     "variants": []
   },
@@ -996,6 +996,386 @@
     "width": 640,
     "height": 740,
     "alt": "Pressureglass",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-hush-greet-shop151",
+    "type": "image",
+    "path": "assets/media/companion-hush-greet-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Hush, greet pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-hush-celebrate-shop151",
+    "type": "image",
+    "path": "assets/media/companion-hush-celebrate-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Hush, celebrate pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-nova-rest-shop151",
+    "type": "image",
+    "path": "assets/media/companion-nova-rest-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Nova, rest pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-nova-greet-shop151",
+    "type": "image",
+    "path": "assets/media/companion-nova-greet-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Nova, greet pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-nova-celebrate-shop151",
+    "type": "image",
+    "path": "assets/media/companion-nova-celebrate-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Nova, celebrate pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-orbit-rest-shop151",
+    "type": "image",
+    "path": "assets/media/companion-orbit-rest-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Orbit, rest pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-orbit-greet-shop151",
+    "type": "image",
+    "path": "assets/media/companion-orbit-greet-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Orbit, greet pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-orbit-celebrate-shop151",
+    "type": "image",
+    "path": "assets/media/companion-orbit-celebrate-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Orbit, celebrate pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-valentine-rest-shop151",
+    "type": "image",
+    "path": "assets/media/companion-valentine-rest-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Valentine, rest pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-valentine-greet-shop151",
+    "type": "image",
+    "path": "assets/media/companion-valentine-greet-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Valentine, greet pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-valentine-celebrate-shop151",
+    "type": "image",
+    "path": "assets/media/companion-valentine-celebrate-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Valentine, celebrate pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-thimble-rest-shop151",
+    "type": "image",
+    "path": "assets/media/companion-thimble-rest-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Thimble, rest pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-thimble-greet-shop151",
+    "type": "image",
+    "path": "assets/media/companion-thimble-greet-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Thimble, greet pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-thimble-celebrate-shop151",
+    "type": "image",
+    "path": "assets/media/companion-thimble-celebrate-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Thimble, celebrate pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-nimbus-rest-shop151",
+    "type": "image",
+    "path": "assets/media/companion-nimbus-rest-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Nimbus, rest pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-nimbus-greet-shop151",
+    "type": "image",
+    "path": "assets/media/companion-nimbus-greet-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Nimbus, greet pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-nimbus-celebrate-shop151",
+    "type": "image",
+    "path": "assets/media/companion-nimbus-celebrate-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Nimbus, celebrate pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-rumble-rest-shop151",
+    "type": "image",
+    "path": "assets/media/companion-rumble-rest-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Rumble, rest pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-rumble-greet-shop151",
+    "type": "image",
+    "path": "assets/media/companion-rumble-greet-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Rumble, greet pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-rumble-celebrate-shop151",
+    "type": "image",
+    "path": "assets/media/companion-rumble-celebrate-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Rumble, celebrate pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-bonbon-rest-shop151",
+    "type": "image",
+    "path": "assets/media/companion-bonbon-rest-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Bonbon, rest pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-bonbon-greet-shop151",
+    "type": "image",
+    "path": "assets/media/companion-bonbon-greet-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Bonbon, greet pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-bonbon-celebrate-shop151",
+    "type": "image",
+    "path": "assets/media/companion-bonbon-celebrate-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Bonbon, celebrate pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-truffle-rest-shop151",
+    "type": "image",
+    "path": "assets/media/companion-truffle-rest-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Truffle, rest pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-truffle-greet-shop151",
+    "type": "image",
+    "path": "assets/media/companion-truffle-greet-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Truffle, greet pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-truffle-celebrate-shop151",
+    "type": "image",
+    "path": "assets/media/companion-truffle-celebrate-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Truffle, celebrate pose",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "FILLED-collector-briarheart-filled151",
+    "type": "image",
+    "path": "assets/media/collector-briarheart-filled151.webp",
+    "width": 640,
+    "height": 800,
+    "alt": "briarheart filled with an authentic rendered potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "FILLED-collector-cathedral_tear-filled151",
+    "type": "image",
+    "path": "assets/media/collector-cathedral_tear-filled151.webp",
+    "width": 640,
+    "height": 800,
+    "alt": "cathedral tear filled with an authentic rendered potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "FILLED-collector-pressureglass-filled151",
+    "type": "image",
+    "path": "assets/media/collector-pressureglass-filled151.webp",
+    "width": 640,
+    "height": 800,
+    "alt": "pressureglass filled with an authentic rendered potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "EFFECT-effect-wispfire-151",
+    "type": "video",
+    "path": "assets/media/effect-wispfire-151.mp4",
+    "width": 432,
+    "height": 300,
+    "alt": "Wispfire moving in a potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "EFFECT-effect-wispfire-151-POSTER",
+    "type": "image",
+    "path": "assets/media/effect-wispfire-151-poster.webp",
+    "width": 432,
+    "height": 300,
+    "alt": "Wispfire moving in a potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "EFFECT-effect-metallic-leaf-151",
+    "type": "video",
+    "path": "assets/media/effect-metallic-leaf-151.mp4",
+    "width": 432,
+    "height": 300,
+    "alt": "Rose-gold Leaf moving in a potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "EFFECT-effect-metallic-leaf-151-POSTER",
+    "type": "image",
+    "path": "assets/media/effect-metallic-leaf-151-poster.webp",
+    "width": 432,
+    "height": 300,
+    "alt": "Rose-gold Leaf moving in a potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "EFFECT-effect-confetti-151",
+    "type": "video",
+    "path": "assets/media/effect-confetti-151.mp4",
+    "width": 432,
+    "height": 300,
+    "alt": "Heart Confetti moving in a potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "EFFECT-effect-confetti-151-POSTER",
+    "type": "image",
+    "path": "assets/media/effect-confetti-151-poster.webp",
+    "width": 432,
+    "height": 300,
+    "alt": "Heart Confetti moving in a potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "EFFECT-effect-pearlescence-151",
+    "type": "video",
+    "path": "assets/media/effect-pearlescence-151.mp4",
+    "width": 432,
+    "height": 300,
+    "alt": "Pearl Essence moving in a potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "EFFECT-effect-pearlescence-151-POSTER",
+    "type": "image",
+    "path": "assets/media/effect-pearlescence-151-poster.webp",
+    "width": 432,
+    "height": 300,
+    "alt": "Pearl Essence moving in a potion",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SHOP-companion-hush-rest-shop151",
+    "type": "image",
+    "path": "assets/media/companion-hush-rest-shop151.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Hush, rest pose",
     "approval": "public-approved",
     "variants": []
   }
