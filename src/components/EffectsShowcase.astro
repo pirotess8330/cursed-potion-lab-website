@@ -1,0 +1,15 @@
+---
+import Media from './Media.astro';
+import Clip from './Clip.astro';
+import {materials} from '../data/showcases';
+interface Props {compact?:boolean;id?:string}
+const {compact=false,id='magical-materials'}=Astro.props;
+---
+<section id={id} class:list={['shop-chapter','materials-theatre',{'materials-theatre-compact':compact}]} aria-labelledby={`${id}-title`}>
+  <div class="wrap"><header class="shop-heading"><p class="eyebrow">Color, light & a little wonder</p><h2 id={`${id}-title`}>Not all magic <em>behaves alike.</em></h2><p>Aurora ribbons. A crackle of lightning. A flask full of possibilities.</p></header>
+    <div class="materials-stage"><div class="materials-films"><Clip id="GAME-aurora" title="Aurora" description="Optional premium material · Actual desktop gameplay."/><Clip id="GAME-lightning" title="Lightning" description="Optional premium material · Actual desktop gameplay."/></div>
+    <div class="materials-cabinet">{(compact?materials.slice(0,3):materials).map(item=><figure class="material-specimen"><Media id={item.asset} sizes="(max-width:760px) 28vw,160px"/><figcaption><strong>{item.name}</strong><span>{item.note}</span><small>{item.kind}</small></figcaption></figure>)}</div></div>
+    {!compact&&<figure class="color-observation"><Media id="LEARNING-COLOR"/><figcaption><h3>Color takes shape.</h3><p>Actual unfinished mixtures from the game’s artistic color system. Pour, notice, and try something different.</p></figcaption></figure>}
+    <div class="collection-note"><p>Glitter, confetti, metallic leaf and pearlescent materials bring different textures to the collection. Ingredient portraits are artwork; the two clips show the effects in the actual game. No recipes are revealed.</p></div>
+  </div>
+</section>

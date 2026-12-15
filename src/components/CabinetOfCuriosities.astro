@@ -1,0 +1,29 @@
+---
+import Media from './Media.astro';
+import ObjectPreview from './ObjectPreview.astro';
+import {curiosities} from '../data/showcases';
+import {showMedia} from '../data/media';
+import {url} from '../data/site';
+interface Props {compact?:boolean}
+const {compact=false}=Astro.props;
+const items=compact?curiosities.slice(0,6):curiosities;
+---
+<section id="cabinet-of-curiosities" class:list={['shop-chapter','curiosity-room',{'curiosity-room-compact':compact}]} aria-labelledby="curiosity-title">
+  <div class="curiosity-atmosphere" aria-hidden="true"><Media id="LAB-nocturne-ENV"/></div>
+  <div class="wrap">
+    <header class="shop-heading"><p class="eyebrow">Make yourself a little at home</p><h2 id="curiosity-title">The Cabinet of <em>Curiosities.</em></h2><p>Beautifully unnecessary. Entirely your kind of thing.</p></header>
+    <div class="curiosity-display" data-curiosity-display>
+      <div class="curiosity-spotlight">
+        <div class="curiosity-stage" data-display-art><Media id={items[0].asset} sizes="(max-width:760px) 76vw,430px"/></div>
+        <div class="curiosity-caption"><p class="collection-label" data-display-kind>{items[0].classification}</p><h3 data-display-title>{items[0].name}</h3><p data-display-description>{items[0].description}</p><button class="text-link" type="button" data-display-open>Look closer</button></div>
+      </div>
+      <p class="curiosity-hint">Select a curiosity to explore its artwork</p>
+      <div class="curiosity-specimens" role="group" aria-label="Choose a curiosity to display">
+        {items.map((item,index)=>{const m=showMedia(item.asset)!;return <button type="button" class="curiosity-choice" aria-pressed={index===0?'true':'false'} data-curiosity-choice data-art={url(m.path)} data-width={m.width} data-height={m.height} data-name={item.name} data-description={item.description} data-kind={item.classification} aria-label={`Display ${item.name}. ${item.classification}`}><span class="specimen-art"><Media id={item.asset} sizes="(max-width:760px) 27vw,150px"/></span><span>{item.name}{item.classification==='Earned collectible'&&<small class="earned-marker">Earned</small>}</span></button>;})}
+      </div>
+      <p class="sr-only" role="status" data-curiosity-status></p>
+    </div>
+    <div class="collection-note"><p>Optional decorations are separate from earned curios and keepsakes. This is an artwork display, not playable room customization.</p>{compact&&<a class="text-link" href={url('customization/#cabinet-of-curiosities')}>Explore the collection</a>}</div>
+  </div>
+  <ObjectPreview id="curiosity-preview"/>
+</section>

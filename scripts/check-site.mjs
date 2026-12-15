@@ -78,3 +78,18 @@ console.log(
 for(const file of pages)assert(!/questionable judgment|questionable amount/i.test(fs.readFileSync(file,'utf8')),'Family copy regression');
 const learning=fs.readFileSync('dist/learning-through-magic/index.html','utf8');
 assert(learning.includes('sRGB')&&learning.toLowerCase().includes('website-only')&&learning.includes('The Magic of Color'),'Learning page contract');
+
+// Unverified shop identities and unapproved roadmap content never enter a build.
+const showcases = await import('../src/data/showcases.ts');
+assert.equal(showcases.visibleShopFamiliars([{id:'fixture',name:'Private fixture',asset:'absent',description:'',ownerApproved:false,shopVisibleVerified:true}]).length,0);
+assert.equal(showcases.visibleShopFamiliars([{id:'fixture',name:'Unverified fixture',asset:'absent',description:'',ownerApproved:true,shopVisibleVerified:false}]).length,0);
+assert.equal(showcases.visibleUpcomingContent([{id:'fixture',title:'Not approved',description:'',asset:'absent',category:'Collection',status:'In development',ownerApproved:false}]).length,0);
+if (!showcases.shopFamiliars.length) assert(!fs.readFileSync('dist/companions/index.html','utf8').includes('id="familiar-emporium"'));
+if (!showcases.upcomingContent.length) assert(!fs.readFileSync('dist/index.html','utf8').includes('id="whats-brewing"'));
+for (const item of [...showcases.curiosities,...showcases.collectorGlass]) {
+  const record=JSON.parse(fs.readFileSync('src/data/media-manifest.json')).find(a=>a.id===item.asset);
+  assert(record?.type==='image' && fs.existsSync('public/'+record.path),'Selected artwork must be available');
+  assert(['Optional decoration','Earned collectible','Optional collector flask'].includes(item.classification));
+}
+console.log('PASS: collection classifications, individual-art references, unverified-familiar and unapproved-roadmap exclusion gates.');
+for (const page of ['dist/index.html','dist/companions/index.html']) assert.equal((fs.readFileSync(page,'utf8').match(/data-creature /g)||[]).length,7,'Keep all seven anonymous discovery companions');

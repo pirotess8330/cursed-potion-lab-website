@@ -1,0 +1,170 @@
+/* Authentic objects lead; HTML supplies the display furniture, never new game art. */
+.shop-chapter {
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(38px, 6vw, 78px);
+  overflow: clip;
+}
+.shop-chapter::before {
+  content: "";
+  position: absolute;
+  inset: 0 5% auto;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #b58e5d66, transparent);
+}
+.shop-heading { max-width: 850px; margin: 0 auto 30px; text-align: center; }
+.shop-heading .eyebrow { color: #e8cf9e; margin: 0 0 12px; }
+.shop-heading h2 { font-size: clamp(2.7rem, 4.8vw, 4.8rem); line-height: 1.04; margin: 0 0 14px; }
+.shop-heading h2 em { display: inline; color: #edb9cb; }
+.shop-heading>p:last-child { color: #e5d7dc; font-size: clamp(.98rem, 1.6vw, 1.1rem); margin: 0; }
+.collection-label { color: #e9cf9b; font-size: .68rem; font-weight: 500; letter-spacing: .12em; text-transform: uppercase; line-height: 1.5; }
+.collection-note { display: flex; justify-content: space-between; align-items: baseline; gap: 12px 36px; border-top: 1px solid #b58e5d44; padding-top: 18px; margin-top: 26px; }
+.collection-note p { max-width: 660px; color: #d7c9d7; font-size: .85rem; line-height: 1.65; margin: 0; }
+.collection-note a { flex-shrink: 0; font-size: .9rem; min-height: 44px; display: inline-flex; align-items: center; }
+.collection-wayfinding { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 8px 20px; padding-top: 20px; color: #dac28d; }
+.collection-wayfinding a { display: inline-flex; align-items: center; min-height: 44px; font-size: .85rem; text-decoration: none; }
+.collection-wayfinding span { font-size: .6rem; }
+.curiosity-room { background: radial-gradient(ellipse at 25% 60%, #71304d44, transparent 60%), #170e1d; }
+.curiosity-atmosphere { position: absolute; inset: 0; z-index: -1; opacity: .2; pointer-events: none; mask-image: linear-gradient(transparent, #000 22%, #000 75%, transparent); }
+.curiosity-atmosphere img { width: 100%; height: 100%; object-fit: cover; object-position: center 38%; }
+.curiosity-display { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(24px, 5vw, 70px); align-items: center; }
+.curiosity-spotlight { text-align: center; min-width: 0; }
+.curiosity-stage { position: relative; display: flex; align-items: flex-end; justify-content: center; height: clamp(260px, 30vw, 380px); background: radial-gradient(ellipse at 50% 64%, #a1715444, transparent 65%); }
+.curiosity-stage::before { content: ""; position: absolute; bottom: 0; width: 90%; height: 11%; border-radius: 50%; background: radial-gradient(ellipse, #daae7055, #2d1936 65%, transparent 72%); box-shadow: 0 12px 18px #05040966; border-bottom: 1px solid #c7a36e77; }
+.curiosity-stage img { position: relative; height: 100%; max-width: 100%; width: auto; object-fit: contain; transform: translateY(4.6875%); filter: drop-shadow(0 12px 14px #0008); }
+.curiosity-caption { position: relative; padding-top: 18px; }
+.curiosity-caption .collection-label { margin: 0 0 5px; }
+.curiosity-caption h3 { font-size: clamp(1.8rem, 3vw, 2.5rem); line-height: 1.1; margin: 0 0 10px; }
+.curiosity-caption>p:not(.collection-label) { font-size: .95rem; color: #e1d1d8; margin: 0 auto 8px; max-width: 420px; min-height: 3.2em; }
+.curiosity-caption .text-link { background: transparent; border: none; padding: 0 6px; min-height: 44px; font-size: .9rem; color: #f2dbaa; }
+.curiosity-specimens { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 16px 10px; }
+.curiosity-choice { display: block; border: 0; background: transparent; padding: 4px; color: #f2e8d5; text-align: center; cursor: pointer; min-width: 0; }
+.curiosity-choice .specimen-art { position: relative; display: flex; justify-content: center; align-items: flex-end; height: clamp(115px, 12vw, 170px); border-bottom: 2px solid #8c684466; background: radial-gradient(ellipse at 50% 100%, #76604438, transparent 60%); }
+.curiosity-choice .specimen-art::after { content: ""; position: absolute; bottom: -8px; left: -3%; right: -3%; height: 8px; border-radius: 0 0 3px 3px; background: linear-gradient(#483028, #1b101b); border-bottom: 1px solid #9a744b66; }
+.curiosity-choice img { width: auto; height: 100%; max-width: 100%; object-fit: contain; transform: translateY(4.6875%); filter: drop-shadow(0 5px 4px #0008); }
+.curiosity-choice>span:last-child { display: block; font-size: .78rem; line-height: 1.4; margin-top: 14px; min-height: 2.8em; }
+.curiosity-choice[aria-pressed="true"] .specimen-art { border-color: #f2d7a0; background: radial-gradient(ellipse at 50% 90%, #af7f4e66, transparent 70%); }
+.curiosity-choice[aria-pressed="true"]>span:last-child { color: #f5d8a0; text-decoration: underline; text-underline-offset: 4px; }
+.glass-salon { background: radial-gradient(ellipse at 50% 35%, #17485588, transparent 70%), linear-gradient(#111a25, #161021); }
+.glass-salon .shop-heading h2 em { color: #9de0d5; }
+.glass-cabinet { position: relative; padding: 16px 0 0; border-top: 1px solid #b8a77c33; border-radius: 45% 45% 0 0 / 10% 10% 0 0; }
+.glass-collection { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 30px; }
+.glass-specimen { text-align: center; margin: 0; min-width: 0; }
+.glass-art { position: relative; display: flex; align-items: flex-end; justify-content: center; width: 100%; height: clamp(250px, 29vw, 375px); background: radial-gradient(ellipse at 50% 58%, #83c7bd24, transparent 65%); border: 0; border-bottom: 1px solid #b8a77c66; padding: 12px 18px; cursor: zoom-in; color: #eed6a4; }
+.glass-art::after { content: ""; position: absolute; bottom: -12px; height: 22px; left: 10%; right: 10%; border-radius: 50%; background: radial-gradient(ellipse, #68c9bb44, transparent 72%); }
+.glass-art img { position: relative; height: 100%; width: auto; max-width: 100%; object-fit: contain; filter: drop-shadow(0 12px 14px #0009); }
+.art-enlarge { position: absolute; right: 7px; bottom: 8px; border: 1px solid #b8a77c88; border-radius: 50%; width: 28px; height: 28px; font-size: 20px; line-height: 24px; background: #101720bb; }
+.glass-specimen h3 { color: #f6e8c9; font-size: clamp(1.6rem, 2.5vw, 2.2rem); margin: 20px 0 8px; line-height: 1.1; }
+.glass-specimen figcaption>p { font-size: .88rem; color: #d0d3d9; line-height: 1.65; margin: 0 auto; max-width: 285px; }
+.gallery-hint { display: none; }
+.standard-glass { margin-top: 20px; border-bottom: 1px solid #b8a77c44; }
+.standard-glass summary { color: #e7d1a9; min-height: 48px; padding: 10px 0; cursor: pointer; font-size: .92rem; }
+.standard-glass>div { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; padding: 20px 0; }
+.standard-glass figure { margin: 0; text-align: center; }
+.standard-glass img { height: 160px; width: auto; max-width: 100%; object-fit: contain; margin: auto; }
+.standard-glass figcaption { font-size: .84rem; }
+.materials-theatre { background: radial-gradient(ellipse at 80% 50%, #1b65584d, transparent 65%), radial-gradient(ellipse at 10% 60%, #6b275c66, transparent 65%), #101522; }
+.materials-theatre .shop-heading h2 em { color: #b0e7d6; }
+.materials-stage { display: grid; grid-template-columns: 1.15fr 1fr; gap: 40px; align-items: center; }
+.materials-films { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 20px; min-width: 0; }
+.materials-films .game-clip { margin: 0; width: 100%; min-width: 0; }
+.materials-films .living-frame { width: 100%; border-radius: 40% 40% 14px 14px / 12% 12% 14px 14px; border: 1px solid #b8a77c99; }
+.materials-films video { width: 100%; height: auto; aspect-ratio: 560/760; object-fit: contain; }
+.materials-films figcaption { margin-top: 12px; color: #d9d3df; font-size: .78rem; line-height: 1.6; }
+.materials-films figcaption strong { font-family: Story,Georgia,serif; font-size: 1.6rem; color: #f6e5c9; display: block; font-weight: 400; }
+.materials-cabinet { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px 12px; }
+.material-specimen { margin: 0; text-align: center; min-width: 0; }
+.material-specimen img { height: clamp(130px, 15vw, 190px); max-width: 100%; width: auto; object-fit: contain; margin: 0 auto 10px; filter: drop-shadow(0 8px 7px #0009); }
+.material-specimen figcaption { font-size: .8rem; line-height: 1.5; }
+.material-specimen strong,.material-specimen span,.material-specimen small { display: block; }
+.material-specimen strong { color: #f5e7d1; font-weight: 500; }
+.material-specimen span { color: #d4c7da; font-size: .72rem; margin-top: 3px; }
+.material-specimen small { color: #e2c88e; font-size: .65rem; margin-top: 4px; }
+.artifact-dialog { width: min(900px,94vw); max-height: 92dvh; overflow: auto; border: 1px solid #b9a070; border-radius: 16px; padding: clamp(20px,4vw,45px); color: #f7eddd; background: radial-gradient(ellipse at 30% 40%, #36535577, transparent 65%), #15101e; }
+.artifact-dialog[open] { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; align-items: center; }
+.artifact-dialog::backdrop { background: #05040de6; }
+.artifact-close { position: absolute; right: 10px; top: 8px; border: 0; background: #15101ed9; color: #f7eddd; width: 44px; height: 44px; font-size: 30px; line-height: 1; z-index: 1; }
+.artifact-dialog-art { display: flex; justify-content: center; align-items: center; min-width: 0; }
+.artifact-dialog-art img { width: auto; height: auto; max-width: 100%; max-height: 65dvh; object-fit: contain; filter: drop-shadow(0 10px 20px #0008); }
+.artifact-dialog h2 { font-size: clamp(2rem,4vw,3.5rem); line-height: 1.05; margin: 8px 0 16px; }
+.artifact-dialog-copy>p:not(.collection-label) { font-size: .98rem; line-height: 1.75; }
+.artifact-dialog-copy .artifact-caption { color: #cbbccd; font-size: .73rem; }
+.familiar-parlour { display: flex; flex-wrap: wrap; gap: 30px; justify-content: center; }
+.familiar-parlour figure { flex: 1 1 230px; max-width: 360px; margin: 0; text-align: center; }
+.familiar-parlour button { border: 0; background: radial-gradient(ellipse,#62465044,transparent 70%); width: 100%; padding: 12px; }
+.familiar-parlour img { width: 100%; height: 300px; object-fit: contain; }
+.familiar-parlour h3 { font-size: 2rem; margin: 12px 0; }
+.brewing-previews article { display: grid; grid-template-columns: 1.3fr 1fr; gap: 35px; align-items: center; padding: 25px 0; }
+.brewing-previews img { max-height: 450px; width: 100%; object-fit: contain; }
+@media(max-width:1000px) {
+  .materials-stage { gap: 24px; grid-template-columns: 1fr; }
+  .materials-films { max-width: 650px; margin-inline: auto; width: 100%; }
+  .materials-cabinet { grid-template-columns: repeat(3,minmax(0,1fr)); }
+  .material-specimen img { height: 160px; }
+}
+@media(max-width:760px) {
+  .shop-chapter { padding-block: 36px; }
+  .shop-heading { text-align: left; margin-bottom: 22px; }
+  .shop-heading h2 { font-size: 2.65rem; }
+  .shop-heading .eyebrow { font-size: .65rem; letter-spacing: .12em; }
+  .shop-heading>p:last-child { font-size: .94rem; }
+  .collection-note { display: block; margin-top: 20px; padding-top: 14px; }
+  .collection-note p { font-size: .78rem; }
+  .curiosity-display { grid-template-columns: 1fr; gap: 22px; }
+  .curiosity-stage { height: 270px; }
+  .curiosity-caption { padding-top: 12px; }
+  .curiosity-caption h3 { font-size: 2rem; }
+  .curiosity-caption>p:not(.collection-label) { font-size: .88rem; min-height: 0; }
+  .curiosity-specimens { gap: 10px 12px; }
+  .curiosity-choice .specimen-art { height: 104px; }
+  .curiosity-choice>span:last-child { font-size: .7rem; margin-top: 12px; }
+  .glass-cabinet { overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 16px; scrollbar-color: #b9a070 #231d2b; scrollbar-width: thin; }
+  .glass-collection { display: flex; gap: 18px; width: max-content; }
+  .glass-specimen { width: min(72vw,300px); flex-shrink: 0; scroll-snap-align: start; }
+  .glass-art { height: 310px; }
+  .glass-specimen h3 { font-size: 1.8rem; margin-top: 18px; }
+  .glass-specimen figcaption>p { font-size: .84rem; }
+  .gallery-hint { display: block; font-size: .7rem; color: #e0cfad; margin: 8px 0 0; }
+  .materials-films { gap: 12px; }
+  .materials-films .clip-toggle { font-size: .7rem; padding: 8px; min-height: 44px; }
+  .materials-films figcaption { font-size: .7rem; }
+  .materials-films figcaption strong { font-size: 1.4rem; }
+  .materials-cabinet { gap: 18px 8px; }
+  .material-specimen img { height: 135px; }
+  .material-specimen strong { font-size: .76rem; }
+  .material-specimen span { font-size: .66rem; }
+  .material-specimen small { font-size: .62rem; }
+  .artifact-dialog[open] { display: block; }
+  .artifact-dialog-art img { max-height: 45dvh; }
+  .artifact-dialog-copy { margin-top: 20px; }
+  .brewing-previews article { grid-template-columns: 1fr; gap: 20px; }
+  .collection-wayfinding { gap: 2px 12px; padding-top: 10px; }
+  .collection-wayfinding a { font-size: .78rem; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .glass-cabinet { scroll-behavior: auto; }
+  .artifact-dialog * { animation: none!important; transition: none!important; }
+}
+
+.collection-title {padding-top:28px;text-align:center;}
+.collection-title h1 {font-size:clamp(2.7rem,5vw,4.2rem);margin:0;line-height:1.15;}
+.collection-title + .collection-wayfinding {padding-top:8px;}
+
+.curiosity-caption .text-link {margin-top:0;text-decoration:underline;text-underline-offset:4px;}
+.earned-marker {display:block;color:#a8ded1;font-size:.65rem;letter-spacing:.05em;margin-top:3px;}
+
+.color-observation {display:grid;grid-template-columns:1.5fr 1fr;align-items:center;gap:28px;margin:32px 0 0;padding-top:28px;border-top:1px solid #b8a77c44;}
+.color-observation img {width:100%;height:auto;border-radius:40% 40% 10px 10px / 12% 12% 10px 10px;}
+.color-observation h3 {font-size:2.5rem;margin:0 0 12px;}
+.color-observation p {font-size:.9rem;color:#d7c9d7;}
+@media(max-width:760px){.color-observation{grid-template-columns:1fr;gap:18px;}.color-observation h3{font-size:2rem;}.color-observation p{margin:0;}}
+
+.curiosity-hint {display:none;}
+@media(max-width:760px){.curiosity-hint{display:block;margin:0;text-align:center;font-size:.72rem;color:#ddc798;}.curiosity-display{gap:12px;}}
+
+.bestiary-swipe-hint {display:none;}
+@media(max-width:760px){
+ .bestiary-home .mystery-collection {display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px;padding:6px 6px 14px;scrollbar-color:#b9a070 #24182d;scrollbar-width:thin;}
+ .bestiary-home .mystery-creature {flex:0 0 47%;min-width:150px;scroll-snap-align:start;}
+ .bestiary-home .bestiary-swipe-hint {display:block;font-size:.72rem;color:#dfcdab;text-align:center;margin:14px 0 0;}
+}

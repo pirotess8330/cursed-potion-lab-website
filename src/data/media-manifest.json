@@ -868,5 +868,135 @@
     "alt": "Pip and seven mysterious companion silhouettes",
     "approval": "public-approved",
     "variants": []
+  },
+  {
+    "id": "SUPP-frostglass_syrup",
+    "type": "image",
+    "path": "assets/media/ingredient-frostglass_syrup.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Frostglass Syrup",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-heart_confetti",
+    "type": "image",
+    "path": "assets/media/ingredient-heart_confetti.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Heart Confetti",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-wispfire",
+    "type": "image",
+    "path": "assets/media/ingredient-wispfire.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Wispfire",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-rose_gold_leaf",
+    "type": "image",
+    "path": "assets/media/ingredient-rose_gold_leaf.webp",
+    "width": 384,
+    "height": 512,
+    "alt": "Rose-gold Leaf",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-venom_orchid",
+    "type": "image",
+    "path": "assets/media/curio-venom_orchid.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Venom Orchid",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-premium_sparkworks_2",
+    "type": "image",
+    "path": "assets/media/curio-premium_sparkworks_2.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Pocket bubbler",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-premium_sparkworks_3",
+    "type": "image",
+    "path": "assets/media/curio-premium_sparkworks_3.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Clockwork dragonfly",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-velvet_rose_cloche",
+    "type": "image",
+    "path": "assets/media/curio-velvet_rose_cloche.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Velvet Rose Cloche",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-magnetic_orrery",
+    "type": "image",
+    "path": "assets/media/curio-magnetic_orrery.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Magnetic Orrery",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-premium_apothecary_2",
+    "type": "image",
+    "path": "assets/media/curio-premium_apothecary_2.webp",
+    "width": 512,
+    "height": 512,
+    "alt": "Mooncap mushrooms",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-COLLECTOR-briarheart",
+    "type": "image",
+    "path": "assets/media/collector-briarheart.webp",
+    "width": 640,
+    "height": 740,
+    "alt": "Briarheart",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-COLLECTOR-cathedral_tear",
+    "type": "image",
+    "path": "assets/media/collector-cathedral_tear.webp",
+    "width": 640,
+    "height": 740,
+    "alt": "Cathedral Tear",
+    "approval": "public-approved",
+    "variants": []
+  },
+  {
+    "id": "SUPP-COLLECTOR-pressureglass",
+    "type": "image",
+    "path": "assets/media/collector-pressureglass.webp",
+    "width": 640,
+    "height": 740,
+    "alt": "Pressureglass",
+    "approval": "public-approved",
+    "variants": []
   }
 ]

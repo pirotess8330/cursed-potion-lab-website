@@ -1,12 +1,16 @@
 ---
 import Layout from '../layouts/Layout.astro';
 import Media from '../components/Media.astro';
-import Teaser from '../components/Teaser.astro';
 import Ingredients from '../components/Ingredients.astro';
 import Bestiary from '../components/Bestiary.astro';
 import Clip from '../components/Clip.astro';
 import LabExplorer from '../components/LabExplorer.astro';
 import ReleaseCTA from '../components/ReleaseCTA.astro';
+import CabinetOfCuriosities from '../components/CabinetOfCuriosities.astro';
+import CollectorsGlass from '../components/CollectorsGlass.astro';
+import EffectsShowcase from '../components/EffectsShowcase.astro';
+import FamiliarEmporium from '../components/FamiliarEmporium.astro';
+import WhatsBrewing from '../components/WhatsBrewing.astro';
 import {showMedia} from '../data/media';
 import {url,releaseLabel} from '../data/site';
 const desktop=showMedia('HERO-01'),mobile=showMedia('HERO-02');
@@ -32,6 +36,7 @@ const desktop=showMedia('HERO-01'),mobile=showMedia('HERO-02');
     <a class="text-link" href={url('gameplay/')}>Peek inside the workbench</a></div>
   </section>
   <Ingredients/>
+  <EffectsShowcase compact id="teaser"/>
   <Bestiary/>
   <section class="storybook-chapter chapter" aria-labelledby="story-title"><div class="wrap storybook-layout">
     <figure class="journal-leaf"><Media id="GRIMOIRE-FRAME"/><div><p class="eyebrow">Field notes & little secrets</p><h2 id="story-title">Well, that was <em>unexpected.</em></h2><p>Potions to remember.<br/>Clues to follow.<br/>One more thing to try.</p><a class="ink-link" href={url('grimoire/')}>Open your grimoire</a></div></figure>
@@ -39,7 +44,9 @@ const desktop=showMedia('HERO-01'),mobile=showMedia('HERO-02');
     <div class="storybook-curio" aria-hidden="true"><Media id="KEEPSAKES-01"/></div>
   </div></section>
   <LabExplorer/>
-  <section class="curio-shelf chapter"><div class="wrap"><div><p class="eyebrow">Make yourself strangely at home</p><h2>A shelf with <em>a story.</em></h2><p class="scribbled-note">A perfectly respectable amount of clutter.</p><a class="text-link" href={url('customization/')}>Make room for magic</a></div><div class="curio-objects"><Media id="GLASS-filled"/><Media id="CUSTOM-curio"/><Media id="KEEPSAKES-01"/></div></div></section>
-  <Teaser/>
+  <CabinetOfCuriosities compact/>
+  <CollectorsGlass compact/>
+  <FamiliarEmporium/>
+  <WhatsBrewing/>
   <section class="closing chapter"><div class="wrap"><p class="eyebrow">Made with magic and imagination.</p><h2>Curiosity looks <em>good on you.</em></h2><ReleaseCTA/></div></section>
 </Layout>

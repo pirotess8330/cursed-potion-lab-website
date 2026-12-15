@@ -1,0 +1,9 @@
+---
+import Media from './Media.astro';
+import ObjectPreview from './ObjectPreview.astro';
+import {shopFamiliars,visibleShopFamiliars} from '../data/showcases';
+import {showMedia} from '../data/media';
+import {url} from '../data/site';
+const familiars=visibleShopFamiliars(shopFamiliars).filter(x=>showMedia(x.asset) && (!x.greetingAsset||(showMedia(x.greetingAsset)?.width===showMedia(x.asset)?.width && showMedia(x.greetingAsset)?.height===showMedia(x.asset)?.height)));
+---
+{familiars.length>0&&<section id="familiar-emporium" class="shop-chapter familiar-emporium" aria-labelledby="familiar-title"><div class="wrap"><header class="shop-heading"><p class="eyebrow">Shop companions · Optional premium</p><h2 id="familiar-title">The Familiar <em>Emporium.</em></h2><p>A different kind of company. These appearances are visible in the shop; the mysterious bestiary keeps its secrets.</p></header><div class="familiar-parlour">{familiars.map(item=>{const m=showMedia(item.asset)!;return <figure><button type="button" data-object-open="familiar-preview" data-art={url(m.path)} data-width={m.width} data-height={m.height} data-name={item.name} data-description={item.description} data-kind={item.acquisition} data-greeting={item.greetingAsset?url(showMedia(item.greetingAsset)!.path):undefined} aria-label={`Meet ${item.name}`}><Media id={item.asset}/></button><figcaption><h3>{item.name}</h3><p>{item.description}</p></figcaption></figure>;})}</div></div><ObjectPreview id="familiar-preview"/></section>}

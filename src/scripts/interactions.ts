@@ -385,3 +385,95 @@ if(menu && menuToggle){
  menu.addEventListener('click',e=>{if(e.target===menu){const r=menu.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)menu.close();}});
  matchMedia('(min-width:901px)').addEventListener('change',e=>{if(e.matches&&menu.open)menu.close();});
 }
+
+// Read-only artwork inspection. No game state, purchases or simulated room placement.
+const artworkDialogs = document.querySelectorAll<HTMLDialogElement>('[data-object-dialog]');
+const objectTriggers = new Map<HTMLDialogElement, HTMLElement>();
+function showArtwork(dialog: HTMLDialogElement, trigger: HTMLElement) {
+  const art = dialog.querySelector<HTMLElement>('[data-object-image]');
+  if (!art || !trigger.dataset.art) return;
+  const image = document.createElement('img');
+  image.src = trigger.dataset.art;
+  image.alt = trigger.dataset.name || 'Game artwork';
+  image.width = Number(trigger.dataset.width) || 512;
+  image.height = Number(trigger.dataset.height) || 512;
+  image.decoding = 'async';
+  art.replaceChildren(image);
+  for (const [selector, value] of [
+    ['[data-object-title]', trigger.dataset.name],
+    ['[data-object-description]', trigger.dataset.description],
+    ['[data-object-kind]', trigger.dataset.kind],
+  ]) {
+    const node = dialog.querySelector<HTMLElement>(selector!);
+    if (node) node.textContent = value || '';
+  }
+  const greet = dialog.querySelector<HTMLButtonElement>('[data-object-greet]');
+  if (greet) {
+    greet.hidden = !trigger.dataset.greeting;
+    greet.dataset.rest = trigger.dataset.art;
+    greet.dataset.greeting = trigger.dataset.greeting || '';
+    greet.textContent = 'Show greeting pose';
+    greet.setAttribute('aria-pressed','false');
+  }
+  objectTriggers.set(dialog, trigger);
+  dialog.showModal();
+}
+artworkDialogs.forEach(dialog => {
+  dialog.querySelector('[data-object-close]')?.addEventListener('click', () => dialog.close());
+  dialog.addEventListener('close', () => objectTriggers.get(dialog)?.focus());
+  dialog.addEventListener('click', e => {
+    if (e.target !== dialog) return;
+    const r=dialog.getBoundingClientRect();
+    if (e.clientX<r.left || e.clientX>r.right || e.clientY<r.top || e.clientY>r.bottom) dialog.close();
+  });
+  dialog.addEventListener('keydown', e => {
+    if (e.key !== 'Tab') return;
+    const nodes = [...dialog.querySelectorAll<HTMLElement>('button:not([hidden]),a[href]')].filter(x => !x.hasAttribute('disabled'));
+    const first=nodes[0],last=nodes.at(-1);
+    if (e.shiftKey && document.activeElement===first) { e.preventDefault();last?.focus(); }
+    else if (!e.shiftKey && document.activeElement===last) { e.preventDefault();first?.focus(); }
+  });
+  dialog.querySelector<HTMLButtonElement>('[data-object-greet]')?.addEventListener('click', e => {
+    const button=e.currentTarget as HTMLButtonElement;
+    const image=dialog.querySelector<HTMLImageElement>('[data-object-image] img');
+    if (!image || !button.dataset.greeting) return;
+    const active=button.getAttribute('aria-pressed')!=='true';
+    image.src=(active?button.dataset.greeting:button.dataset.rest)!;
+    button.setAttribute('aria-pressed',String(active));
+    button.textContent=active?'Show resting pose':'Show greeting pose';
+  });
+});
+document.querySelectorAll<HTMLElement>('[data-object-open]').forEach(trigger => {
+  trigger.addEventListener('click', () => {
+    const dialog=document.getElementById(trigger.dataset.objectOpen!) as HTMLDialogElement|null;
+    if (dialog) showArtwork(dialog,trigger);
+  });
+});
+document.querySelectorAll<HTMLElement>('[data-curiosity-display]').forEach(root => {
+  const buttons=[...root.querySelectorAll<HTMLButtonElement>('[data-curiosity-choice]')];
+  const open=root.querySelector<HTMLButtonElement>('[data-display-open]');
+  let selected=buttons[0];
+  const select=(button:HTMLButtonElement) => {
+    selected=button;
+    const status=root.querySelector<HTMLElement>('[data-curiosity-status]');
+    if(status)status.textContent=`Now displaying ${button.dataset.name}. ${button.dataset.kind}.`;
+    for(const item of buttons)item.setAttribute('aria-pressed',String(item===button));
+    const image=root.querySelector<HTMLImageElement>('[data-display-art] img');
+    if(image){image.src=button.dataset.art!;image.removeAttribute('srcset');image.alt=button.dataset.name!;image.width=Number(button.dataset.width);image.height=Number(button.dataset.height);}
+    for(const [selector,value]of [['[data-display-title]',button.dataset.name],['[data-display-description]',button.dataset.description],['[data-display-kind]',button.dataset.kind]]){
+      const node=root.querySelector<HTMLElement>(selector!);if(node)node.textContent=value||'';
+    }
+  };
+  buttons.forEach(button => button.addEventListener('click',event=>{
+    select(button);
+    // On touch-sized layouts, inspect immediately instead of updating art above the viewport.
+    if(event.detail>0 && window.matchMedia('(max-width:760px)').matches){
+      const dialog=root.closest('section')?.querySelector<HTMLDialogElement>('[data-object-dialog]');
+      if(dialog)showArtwork(dialog,button);
+    }
+  }));
+  open?.addEventListener('click',()=>{
+    const dialog=root.closest('section')?.querySelector<HTMLDialogElement>('[data-object-dialog]');
+    if(dialog&&selected){showArtwork(dialog,selected);objectTriggers.set(dialog,open);}
+  });
+});

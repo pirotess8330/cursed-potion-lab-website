@@ -1,0 +1,9 @@
+---
+interface Props { id:string }
+const {id}=Astro.props;
+---
+<dialog class="artifact-dialog" id={id} data-object-dialog aria-labelledby={`${id}-title`}>
+  <button class="artifact-close" type="button" data-object-close aria-label="Close artwork preview">×</button>
+  <div class="artifact-dialog-art" data-object-image></div>
+  <div class="artifact-dialog-copy"><p class="collection-label" data-object-kind></p><h2 id={`${id}-title`} data-object-title></h2><p data-object-description></p><button type="button" class="text-link" data-object-greet hidden aria-pressed="false">Show greeting pose</button><p class="artifact-caption">Authentic game artwork · Artwork preview</p></div>
+</dialog>
