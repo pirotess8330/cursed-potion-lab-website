@@ -10,7 +10,7 @@
     "dev": "astro dev --host 0.0.0.0",
     "build": "astro build",
     "check": "astro check",
-    "test": "node scripts/check-site.mjs",
+    "test": "node scripts/check-site.mjs && node scripts/check-policy-sync.mjs",
     "preview": "astro preview --host 0.0.0.0",
     "test:browser": "node scripts/browser-qa.mjs"
   },

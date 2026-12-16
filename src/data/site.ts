@@ -3,7 +3,8 @@ export const base = import.meta.env.BASE_URL;
 export const url = (path = "") =>
   base + (path.startsWith("/") ? path.slice(1) : path);
 export const studio = "https://velvetandpixel.com/";
-export const contact = "velvetandpixel@gmail.com";
+export const contact = "potionlab@outreach.velvetandpixel.com";
+export const storeTitle = "Enchanted Potion Lab: Alchemy";
 export const release = {
   status: "release-preparation" as
     "development" | "release-preparation" | "in-review" | "available",

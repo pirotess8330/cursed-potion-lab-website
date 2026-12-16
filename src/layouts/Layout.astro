@@ -8,7 +8,7 @@ import "../styles/enchanted.css";
 import "../styles/personality.css";
 import "../styles/refinement.css";
 import "../styles/expansion.css";
-import { url, review, studio, contact } from "../data/site";
+import { url, review, studio, contact, storeTitle } from "../data/site";
 import { showMedia } from "../data/media";
 interface Props {
   title: string;
@@ -89,7 +89,7 @@ const nav = [
         "@context": "https://schema.org",
         "@type": "VideoGame",
         name: "Enchanted Potion Lab",
-        alternateName: "Cursed Potion Lab",
+        alternateName: [storeTitle, "Cursed Potion Lab"],
         slogan: "Pour. Stir. Discover.",
         description,
         operatingSystem: "Android",

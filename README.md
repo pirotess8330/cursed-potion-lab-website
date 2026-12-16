@@ -144,3 +144,16 @@ Updated private screenshots/evidence/reviewPDF and media inventory at /workspace
 
 
 December15 publication authorization: owner approved the reviewed expansion and verified supplemental additions. Supersedes publication-pending notes above for candidate583d5da. Room placement remains held pending precise mapping; upcoming remains hidden. Existing release/privacy gates remain. Footer cleanups were already published.
+
+
+## Final privacy and support synchronization — awaiting publication approval
+
+Prepared from production source d3fa9dd on review/final-privacy-support-sync; unrelated room-preview and parents/terms preparation excluded. Existing privacy/support/account-help/account-deletion routes, artwork, design and prelaunch gates preserved. Canonical app contact is potionlab@outreach.velvetandpixel.com. Product name remains Enchanted Potion Lab; centralized storeTitle and structured-data alternateName now include Enchanted Potion Lab: Alchemy.
+
+Current Game Codex checkpoint supersedes older child-invitation wording: only privately invited adult testers/reviewers can use complimentary Firebase accounts. No public registration. Gameplay/Play purchases remain account-free. The neutral local reviewer-only age check is source-implemented but not yet included in newly delivered APK/AAB artifacts; website copy states this distinction. Administration items1–3 are owner-confirmed, not independently tested by Website/Game Codex. Scheduled backups/PITR are not configured; no further backup investigation or upgrade request is needed. Provider logs/retention are separate.
+
+Policy copy discloses Billing service diagnostics, Auth plus matching Firestore-grant removal, possible cached-access delay, separate local saves/Google purchase records and no guaranteed support retention/response deadline or provider-wide immediate erasure. No new pricing/audience/backup decision is pending. Provider diagnostic-field/retention evidence remains a separate game/Console limitation; no zero-data or child-compliance certification. No Firebase account mutation, game build, artwork change or promotional sending.
+
+Validation:33Astro files zero diagnostics; review/production builds and npm test pass (17HTML pages,878local references, existing release/media/showcase guards). Added policy regression suite to npm test.20responsive Chromium views at360/390/768/1024/1440 show no overflow/broken images/runtime errors, body text at least16px;8Axe scans zero reported violations,4mobile menu/Escape/footer checks pass, deletion request/email accessible with JavaScript disabled. Screenshots/browser report retained privately outside repository under /workspace/artifacts/epl-final-policy-sync/.
+
+All four canonical HTTPS routes independently return200 without login. Live bytes still contain the old Gmail address and account wording; this prepared revision is NOT deployed. Existing manual workflow and launch-check require approved:true and exact current publication-inventory hash. Approval remains false; no source push or deployment. Next owner approval is publication of this exact policy/support update to the existing site, not Android release or unrelated pending content.
