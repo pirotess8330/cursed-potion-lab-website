@@ -196,8 +196,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 32365,
-      "sha256": "2fc0ca47e62c8f7632c02df258325087a95b871c2eea425dd1c1c5521a34335a"
+      "bytes": 32830,
+      "sha256": "1ee828c256a6c0f3ee8acfa89040eb3df58792fb348ff5c2a4e1304b0db1c7eb"
     },
     {
       "path": "astro.config.mjs",
@@ -1466,8 +1466,8 @@
     },
     {
       "path": "src/pages/gameplay.astro",
-      "bytes": 1109,
-      "sha256": "69eedfe0a411f8fffb1298fcb6a778c94ca09ba33a6d9da2cd42afe99116f727"
+      "bytes": 1051,
+      "sha256": "23645ed60d775a50cd961d0fbc05ac57147449e9b945e0026c0425dc6b7b77fe"
     },
     {
       "path": "src/pages/grimoire.astro",
