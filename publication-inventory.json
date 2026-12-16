@@ -196,8 +196,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 32830,
-      "sha256": "1ee828c256a6c0f3ee8acfa89040eb3df58792fb348ff5c2a4e1304b0db1c7eb"
+      "bytes": 32902,
+      "sha256": "6fe6d57aa064d1972fc3a6eda76a43a8d79fc84abad28e39851e92ffcfa867a9"
     },
     {
       "path": "astro.config.mjs",
@@ -1386,8 +1386,8 @@
     },
     {
       "path": "src/content/policies/terms.md",
-      "bytes": 861,
-      "sha256": "0212734bbd9bea8f7999229f33bc6d70b42fe3bb0a01756df4d72dd859767480"
+      "bytes": 3830,
+      "sha256": "f85d76b233b1bb2ec436d0a558f9a27b0a894cd654ec5327c0767e2d22ee7b4b"
     },
     {
       "path": "src/data/media-manifest.json",
