@@ -4,9 +4,7 @@ import { available, release, releaseLabel, url } from "../data/site";
 
 <div class="release-cta">
   {available ? (
-    <a class="button" href={release.storeUrl}>
-      Get Enchanted Potion Lab on Google Play
-    </a>
+    <a class="store-badge" href={release.storeUrl} aria-label="Get Enchanted Potion Lab on Google Play"><img src="https://velvetandpixel.com/email-media/global/google-play-badge.png" width="180" height="70" alt="Get it on Google Play" style="display:block;width:180px;height:auto" /></a>
   ) : (
     <>
       <span class="status">{releaseLabel}</span>

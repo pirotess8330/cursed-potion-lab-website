@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const read=route=>fs.readFileSync(`dist/${route}/index.html`,'utf8');
 const routes=['privacy','support','account-help','account-deletion'];
+const released=JSON.parse(fs.readFileSync('src/data/product-release.json')).release.status==='released';
 for(const route of routes){
  const html=read(route);
  assert(html.includes('potionlab@outreach.velvetandpixel.com'),route+' canonical app contact');
@@ -11,7 +12,7 @@ for(const route of routes){
  assert(/passwords/.test(html)&&/sign-in tokens/.test(html)&&/payment-card details/.test(html),route+' safe support instructions');
  assert(!/<form\b|type="password"|firebaseapp\.com\//.test(html),route+' no login/form requirement');
  for(const target of routes)assert(html.includes(`href="/${target}/"`),route+' shared footer route '+target);
- assert(!/href="https:\/\/play.google.com\/store/.test(html),route+' no released CTA');
+ if(!released)assert(!/href="https:\/\/play.google.com\/store/.test(html),route+' no released CTA');
  const linked=[...html.matchAll(/href="mailto:([^"?]+)/g)].map(m=>m[1]);
  assert(linked.every(a=>a==='potionlab@outreach.velvetandpixel.com'),route+' contact links');
  const schema=JSON.parse(html.match(/<script type="application\/ld\+json">(.*?)<\/script>/s)[1]);
@@ -20,7 +21,7 @@ for(const route of routes){
 const privacy=read('privacy'),help=read('account-help'),deletion=read('account-deletion');
 for(const html of [privacy,help]){
  assert(html.includes('not saved or transmitted')&&html.includes('self-declar'), 'local self-declaration');
- assert(html.includes('not yet been included in a newly delivered APK or Android App Bundle'),'source/delivered distinction');
+ if(!released)assert(html.includes('not yet been included in a newly delivered APK or Android App Bundle'),'source/delivered distinction');
 }
 assert(privacy.includes('Google Play Billing processes service diagnostics'),'Billing diagnostic disclosure');
 assert(deletion.includes('Firebase Authentication account')&&deletion.includes('Firestore complimentary-access grant'),'both records removed');

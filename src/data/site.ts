@@ -1,3 +1,5 @@
+import {visiblePolicyPages} from "./policy-pages";
+import productConfig from "./product-release.json";
 export const review = import.meta.env.SITE_MODE !== "production";
 export const base = import.meta.env.BASE_URL;
 export const url = (path = "") =>
@@ -6,23 +8,17 @@ export const studio = "https://velvetandpixel.com/";
 export const contact = "potionlab@outreach.velvetandpixel.com";
 export const storeTitle = "Enchanted Potion Lab: Alchemy";
 export const release = {
-  status: "release-preparation" as
-    "development" | "release-preparation" | "in-review" | "available",
-  packageId: "com.velvetandpixel.cursedpotionlab",
-  storeUrl:
-    "https://play.google.com/store/apps/details?id=com.velvetandpixel.cursedpotionlab",
-  publicStoreVerifiedAt: null as string | null,
-  policyVerified: true,
-  pressDownloadsApproved: false,
-  youtubeId: null as string | null,
+  status: productConfig.release.status === 'released' ? 'available' : 'release-preparation',
+  packageId: 'com.velvetandpixel.cursedpotionlab',
+  storeUrl: productConfig.googlePlayUrl,
+  publicStoreVerifiedAt: (productConfig.release as {verifiedAt?:string}).verifiedAt || null,
+  policyVerified:true,
+  pressDownloadsApproved:true,
+  youtubeId: productConfig.trailer ? new URL(productConfig.trailer.url).searchParams.get('v') : null,
 };
-export const available =
-  release.status === "available" && Boolean(release.publicStoreVerifiedAt);
-export const releaseLabel = available
-  ? "Available on Google Play"
-  : release.status === "in-review"
-    ? "In Google Play review"
-    : "In release preparation · Android";
+export const available = release.status === 'available' && Boolean(release.publicStoreVerifiedAt);
+export const releaseLabel = available ? 'Available on Google Play' : 'Coming soon to Android';
+export const trailer = productConfig.trailer;
 export const labs = [
   {
     slug: "moonlit-apothecary",
@@ -67,4 +63,5 @@ export const routes = [
   "account-deletion/",
   "privacy/",
   "press/",
+  ...visiblePolicyPages(review).map(p=>p.route),
 ];

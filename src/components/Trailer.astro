@@ -1,0 +1,4 @@
+---
+import {trailer} from '../data/site';
+---
+{trailer && <section class="wrap section"><h2>See the magic in motion</h2><a href={trailer.url}><img src={trailer.thumbnail.url} width={trailer.thumbnail.width} height={trailer.thumbnail.height} alt={trailer.thumbnail.alt} loading="lazy" style="max-width:100%;height:auto"/>Watch the official gameplay video</a></section>}

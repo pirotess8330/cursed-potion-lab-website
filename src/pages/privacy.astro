@@ -1,10 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import {contact, url, storeTitle} from '../data/site';
+import {contact, url, storeTitle, available} from '../data/site';
 ---
 <Layout title="Privacy policy" description="Privacy information for Enchanted Potion Lab: Alchemy, including local progress, Google Play purchases, invited adult reviewer accounts and data requests.">
 <section class="wrap prose section"><h1>Privacy policy</h1>
-<p>Enchanted Potion Lab, with the approved Google Play listing title {storeTitle}, is a game by Velvet &amp; Pixel. The game is in release preparation. Ordinary gameplay and Google Play purchases do not require a Velvet &amp; Pixel or Firebase account.</p>
+<p>Enchanted Potion Lab, with the approved Google Play listing title {storeTitle}, is a game by Velvet &amp; Pixel. {available ? "The game is available on Google Play." : "The game is coming soon to Android."} Ordinary gameplay and Google Play purchases do not require a Velvet &amp; Pixel or Firebase account.</p>
 <h2>Visiting this website</h2>
 <p>This website has no visitor accounts, contact forms, advertising or analytics tools. We do not add tracking cookies or collect information entered into the website-only color activity. That activity runs in your browser.</p>
 <p>The site is hosted on GitHub Pages. GitHub logs visitor IP addresses for security and may process request information under its own privacy practices. Read <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">GitHub Pages hosting information</a> and the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub privacy statement</a>.</p>
@@ -18,7 +18,7 @@ import {contact, url, storeTitle} from '../data/site';
 <p>If you use an invited account, Firebase Authentication processes your email address and credentials for sign-in, or your email address for a password-reset request. The game uses the returned account identifier and temporary session token to check an owner-managed access grant in Cloud Firestore. Gameplay saves are not uploaded through this feature. Game-held credentials and temporary session tokens are kept in memory rather than saved with local gameplay files. Signing out does not delete the provider’s account or access-grant records. See <a href="https://firebase.google.com/support/privacy">Firebase privacy information</a>.</p>
 <h3>Reviewer age-check implementation status</h3>
 <p>The game source implements a neutral, local age check before reviewer credentials or password-reset entry. It does not gate gameplay or purchases. The choice is not saved or transmitted. This is self-declaration, not verified identity.</p>
-<p>This reviewer restriction is implemented in source but has not yet been included in a newly delivered APK or Android App Bundle. Previously delivered test builds must not be assumed to contain it.</p>
+{!available && <p>This reviewer restriction is implemented in source but has not yet been included in a newly delivered APK or Android App Bundle. Previously delivered test builds must not be assumed to contain it.</p>}
 <h2>Optional diagnostics and support messages</h2>
 <p>The inspected game has no advertising or app-owned gameplay analytics SDK. Optional game diagnostics are displayed locally and copied only when you choose; this is not an automatic support-report upload. If you send an email or report, we receive the address, message and attachments you send and use them to handle your enquiry. Never send passwords, sign-in tokens or payment-card details.</p>
 <h2>Account deletion and retention</h2>

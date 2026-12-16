@@ -12,7 +12,8 @@
     "check": "astro check",
     "test": "node scripts/check-site.mjs && node scripts/check-policy-sync.mjs",
     "preview": "astro preview --host 0.0.0.0",
-    "test:browser": "node scripts/browser-qa.mjs"
+    "test:browser": "node scripts/browser-qa.mjs",
+    "prebuild": "node scripts/sync-product-release.mjs"
   },
   "dependencies": {
     "astro": "7.4.5"

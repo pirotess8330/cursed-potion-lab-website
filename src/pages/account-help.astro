@@ -1,14 +1,14 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import {contact, url} from '../data/site';
+import {contact, url, available} from '../data/site';
 ---
 <Layout title="Account help" description="Help with privately invited adult Enchanted Potion Lab reviewer accounts, sign-in, local progress and account-free play.">
 <section class="wrap prose section"><h1>Account help</h1>
-<p>Enchanted Potion Lab is in release preparation. Ordinary gameplay and Google Play purchases require no Velvet &amp; Pixel or Firebase account.</p>
+<p>{available ? "Enchanted Potion Lab is available on Google Play." : "Enchanted Potion Lab is coming soon to Android."} Ordinary gameplay and Google Play purchases require no Velvet &amp; Pixel or Firebase account.</p>
 <h2>Who can use complimentary access?</h2>
 <p>Complimentary Firebase accounts are exclusively for privately invited adult testers and reviewers, including Google Play reviewers. Children are not eligible. There is no public registration, and this website does not create accounts or accept sign-in details.</p>
 <h2>Reviewer-only age check</h2>
-<p>The game source implements a neutral, local age check before reviewer credentials or password-reset entry. Gameplay and purchases remain outside this check. The choice is not saved or transmitted and is self-declared, not verified identity. This restriction has not yet been included in a newly delivered APK or Android App Bundle; previously delivered test builds must not be assumed to contain it.</p>
+<p>The game source implements a neutral, local age check before reviewer credentials or password-reset entry. Gameplay and purchases remain outside this check. The choice is not saved or transmitted and is self-declared, not verified identity. {!available && "This restriction has not yet been included in a newly delivered APK or Android App Bundle; previously delivered test builds must not be assumed to contain it."}</p>
 <h2>Help with an invitation</h2>
 <p>If you were privately invited as an adult and need help signing in or checking access, email <a href={`mailto:${contact}?subject=Enchanted%20Potion%20Lab%20account%20help`}>{contact}</a>. Identify the invited email address and describe the problem. You do not need to sign in or install the game to request help. Never send passwords, sign-in tokens or payment-card details.</p>
 <h2>Accounts, progress and purchases are separate</h2>

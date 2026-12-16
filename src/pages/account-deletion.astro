@@ -1,10 +1,10 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import {contact, url} from '../data/site';
+import {contact, url, available} from '../data/site';
 ---
 <Layout title="Account deletion requests" description="Request deletion of a privately invited adult Enchanted Potion Lab account without signing in or installing the game, and understand what remains separate.">
 <section class="wrap prose section"><h1>Account deletion requests</h1>
-<p>Enchanted Potion Lab is a game by Velvet &amp; Pixel, currently in release preparation. Ordinary gameplay and Google Play purchases do not require an account. Complimentary Firebase accounts are exclusively for privately invited adult testers and reviewers, including Google Play reviewers. Children are not eligible, and there is no public registration.</p>
+<p>Enchanted Potion Lab is a game by Velvet &amp; Pixel, {available ? "available on Google Play." : "coming soon to Android."} Ordinary gameplay and Google Play purchases do not require an account. Complimentary Firebase accounts are exclusively for privately invited adult testers and reviewers, including Google Play reviewers. Children are not eligible, and there is no public registration.</p>
 <h2>Request deletion by email</h2>
 <p>Email <a href={`mailto:${contact}?subject=Enchanted%20Potion%20Lab%20account%20deletion`}>{contact}</a>, identify the invited email address and say that you want to request account deletion. No login or game installation is required. Never send passwords, sign-in tokens or payment-card details.</p>
 <p>We need to confirm the relevant account or your authority before removing it. If you are making a request on someone else’s behalf, explain your relationship. Do not send sensitive identity documents in the initial message.</p>

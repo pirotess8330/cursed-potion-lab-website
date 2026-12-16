@@ -3,7 +3,8 @@ import path from "node:path";
 import assert from "node:assert/strict";
 const base = process.env.BASE_PATH || "/";
 const origin = process.env.SITE_URL || "https://potionlab.velvetandpixel.com";
-const production = true;
+const released=JSON.parse(fs.readFileSync('src/data/product-release.json')).release.status==='released';
+const production = process.env.SITE_MODE === "production";
 const walk = (p) =>
   fs
     .readdirSync(p, { withFileTypes: true })
@@ -46,7 +47,7 @@ for (const file of pages) {
   if(production) assert(!s.includes("data-lettering-choice"),file+" private typography review controls");
   if (production)
     assert(!s.includes("review-media/"), file + " private review media");
-  assert(
+  if(!released)assert(
     !s.includes('href="https://play.google.com/store'),
     file + " premature download",
   );
@@ -64,11 +65,12 @@ for (const file of pages) {
     checked++;
   }
 }
-assert.equal(pages.length, 17);
+const policyCount=["parents-and-guardians","terms"].filter(p=>fs.existsSync("dist/"+p+"/index.html")).length;
+assert.equal(pages.length,17+policyCount);
 assert(!fs.readFileSync("dist/sitemap.xml", "utf8").includes("media-status/"));
 assert.equal(
   (fs.readFileSync("dist/sitemap.xml", "utf8").match(/<loc>/g) || []).length,
-  16,
+  16 + policyCount,
 );
 if (production) assert(!fs.existsSync("dist/review-media"));
 console.log(

@@ -1,4 +1,5 @@
 ---
+import Trailer from "../components/Trailer.astro";
 import Layout from '../layouts/Layout.astro';
 import Media from '../components/Media.astro';
 import Ingredients from '../components/Ingredients.astro';
@@ -12,7 +13,7 @@ import EffectsShowcase from '../components/EffectsShowcase.astro';
 import FamiliarEmporium from '../components/FamiliarEmporium.astro';
 import WhatsBrewing from '../components/WhatsBrewing.astro';
 import {showMedia} from '../data/media';
-import {url,releaseLabel} from '../data/site';
+import {url,releaseLabel,available,release} from '../data/site';
 const desktop=showMedia('HERO-01'),mobile=showMedia('HERO-02');
 ---
 <Layout title="Pour. Stir. Discover." description="A curious little Android potion game. Pour luminous ingredients, stir up surprises and meet the adorable side effects in Enchanted Potion Lab.">
@@ -26,7 +27,7 @@ const desktop=showMedia('HERO-01'),mobile=showMedia('HERO-02');
       <p class="magic-tagline">Pour. Stir. Discover.</p>
 
     </div>
-    <div class="hero-invitation"><a class="enamel-action" href={url("gameplay/")}><Media id="UI-ENAMEL-TEAL"/><span>Explore the workbench</span></a><a class="trailer-link" href="#teaser">Watch gameplay below</a><button class="motion-toggle" type="button" aria-pressed="false" data-motion-toggle title="Pause sparkles and looping scene effects">Pause animated effects</button><p class="release-whisper">{releaseLabel}</p></div>
+    <div class="hero-invitation">{available && <a class="store-badge" href={release.storeUrl}><img src="https://velvetandpixel.com/email-media/global/google-play-badge.png" alt="Get it on Google Play" width="180" height="70" style="display:block;width:180px;height:auto" /></a>}<a class="enamel-action" href={url("gameplay/")}><Media id="UI-ENAMEL-TEAL"/><span>Explore the workbench</span></a><a class="trailer-link" href="#teaser">Watch gameplay below</a><button class="motion-toggle" type="button" aria-pressed="false" data-motion-toggle title="Pause sparkles and looping scene effects">Pause animated effects</button><p class="release-whisper">{releaseLabel}</p></div>
 
     <div class="motes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
   </section>
@@ -35,6 +36,7 @@ const desktop=showMedia('HERO-01'),mobile=showMedia('HERO-02');
     <div class="living-strip"><Clip id="GAME-pour" title="A little pour…" description="Luminous liquid. Endless possibilities."/><Clip id="GAME-stir" title="A suspicious swirl…" description="Mix colors. Stir up a little trouble."/><Clip id="GAME-discovery" title="A lovely surprise." description="Find out what your curiosity made."/></div>
     <a class="text-link" href={url('gameplay/')}>Peek inside the workbench</a></div>
   </section>
+  <Trailer/>
   <Ingredients/>
   <EffectsShowcase compact id="teaser"/>
   <Bestiary/>

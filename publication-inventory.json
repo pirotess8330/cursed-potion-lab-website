@@ -196,8 +196,8 @@
     },
     {
       "path": "README.md",
-      "bytes": 30300,
-      "sha256": "515049647d23166a68ef46aea788761697542fc0488a432a41bc572504820ffa"
+      "bytes": 32365,
+      "sha256": "2fc0ca47e62c8f7632c02df258325087a95b871c2eea425dd1c1c5521a34335a"
     },
     {
       "path": "astro.config.mjs",
@@ -211,8 +211,8 @@
     },
     {
       "path": "package.json",
-      "bytes": 663,
-      "sha256": "ebb3a03e5200684e37c8ad2820454c845dcb4ac7569f75635944dfa6c6780bab"
+      "bytes": 720,
+      "sha256": "642c1eba6aa7dd4aa89f84bb86e1854b7232bb18489a71b31a10ffd721d46002"
     },
     {
       "path": "public/assets/media/banner.webp",
@@ -1130,6 +1130,11 @@
       "sha256": "2d83a49d05906b5e23285168e72c0d019fc15e3ad110376f640feeeda34c27d1"
     },
     {
+      "path": "public/press/fact-sheet.txt",
+      "bytes": 1391,
+      "sha256": "54899cc6037f2ea956ea840831127e8659b6d2d2ca35134ff4d6d9645078cc82"
+    },
+    {
       "path": "public/resources/printables/01-cover-v1.pdf",
       "bytes": 2109813,
       "sha256": "80bba4da429ee516634deedd94dd4e5113db8db3da52b577e916b9a7aa28a6f3"
@@ -1236,13 +1241,13 @@
     },
     {
       "path": "scripts/check-policy-sync.mjs",
-      "bytes": 2658,
-      "sha256": "5d938ad35fdb6ab5c4293a469fe9b9a691c8e7d86cad9a46351c4dfc49247e4d"
+      "bytes": 2789,
+      "sha256": "98790363be41ad44dddab4567cbfaaba024805b26134dfd9479ef2208504e0f1"
     },
     {
       "path": "scripts/check-site.mjs",
-      "bytes": 6398,
-      "sha256": "3fcfce9e3b4f8f095a4087e2e06e831e67690bd659a2d58b070e57c29eb0011a"
+      "bytes": 6685,
+      "sha256": "ce5a9bce14152044cba019f5654c2a7613ddcb8116ad730c566f360373673569"
     },
     {
       "path": "scripts/launch-check.mjs",
@@ -1253,6 +1258,11 @@
       "path": "scripts/refresh-inventory.mjs",
       "bytes": 851,
       "sha256": "56fcbe257972023b5731cb619140ba79820ed5627df92a2582b52bacec1287ad"
+    },
+    {
+      "path": "scripts/sync-product-release.mjs",
+      "bytes": 1000,
+      "sha256": "12c7c6bd69475303248e800a2069f66e8979b510196ff48719208e12a71cfb2c"
     },
     {
       "path": "src/assets/epl-app-icon-v2.png",
@@ -1351,8 +1361,8 @@
     },
     {
       "path": "src/components/ReleaseCTA.astro",
-      "bytes": 531,
-      "sha256": "0dd56cc4cb3cc973e29912dd434a1fc5557648fd57dc0ce81fc4625b58aced70"
+      "bytes": 717,
+      "sha256": "2686013608c78d5d50d384b256f09fcda0889653709d1e5517eae9c1bc3107ed"
     },
     {
       "path": "src/components/Teaser.astro",
@@ -1360,9 +1370,24 @@
       "sha256": "232f29e474543c6abdaf82e2caefe4e604d072ddbbfafe97fce745ae3ab8f3a5"
     },
     {
+      "path": "src/components/Trailer.astro",
+      "bytes": 369,
+      "sha256": "66c88fd4dcfbba705ea32f0e896fa0f9a0af3c7a5d264a8cd8ae621bab8e4645"
+    },
+    {
       "path": "src/components/WhatsBrewing.astro",
       "bytes": 816,
       "sha256": "53994a9e629de9e3a17894b9cdff8122565f1d5f3cdb036844f8bb5a5ec620c6"
+    },
+    {
+      "path": "src/content/policies/parents.md",
+      "bytes": 2663,
+      "sha256": "7b7cf0764f9ec55ef0950e54e757377777df7fdcebf7fbfb0c1512ce46f305b2"
+    },
+    {
+      "path": "src/content/policies/terms.md",
+      "bytes": 861,
+      "sha256": "0212734bbd9bea8f7999229f33bc6d70b42fe3bb0a01756df4d72dd859767480"
     },
     {
       "path": "src/data/media-manifest.json",
@@ -1375,9 +1400,19 @@
       "sha256": "acde3536ce5f026d0b9696124ae6a2e906ed6eda22e9296261de7441f5f9c504"
     },
     {
+      "path": "src/data/policy-pages.ts",
+      "bytes": 1367,
+      "sha256": "9b359d3375227dcc36563731b92df05c7f1c4869716d9bb7b299ca83579e8b26"
+    },
+    {
       "path": "src/data/printables.json",
       "bytes": 14891,
       "sha256": "cb977394644354bbcee8f165e29150c632e24310b1067f56c96aa3911fd91198"
+    },
+    {
+      "path": "src/data/product-release.json",
+      "bytes": 504,
+      "sha256": "23e2aac64368d6b953ae0cba803f66d4540ba41d14470099ce697464570582c9"
     },
     {
       "path": "src/data/showcases.ts",
@@ -1386,13 +1421,13 @@
     },
     {
       "path": "src/data/site.ts",
-      "bytes": 2320,
-      "sha256": "d2ef8c21077bf7158b3feb9c8792b5ce0598d4c1d748a5568cc10b4872607804"
+      "bytes": 2470,
+      "sha256": "cac4cd31425771c90f7cd2a3249516782351bb3f5c373a9b7e1883f713be35cb"
     },
     {
       "path": "src/layouts/Layout.astro",
-      "bytes": 7055,
-      "sha256": "9de93a878eacf271bdc29475093ab00ff5ac768ca6940c50f0f5c7c8ed557056"
+      "bytes": 7172,
+      "sha256": "7398cef51ee888ac33e6c2e2f54c14b72f3622819934c8e459cc67e77a7c8f7f"
     },
     {
       "path": "src/pages/404.astro",
@@ -1400,14 +1435,19 @@
       "sha256": "906173b99b71a0b2afe50486a2de25c9e6be05da8130a1378f9b1e7cbe896beb"
     },
     {
+      "path": "src/pages/[policy].astro",
+      "bytes": 1363,
+      "sha256": "4bc60ef9a72d74c9d570ca2a74aa43702653a74304d9685aa2e32e9744d9fab4"
+    },
+    {
       "path": "src/pages/account-deletion.astro",
-      "bytes": 2966,
-      "sha256": "8dda79b13bc78c6c62717cda43d82b509c7d08fecc575430d12d74f61837e22b"
+      "bytes": 3013,
+      "sha256": "16ef98d5aaeeb37ca92c19dbcab3f29ed6d49a6c4bdd327e1d2e70c2eac0c94e"
     },
     {
       "path": "src/pages/account-help.astro",
-      "bytes": 2829,
-      "sha256": "1d7f3b839b25e16f5021e4c4116300deb92652704c03db5400427f37f9ad012d"
+      "bytes": 2928,
+      "sha256": "69e3b51ba16d564edb7f2a0ad19dc568421b9edf07c735c6b7a66f5c87539afc"
     },
     {
       "path": "src/pages/companions.astro",
@@ -1436,8 +1476,8 @@
     },
     {
       "path": "src/pages/index.astro",
-      "bytes": 4554,
-      "sha256": "c7f66c7ca471fceadb62d4d464f94642d4c8f595c19a33df8c29b4491487b128"
+      "bytes": 4881,
+      "sha256": "959afdf093f6ccf48e54081acb7c99a251c07a7ce5c8a7374edb39fd71d5f695"
     },
     {
       "path": "src/pages/laboratories/[slug].astro",
@@ -1456,13 +1496,13 @@
     },
     {
       "path": "src/pages/press.astro",
-      "bytes": 2770,
-      "sha256": "11a2eb70decf36115a348b60dca2408daacb5de9900d8c5ba7f64ebc132dcfb0"
+      "bytes": 4170,
+      "sha256": "84310e4ac387876e30588e9922bf56f3f9524cca61add538336625f42b8c8408"
     },
     {
       "path": "src/pages/privacy.astro",
-      "bytes": 6217,
-      "sha256": "3301aa53a5500c9a3fd216955ce46dfbc6476b3271fded47dadfa8730dc97163"
+      "bytes": 6302,
+      "sha256": "64a7280345e252078dd0fc4f4d98e130449635202018475eefa30515c85a42a8"
     },
     {
       "path": "src/pages/robots.txt.ts",

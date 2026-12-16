@@ -1,0 +1,30 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { visiblePolicyPages } from '../data/policy-pages';
+import { review, url, contact } from '../data/site';
+
+export function getStaticPaths() {
+  return visiblePolicyPages(review).map(document => ({
+    params: { policy: document.slug }, props: { document },
+  }));
+}
+const { document } = Astro.props;
+const Content = document.Content;
+---
+<Layout title={document.title} description={document.description} noindex={!document.approved}>
+  <section class="wrap prose section policy-content">
+    <p class="eyebrow">Enchanted Potion Lab · Velvet &amp; Pixel</p>
+    <h1>{document.heading || document.title}</h1>
+    {!document.approved && <aside class="policy-review-notice" aria-label="Policy review status">
+      <strong>Private preparation — not an approved policy.</strong>
+      <p>Publication review is pending. This document is excluded from the production build.</p>
+    </aside>}
+    {document.approved && <p class="policy-date">Effective date: <time datetime={document.effectiveDate!}>{document.effectiveDate}</time></p>}
+    <Content />
+    <nav class="policy-related" aria-label="Related help">
+      <a href={url('support/')}>Support</a>
+      <a href={url('privacy/')}>Privacy information</a>
+      <a href={`mailto:${contact}`}>Contact Velvet &amp; Pixel</a>
+    </nav>
+  </section>
+</Layout>
