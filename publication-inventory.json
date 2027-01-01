@@ -1411,8 +1411,8 @@
     },
     {
       "path": "src/data/product-release.json",
-      "bytes": 504,
-      "sha256": "23e2aac64368d6b953ae0cba803f66d4540ba41d14470099ce697464570582c9"
+      "bytes": 524,
+      "sha256": "861fafa10742aa9b14a1e63202ef8cf28abd2c786da7bd34a7ab101ec8ea6fb0"
     },
     {
       "path": "src/data/showcases.ts",
