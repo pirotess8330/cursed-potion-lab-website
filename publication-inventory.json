@@ -1132,7 +1132,7 @@
     {
       "path": "public/press/fact-sheet.txt",
       "bytes": 1391,
-      "sha256": "54899cc6037f2ea956ea840831127e8659b6d2d2ca35134ff4d6d9645078cc82"
+      "sha256": "87bc09dc1e8c81c3e99c8445c12a983853ae401c5b9b014b3863485502a006f2"
     },
     {
       "path": "public/resources/printables/01-cover-v1.pdf",
@@ -1427,7 +1427,7 @@
     {
       "path": "src/layouts/Layout.astro",
       "bytes": 7172,
-      "sha256": "7398cef51ee888ac33e6c2e2f54c14b72f3622819934c8e459cc67e77a7c8f7f"
+      "sha256": "95e6adc0cf3ea24dc519c78a72a4bb4574448c2d671807bb2b4fd65b25cacaa0"
     },
     {
       "path": "src/pages/404.astro",
@@ -1517,7 +1517,7 @@
     {
       "path": "src/pages/support.astro",
       "bytes": 2825,
-      "sha256": "4c64c2beff30f1034ff841cb537c06e1329db897586b2cea882ebb1647bfa2c9"
+      "sha256": "95a1fc7234c6ba74133f68c3fc4985bb786b0fa2c4cbf26fc1643aa16b28f667"
     },
     {
       "path": "src/scripts/interactions.ts",

@@ -9,7 +9,7 @@ import "../styles/personality.css";
 import "../styles/refinement.css";
 import "../styles/expansion.css";
 import {visiblePolicyPages} from "../data/policy-pages";
-import { url, review, studio, contact, storeTitle, releaseLabel } from "../data/site";
+import { url, review, studio, contact, storeTitle, releaseLabel, available, release } from "../data/site";
 import { showMedia } from "../data/media";
 interface Props {
   title: string;
@@ -129,7 +129,7 @@ const nav = [
       <dialog id="site-menu" class="site-menu" aria-labelledby="site-menu-title">
         <div class="menu-heading"><p id="site-menu-title">Your little laboratory</p><button type="button" data-menu-close autofocus aria-label="Close menu">Close <span aria-hidden="true">×</span></button></div>
         <nav aria-label="Mobile">{[["","Home"],...nav,["press/","Press kit"],["support/","Support"]].map(([p,t])=><a href={url(p)} aria-current={Astro.url.pathname===url(p)?"page":undefined}>{t}<span aria-hidden="true">↗</span></a>)}</nav>
-        <p class="menu-note">Pour. Stir. Discover.<br/><span>{releaseLabel}</span></p>
+        <p class="menu-note">Pour. Stir. Discover.<br/>{available ? <a href={release.storeUrl}>{releaseLabel}</a> : <span>{releaseLabel}</span>}</p>
       </dialog>
     </header>
     <main id="main" tabindex="-1">
@@ -139,12 +139,13 @@ const nav = [
       <div class="footer-intro">
         <a class="brand" href={url()} aria-label="Enchanted Potion Lab home"><Image class="game-wordmark" src={gameWordmark} alt="Enchanted Potion Lab" width={460} widths={[230,460]} sizes="230px" format="webp" loading="lazy" /></a>
         <p>Mix a little mischief.<br/>A game by <a href={studio}>Velvet &amp; Pixel</a>.</p>
+        {available && <a class="store-badge" href={release.storeUrl} aria-label="Get Enchanted Potion Lab on Google Play"><img src="https://velvetandpixel.com/email-media/global/google-play-badge.png" width="180" height="70" alt="Get it on Google Play" loading="lazy" style="display:block;width:180px;height:auto" /></a>}
       </div>
       <nav aria-label="Footer" class="footer-links">
         <div><h2>Explore</h2><a href={url("customization/")}>Make it yours</a><a href={url("learning-through-magic/")}>Learning Through Magic</a><a href={url("press/")}>Press resources</a></div>
         <div><h2>Help &amp; privacy</h2><a href={url("support/")}>Support</a><a href={url("account-help/")}>Account help</a><a href={url("account-deletion/")}>Account deletion</a><a href={url("privacy/")}>Privacy</a>{visiblePolicyPages(review).map(p=><a href={url(p.route)}>{p.title}</a>)}<a href={`mailto:${contact}`}>Contact the studio</a></div>
       </nav>
-      <div class="footer-bottom"><p>© {new Date().getUTCFullYear()} Velvet &amp; Pixel</p><p>Android · {releaseLabel}</p></div>
+      <div class="footer-bottom"><p>© {new Date().getUTCFullYear()} Velvet &amp; Pixel</p><p>Android · {available ? <a href={release.storeUrl}>{releaseLabel}</a> : releaseLabel}</p></div>
     </footer>
     <button class="return-top" type="button" aria-label="Return to top" hidden>
       ↑
